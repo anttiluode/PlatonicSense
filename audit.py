@@ -192,13 +192,14 @@ def main():
 
     def score(L):
         raw = [rank_best(L[j] - base, vid, targets[cls[i]]) for j, i in enumerate(keep)]
+        absolute = [rank_best(L[j], vid, targets[cls[i]]) for j, i in enumerate(keep)]   # what Qwen would say
         spec = L - L.mean(0)
         cor = [rank_best(spec[j], vid, targets[cls[i]]) for j, i in enumerate(keep)]
         tops = {}
         for j, i in enumerate(keep):
             if cls[i] not in tops:
                 tops[cls[i]] = [tok.decode([vocab[k]]).strip() for k in np.argsort(-spec[j])[:6]]
-        return dict(raw=summarise(raw), corrected=summarise(cor), top=tops)
+        return dict(raw=summarise(raw), corrected=summarise(cor), absolute=summarise(absolute), top=tops)
 
     rep = dict(layers=layers, n_clips=len(keep), classes=classes, routes={}, survival={})
 
@@ -258,10 +259,13 @@ def main():
 
     print(f"\nQwen's own next token after '{PROMPT_PRE} X{PROMPT_POST!r}', rank of the class's word among "
           f"{len(vocab)} English tokens (0 = top; chance median ~{len(vocab) // 2})")
-    print(f"{'route':34s} {'raw median':>11s} {'top-100':>8s} {'corrected':>10s} {'top-10':>7s} {'top-100':>8s}")
+    print(f"{'route':34s} {'absolute':>9s} {'raw median':>11s} {'top-100':>8s} {'corrected':>10s} {'top-10':>7s}"
+          f" {'top-100':>8s}")
     for k, r in rep["routes"].items():
-        print(f"{k:34s} {r['raw']['median_rank']:11.0f} {r['raw']['top100']:8.2f} {r['corrected']['median_rank']:10.0f}"
-              f" {r['corrected']['top10']:7.2f} {r['corrected']['top100']:8.2f}")
+        print(f"{k:34s} {r['absolute']['median_rank']:9.0f} {r['raw']['median_rank']:11.0f} {r['raw']['top100']:8.2f}"
+              f" {r['corrected']['median_rank']:10.0f} {r['corrected']['top10']:7.2f} {r['corrected']['top100']:8.2f}")
+    print("absolute = rank in Qwen's own next-token logits (what it would say); raw = rise over the unpatched "
+          "prompt; corrected = rise over the route's average clip")
     best = min((k for k in rep["routes"] if k.startswith("act->act L")),
                key=lambda k: rep["routes"][k]["corrected"]["median_rank"])
     print(f"\n[{best}] Qwen's most-raised next words, one clip per class:")

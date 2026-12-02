@@ -116,11 +116,14 @@ def state_map(cents, LV, classes, held, hold, shuffle=None):
 
 
 def rank_best(scores, cands, targets):
-    """Rank (0 = top) of the best-placed target among candidate scores."""
+    """Rank (0 = top) of the best-placed target among candidate scores. Ties count half (a constant
+    score vector gives every target the middle rank, not 0 - Sol caught the audit's mean-activation
+    control scoring 0 for exactly that reason)."""
     best = None
     for t in targets:
         if t in cands:
-            r = int((scores > scores[cands[t]]).sum())
+            v = scores[cands[t]]
+            r = float((scores > v).sum() + 0.5 * ((scores == v).sum() - 1))
             best = r if best is None else min(best, r)
     return best
 

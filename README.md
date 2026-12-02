@@ -497,6 +497,86 @@ Predictions, written before running:
 python3.13 audit.py
 ```
 
+### Stage 7 result (2 December 2026)
+
+**Patching a predicted activation into Qwen beats pushing a J-vector, at every layer. Only weakly, though, and the
+class word still sits about a thousand places down.**
+
+| Qwen layer | held-out cos with Qwen's true activation | norm ratio | corrected median rank of 24,206 | top-100 | shuffled bridge |
+|---|---|---|---|---|---|
+| 4 | +0.12 | 0.36 | 1,941 | 0.13 | 11,230 |
+| 8 | +0.17 | 0.37 | 1,636 | 0.15 | 9,766 |
+| 14 | **+0.18** | 0.37 | 1,852 | 0.15 | 10,667 |
+| 20 | +0.14 | 0.37 | **1,297** | 0.16 | 10,703 |
+| 23 | +0.14 | 0.36 | 1,716 | 0.12 | 11,160 |
+| J push at the one placeholder, L23 | | | state-fit 3,478 / state-J 5,271 | 0.04 / 0.03 | 5,818 / 6,390 |
+
+How the predictions did:
+
+1. **Half holds.** act→act beats the J push at every layer. The best rank is at L20, not in the middle, although L8
+   and L14 have the closest activations.
+2. **Fails.** Survival is lower than predicted: cosine 0.12–0.18, not 0.3–0.5. The predicted activation comes out
+   about a third of the true size, and only 63% of a held-out class's state lies in the span of the other classes.
+3. **Holds, trivially.** The oracle ranks 0, but that only shows the supplied word rises.
+4. **Holds for the shuffled bridges** (about 10,000 of 12,103). **The mean-activation control's "0" was a scoring
+   bug**, found by Sol: identical scores tied, and ties counted as rank 0. Ties now count half, and `audit.py` also
+   prints the **absolute** rank, which is what Qwen would actually say.
+
+At L20, Qwen's most-raised next words swap within a kind:
+
+- cow → *sheep, goat, pig*; sheep → *cow, calf, cattle*
+- vacuum → *engine, motor, rotor*; engine → *vacuum*
+- footsteps → *fireworks*; fireworks → *feet, footsteps*
+- thunderstorm → *wind, breeze, gust*; wind → *waves, storms*; helicopter → *passengers, turbine, airplane*
+
+There are also plain misses (water drops → *dog, cat*). This is the grain result again: the kind crosses and the
+member mostly does not.
+
+## Stage 8: which layers? (`layers.py`)
+
+A third paper joins: Gurnee, Sofroniew, …, Lindsey, *Verbalizable Representations Form a Global Workspace in Language
+Models* (Anthropic, arXiv 2607.15495, July 2026). It introduced the J-lens that everything here uses.
+
+- **Three regions.** It divides a model into a sensory region (early), a workspace (middle) and a motor region (late).
+  The J-space carries coherent content only in the middle band.
+- **Ignition.** At the workspace onset, ambiguous input *ignites*. Give the model an input embedding mixed between
+  two country names, and early layers track the mixture proportionally. From about a third of the way through the
+  depth, the state snaps to one country or the other (their Fig. 29).
+
+Astra's question: is the organ's information richer on some hearing layers, and at which Qwen depth can it be used?
+Sol's: does the bridge carry *distinctions* that a headline rank hides?
+
+1. **Grid.** Hearing layer {2, 6, 8 (lens), 10, 12} × Qwen layer {4, 8, 14, 20, 23}, each with its own act→act bridge.
+   The grid answers: which hearing depth holds what crosses, and which Qwen depth can use it?
+2. **Pairs.** Sol's cow/sheep test: **both** classes held out of **one** bridge, and the margin logit(cow) −
+   logit(sheep) per clip.
+   - Hard pairs: cow/sheep, engine/vacuum cleaner, fireworks/footsteps.
+   - Easy pairs: cow/engine, dog/rain, church bells/clock alarm.
+   - Scored as AUC in every grid cell, against a shuffled bridge.
+   - A distinction can survive even when both words sit hundreds of places down.
+3. **Ignition.** Two clips' hearing states are mixed, bridged and patched into Qwen at L4. The placeholder's state is
+   then followed through every later layer: where does it sit between the pure-A and pure-B states?
+   - The bridge is linear, so at L4 it follows the mixture exactly. Any snapping later is Qwen's own.
+   - Two text controls on the same prompt: the paper's input-embedding mix, and the two names' activations mixed at
+     L4 (the same layer as the sound).
+   - The output is the transition width per layer: 0.8 means it follows the mixture, near 0 means it snaps.
+
+Layer outputs are recorded with our own hooks. In transformers 5, `output_hidden_states` can store a layer's output
+*before* a patch hook has changed it. The CPU smoke test caught this: the patched layer showed no mixture at all.
+
+Predictions, written before running:
+
+1. The lens block (AST 8) or later is the best hearing layer, and AST 2 is clearly worse: class information is built
+   with depth even though the window only grows from 0.16 to 0.36 s. On the Qwen side, 14–20 is best.
+2. Easy pairs separate (AUC above 0.8). Hard pairs barely separate (0.5–0.65). Shuffled bridges sit near 0.5.
+3. Both text mixes narrow sharply from about a third of Qwen's depth (layers 9–12 of 28). The sound mix narrows
+   later and less, or not at all: the bridged states sit off Qwen's own manifold (cosine 0.18, a third of the size),
+   so they may never reach the workspace's winner-take-all.
+
+```
+python3.13 layers.py
+```
+
 ## Stage 4: send something through and look, listen, read — `perceive.py`
 
 ```
