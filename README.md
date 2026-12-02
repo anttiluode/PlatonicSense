@@ -45,7 +45,7 @@ That search was quick, not exhaustive.
 alias list also *dog*. Only words that are a single Qwen token are kept. Each sense's vector for a word is the mean of
 its classes' J-lens vectors:
 
-- in the ViT and the AST: v_c = E_x[Σ_p ∂ logit_c / ∂ h_{ℓ,p}] at 73% depth, averaged over real photos (Imagenette) and real sound clips (ESC-50);
+- in the ViT and the AST: v_c = E_x[Σ_p ∂ logit_c / ∂ h_{ℓ,p}] at 73% depth, averaged over real photos (Imagenette from its parquet branch, falling back to CIFAR-10) and real sound clips (ESC-50);
 - in Qwen: v_w = Jᵀu_w at layer 23.
 
 Every match is written to `runs/concepts.json`, to read and correct by hand.

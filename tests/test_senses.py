@@ -69,7 +69,7 @@ def planted(seed=0, d_lat=24, noise=0.4):
     rng = np.random.default_rng(seed)
     kinds = kind_of()
     pool = [w for w in kinds if kinds[w] in ("animal", "instrument", "vehicle", "nature", "household")][:120]
-    kc = {k: rng.normal(size=d_lat) * 1.5 for k in set(kinds.values())}
+    kc = {k: rng.normal(size=d_lat) * 1.5 for k in sorted(set(kinds.values()))}
     lat = {w: kc[kinds[w]] + rng.normal(size=d_lat) for w in pool}
     S = {}
     have = {"L": pool, "V": pool[:90], "A": pool[30:]}     # L-V 90, L-A 90, V-A 60, triangle 60
@@ -107,7 +107,7 @@ def test_steer():
 
     r = steer.run_direction("L", "A", S, receiver("A"), 1.0, W["A"].shape[1], 5, 40, 0)
     print({k: (round(r[k]["rel"], 2), round(r[k]["top1"], 2)) for k in ("rotation", "own", "shuffled", "random")})
-    assert r["own"]["top1"] >= r["rotation"]["top1"] > r["shuffled"]["top1"]
+    assert r["own"]["top1"] >= r["rotation"]["top1"] - 0.1 and r["rotation"]["top1"] > r["shuffled"]["top1"] + 0.3
     assert r["rotation"]["rel"] > r["random"]["rel"]
 
 

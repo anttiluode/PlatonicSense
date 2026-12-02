@@ -145,7 +145,30 @@ def audio_batches(proc, waves, sr=16000, batch=8):
     return out
 
 
-def get_images(n, folder=None, hf="frgfm/imagenette", seed=0):
+# Script-free (parquet) image sources, tried in order. Hugging Face `datasets` no longer
+# runs loading scripts, so frgfm/imagenette is read from its auto-converted parquet branch.
+IMAGE_SOURCES = [
+    dict(path="frgfm/imagenette", name="320px", revision="refs/convert/parquet"),
+    dict(path="johnowhitaker/imagenette2-320"),
+    dict(path="uoft-cs/cifar10"),
+]
+
+
+def _load_image_dataset():
+    from datasets import load_dataset
+    errors = []
+    for src in IMAGE_SOURCES:
+        for split in ("validation", "test", "train"):
+            try:
+                ds = load_dataset(split=split, **src)
+                print(f"[images] {src['path']} ({split}), {len(ds)} images")
+                return ds
+            except Exception as e:  # noqa: BLE001
+                errors.append(f"{src['path']}/{split}: {type(e).__name__}: {str(e)[:120]}")
+    raise RuntimeError("no image dataset could be loaded; pass --images <folder>\n  " + "\n  ".join(errors))
+
+
+def get_images(n, folder=None, seed=0):
     """Natural photos for averaging the vision Jacobian: a folder of jpg/png, or Imagenette."""
     from PIL import Image
     rng = np.random.default_rng(seed)
@@ -154,13 +177,13 @@ def get_images(n, folder=None, hf="frgfm/imagenette", seed=0):
                  if f.lower().endswith((".jpg", ".jpeg", ".png"))]
         files = [files[i] for i in rng.permutation(len(files))[:n]]
         return [Image.open(f).convert("RGB") for f in files]
-    from datasets import load_dataset
-    ds = load_dataset(hf, "320px", split="validation")
+    ds = _load_image_dataset()
+    col = next(c for c, f in ds.features.items() if type(f).__name__ == "Image")
     idx = rng.permutation(len(ds))[:n]
-    return [ds[int(i)]["image"].convert("RGB") for i in idx]
+    return [ds[int(i)][col].convert("RGB") for i in idx]
 
 
-def get_audio(n, folder=None, hf="ashraq/esc50", sr=16000, seed=0):
+def get_audio(n, folder=None, hf="ashraq/esc50", sr=16000, seed=0):  # ashraq/esc50 is parquet
     """Real sound clips for averaging the audio Jacobian: a folder of wav/flac/ogg, or ESC-50."""
     import soundfile as sf
     from scipy.signal import resample_poly
