@@ -28,7 +28,7 @@ For every clip the class's own words (dog/bark for 'dog', bell/bells/church for 
 And inside the hearing model alone: do its states live in its J-geometry? Gram correlation
 between class state centroids and the AST's own J-vectors for those classes' words.
 
-Controls: the same maps fitted on shuffled pairs (geometric).
+Controls: the same maps fitted on shuffled pairs (geometric and causal).
 
     python listen.py                       (4 clips per class, ~10 min)
     python listen.py --per-class 8 --gen   (and let Qwen speak for one clip per class)
@@ -277,7 +277,7 @@ def main():
     vid = {tok.decode([t]).strip(): j for j, t in enumerate(vocab)}
     print(f"\n== causal: Qwen steered (push {a.scale} x {rq:.0f}); rank among {len(vocab)} English word tokens,"
           " against the route's average rise")
-    for r in ("label", "state-J", "state-fit"):
+    for r in ("label", "state-J", "state-fit", "state-J shuffled", "state-fit shuffled"):
         idx = sorted(vec[r])
         D = np.stack([(q.mean_logits(ctx, rq * a.scale * vec[r][i] / np.linalg.norm(vec[r][i])) - base)[vocab]
                       for i in idx])

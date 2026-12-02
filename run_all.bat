@@ -7,3 +7,5 @@ python3.13 steer.py
 python3.13 perceive.py --word dog --dream
 python3.13 perceive.py --word bell --path LAL --dream
 python3.13 listen.py --gen
+python3.13 tci.py
+python3.13 stream.py --esc church_bells

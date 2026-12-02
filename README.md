@@ -286,6 +286,109 @@ python3.13 listen.py                     REM ~10 min, 4 clips per class
 python3.13 listen.py --per-class 8 --gen REM and Qwen speaks for one clip per class
 ```
 
+### Stage 5 result (2 December 2026, 200 ESC-50 clips, 46 classes)
+
+**Unlabelled hearing states do reach Qwen, but far more weakly than the class labels.**
+
+Inside the hearing model alone, its states partly live in its own J-geometry: the Gram correlation of class state
+centroids against its J-vectors is +0.339 (null +0.095).
+
+| route | geometric: median rank of 787 (chance ≈ 393) | top-100 | causal: median rank of 24,206 tokens (chance ≈ 12,100) | top-100 |
+|---|---|---|---|---|
+| label | **12** | 0.86 | **108** | 0.49 |
+| state-fit | 45 | 0.70 | 560 | 0.23 |
+| state-J | 96.5 | 0.51 | 1,695 | 0.14 |
+| state-fit, shuffled map | 312.5 | 0.23 | (added after this run) | |
+| state-J, shuffled map | 243.5 | 0.24 | (added after this run) | |
+
+With no label and no word list, Qwen's most-raised words still often name the right kind of sound:
+
+- **state-J**
+  - *train* → wagon, subway, transport, metro
+  - *dog* → wolves, pant, lions, wolf
+  - *rain* → waterfall, surface, surf, trickle
+  - *toilet_flush* → faucet, drip, washing, splash, liquid
+  - *footsteps* → walk, walks
+  - *chainsaw* → tool, engine
+- **state-fit**
+  - *cow* → sheep, lamb
+  - *mouse_click* → typing, ticking
+  - *keyboard_typing* → click
+  - *train* → airplane, engine, helicopter
+  - *vacuum_cleaner* → washing, saw, engine
+
+Qwen speaking, with the push on the prompt only:
+
+- *dog* (state-J): "wolves howling in the night"
+- *rain* (state-J): "waterfall and the water sounds are very clear"
+- *wind* (state-fit): "waves crashing on the shore… a gentle lapping of water against rocks"
+- *mouse_click* (state-fit): "typing on the keyboard"
+- *engine* (state-fit): "vacuum cleaner"
+
+The failures:
+
+- About 15 of the 46 state-J continuations fall into two canned openings: "a deep, low rumble…" (8) and "a 10,569 Hz
+  tone…" (7).
+- Several quiet clips arrive as *silence*.
+- Sol's warning holds in part: a map never fitted on states carries them, but at half the strength of one that was.
+
+## Stage 6: two papers combined — time (`tci.py`, `stream.py`)
+
+Norman-Haignere, Keshishian et al., *Temporal integration in human auditory cortex is predominantly yoked to absolute
+time*, Nature Neuroscience 2025
+([doi:10.1038/s41593-025-02060-8](https://doi.org/10.1038/s41593-025-02060-8)), came before the Platonic J-space
+paper. It supplies what the static vectors above lack: how long a sensory representation integrates.
+
+- Human auditory cortex integrates over about **80 ms** near primary areas, **130 ms** in intermediate regions and
+  **270 ms** further out.
+- When speech was stretched or compressed by 3× (pitch kept), those windows moved by only about 5%: they are tied to
+  absolute time, not to phonemes or words.
+- A speech-recognition network (DeepSpeech2) instead moved from **time-yoked** windows to **structure-yoked** windows
+  with depth.
+
+**`tci.py`** runs their temporal context invariance (TCI) paradigm on the hearing model, at every layer:
+
+1. The same segments of ESC-50 audio (0.1–3.2 s long) are played inside two different random orders.
+2. The integration window is the shortest segment whose response is the same in both orders (cross-context
+   correlation ≥ 0.75).
+3. The whole thing is repeated with the material stretched and compressed by √3, which gives the paper's
+   structure-yoking index.
+
+It also measures **what crosses into Qwen**: the lens block's states sent through the J-map and read as Qwen-word
+cosines. This is the first time-resolved look at a Platonic crossing.
+
+The AST is a transformer with **global** attention, so any patch can see the whole 10 s. Does it have local windows
+at all?
+
+**`stream.py`** is Sol's "PlatonicStream":
+
+1. Every 0.1 s the hearing model hears *only* the last W seconds, with the rest of its input silent. W is 0.3, 0.5 and
+   1.0 s: the paper's 80 : 130 : 272 ladder, scaled to the AST's 100 ms patch columns.
+2. Each window crosses into Qwen by its own map.
+3. A slow context accumulates the crossings.
+4. Qwen gets the trajectory as 8 placeholder tokens, one moment each, compared against the same moments in shuffled
+   order, the whole-clip mean, and nothing.
+5. For ESC-50 clips it prints when the class's word emerges in the context.
+
+Predictions, written before any run:
+
+1. The AST has finite windows in its early layers (about 0.2–0.4 s, because one patch is 160 ms wide), and they grow
+   with depth, reaching the whole clip (over 3.2 s) in the late layers.
+2. Early layers are time-yoked (index near 0), like cortex. Structure-yoking rises with depth, like DeepSpeech2,
+   because the AST was trained to name 10-second events.
+3. What crosses into Qwen keeps the lens block's window: the map is linear, so it should not lengthen it.
+4. In the stream, a sound's word emerges in the context gradually, not at one step. The longest window names it
+   first.
+5. Qwen's speech differs more between "in order" and "nothing" than between "in order" and "shuffled order". With
+   8 tokens, order is a weak signal; that is honest to expect.
+
+```
+python3.13 tci.py
+python3.13 stream.py --sound .\whyworry.wav
+python3.13 stream.py --esc church_bells
+python3.13 stream.py --esc dog
+```
+
 ## Stage 4: send something through and look, listen, read — `perceive.py`
 
 ```
@@ -338,6 +441,10 @@ or `run_all.bat`. Your own photos or sounds can replace the datasets: `--images 
 differentiable front end matches the real extractor, and the relay runs end to end from a word, a sound file and an image through vision and
 hearing stops. Language stops need Qwen and run only on the real machine.
 `python tests/test_listen.py`: the state routes on a planted world (above).
+`python tests/test_tci.py`: the phase vocoder keeps pitch (439 Hz) while scaling length by √3 either way, and the
+cross-context machinery recovers planted moving-average windows (0.1/0.3/0.8 s → 0.10/0.23/0.55 s). The simple 0.75
+threshold under-reads long windows by about a third. The paper uses a parametric fit, and the windows here should be
+read as a monotone index.
 
 ## Lineage
 
