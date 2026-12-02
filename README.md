@@ -2,9 +2,96 @@
 
 **Do a model that reads, a model that sees and a model that hears share one geometry, when none of them was taught to talk to the others?**
 
-PerceptionLab / Antti Luode, with Claude (Opus 5.5) and Sol (ChatGPT). Helsinki, 2 December 2026.
+PerceptionLab / Antti Luode, with Claude (Opus 5.5), Sol and Astra (ChatGPT). Helsinki, 2 December 2026.
 
 > Do not hype. Do not lie. Just show.
+
+## The day in one page (2 December 2026)
+
+One day, three papers, three AI collaborators. In the morning we rotated a dog into a horse in an image generator
+([PlatonicDreamProjector](https://github.com/anttiluode/PlatonicDreamProjector)). By evening we were patching what a
+frozen hearing model heard into a frozen language model's middle layers and asking it questions.
+
+The three papers:
+
+- **Murphy & Brostow, Nov 2026** ([arXiv 2611.33304](https://arxiv.org/abs/2611.33304)): models' J-spaces agree up to
+  a rotation.
+- **Norman-Haignere, Keshishian et al., Nature Neuroscience 2025**
+  ([doi:10.1038/s41593-025-02060-8](https://doi.org/10.1038/s41593-025-02060-8)): auditory cortex integrates over
+  80–270 ms of absolute time.
+- **Gurnee, Sofroniew, …, Lindsey, Anthropic, Jul 2026** ([arXiv 2607.15495](https://arxiv.org/abs/2607.15495)): the
+  J-space is a global workspace in the middle layers, with ignition at its onset.
+
+The three models were trained separately, none on paired data:
+
+- Qwen3-1.7B (language)
+- an ImageNet ViT (vision)
+- an AudioSet AST (hearing)
+
+**What holds:**
+
+1. **One geometry.** On the same 56 concepts, the map-free Gram correlations are language–vision 0.57,
+   language–hearing 0.53 and vision–hearing 0.56. Shuffled controls reach about 0.06.
+2. **Causal crossing.** A held-out word's direction, rotated into another model, raises that word at 16–23% of the
+   receiver's own vector, in all six directions. Shuffled and random pushes give zero. Language → vision gives 22%,
+   matching the paper's ViT figure.
+3. **The triangle closes.** Language → vision → hearing → language returns at median rank 6–7.5 of 753, in the right
+   kind 83–85% of the time. The three maps commute (0.43).
+4. **The geometry finds labelling errors.**
+   - The words that fail are homonyms: tool kit / drum kit, cowboy hat / hi-hat.
+   - Qwen's *dog* became an axolotl in the ViT, because ImageNet's only "puppy" is "axolotl, mud puppy".
+5. **Sound states, not labels, reach Qwen.** With no labels in the way, the AST's internal state for a real clip puts
+   the class word at median rank 560 of 24,206 Qwen tokens. A shuffled map gives 6,700.
+6. **The hearing model integrates like cortex.** By the paper's own TCI method, its windows grow from 0.16 to 0.36 s
+   with depth, and they are tied to absolute time at every layer, as in auditory cortex and unlike a speech-recognition
+   network. What crosses into Qwen keeps a 0.27 s window.
+7. **States, not pushes.** Patching a predicted *activation* into Qwen beats pushing a J-vector, at every layer.
+   - Deepest hearing layer (AST L12) → Qwen L8 is best: corrected rank 800, absolute rank 105 on fresh clips.
+   - Qwen uses its own activations transplanted from other sentences almost perfectly. The receiver works; the
+     translation is the weak part.
+8. **Distinctions cross.** With *both* names held out of one bridge, fresh cow clips favour *cow* over *sheep* at
+   AUC 0.96, and dog/cat reaches 0.95.
+9. **One sound, several questions.** A bridge that only ever saw names answers "animal or machine?" at AUC 0.94 and
+   "continuous or repeated?" at 0.67. It also moves "short or long?" toward *short* for 94% of damped recordings, beyond
+   every shuffled bridge (the loudness control is still to do).
+10. **Ignition is mostly strength.** Qwen sharpens its own text mixtures more than sound mixtures. Weakened to the
+    sound's size, text sharpens like sound, and strengthened sound sharpens almost like text.
+
+**What did not hold, or is not yet shown:**
+
+- **Free speech is the weakest readout.** Qwen's generated sentences collapsed into two attractors ("a 10,569 Hz
+  tone…", "a deep, low rumble…"). The cause was a fixed seed plus a push whose shared part dominated. Contrastive
+  decoding is built but not yet judged.
+- **No single hard pair is significant.** Against a permutation null of bridges, none reaches p < 0.05 (best 0.08).
+  Crying baby/laughing comes out reversed (0.15), and fireworks/footsteps and helicopter/airplane sit at chance.
+- **The J-space-component route failed as built.** The component is 3.6% of the norm and less predictable than the
+  whole activation, and even the oracle is weak at natural size.
+- **Failed predictions, kept in the record:**
+  - event words aligning better
+  - the cycle losing more than one hop
+  - late AST layers integrating the whole clip
+  - structure-yoking rising with depth
+  - activation survival of 0.3–0.5 (it was 0.12–0.21)
+  - Qwen's best layer at 14–20
+  - "duration will not cross" (it did)
+- **The bugs, found and fixed:**
+  - a LAPACK-dependent Procrustes completion
+  - ~60 head-noun label errors
+  - a "grunt" hub
+  - a Griffin-Lim inversion that turned bells into whales
+  - a tie-scoring bug that made a control look perfect (Sol)
+  - transformers 5 recording a layer before a patch
+
+**Next.**
+
+- The loudness-matched short/long control.
+- The J-component at matched magnitude, as the paper did it.
+- More clips per pair.
+- Running the stream *inside* Qwen: act→act at L8, with each moment as its own token, so Qwen's attention holds the
+  context instead of a vector computed outside it.
+- Later, music (ACE-Step).
+
+The stages below are in the order they happened, each with its predictions written before running.
 
 ## The question
 
@@ -208,6 +295,33 @@ The words that fail the triangle, and the worst steering words, are mostly cases
 4. **Above the null, holds. Weakest, a tie.** On the same 66 words vision–hearing is lowest by a little (+0.440 vs +0.470). Without the homonyms it is in the middle (+0.567).
 5. **Right kind far above chance: holds (0.83). Rarely the exact word: holds (top-1 0.00, top-5 0.35). "The cycle loses more than any single hop": fails.** The cycle returns closer than either single hop, for the reason given above.
 6. **Holds.** Language → hearing reaches 23% of the own-vector ceiling, with shuffled and random at zero.
+
+## Stage 4: send something through and look, listen, read — `perceive.py`
+
+```
+python3.13 perceive.py --word dog --dream               Qwen thinks "dog": vision sees, hearing hears, Qwen speaks
+python3.13 perceive.py --word bell --path LAL --dream    language -> hearing -> language
+python3.13 perceive.py --sound D:\clips\bark.wav        the AST hears a clip -> Qwen says what it heard
+python3.13 perceive.py --image D:\THINGS\cat.jpg        the ViT sees a photo -> the AST hears -> Qwen speaks
+```
+
+The path is a **relay through the models' own forward passes**, not a chain of matrix products. At each stop:
+
+1. What arrives (rotated by a map fitted without the start word) is pushed into the receiver while it processes ordinary inputs.
+2. The receiver's reaction is read over **all** its outputs: 527 AudioSet labels, 1000 ImageNet labels, or Qwen's whole vocabulary.
+3. The average reaction to other words arriving through the same map is subtracted (this removes hubs).
+4. That percept travels on as the weighted mean J-vector of its top words, which are then held out of every later map.
+
+The last stop in Qwen also samples text with the push on the prompt, next to the same seed unpushed and pushed in a random direction.
+
+With `--dream`, vision and hearing stops also paint or sing what they received:
+
+- An input is optimised so the model's own state moves along the arriving vector. No text model and no generator are involved: the ViT paints, the AST sings.
+- The dream is then fed back to the same model with no push, to see whether it recognises its own dream.
+- Hearing dreams are waveforms optimised through a differentiable copy of the AST's feature extractor, then played back through the real one.
+- Expect textures, not photographs or recordings.
+
+Everything goes to `perceive/<name>/`: `report.txt`, `report.html` (images and audio players inline), `dream_V_*.png`, `dream_A_*.wav`.
 
 ## First relays (2 December 2026, `perceive/`)
 
@@ -676,32 +790,87 @@ Predictions, written before running:
 python3.13 workspace.py
 ```
 
-## Stage 4: send something through and look, listen, read — `perceive.py`
+### Stage 9 result (2 December 2026; 20 clips per class: 10 fit the bridge, 10 fresh for testing)
 
-```
-python3.13 perceive.py --word dog --dream               Qwen thinks "dog": vision sees, hearing hears, Qwen speaks
-python3.13 perceive.py --word bell --path LAL --dream    language -> hearing -> language
-python3.13 perceive.py --sound D:\clips\bark.wav        the AST hears a clip -> Qwen says what it heard
-python3.13 perceive.py --image D:\THINGS\cat.jpg        the ViT sees a photo -> the AST hears -> Qwen speaks
-```
+**1. Pairs on recordings the bridge never saw.** AUC (p against 50 shuffled bridges):
 
-The path is a **relay through the models' own forward passes**, not a chain of matrix products. At each stop:
+| pair | AST12→Q8 | AST12→Q14 | AST8→Q8 | AST2→Q8 |
+|---|---|---|---|---|
+| cow / sheep | **0.96** (0.08) | 0.92 (0.12) | 0.71 | 0.54 |
+| dog / cat | **0.95** (0.08) | 0.90 (0.08) | 0.81 | 0.56 |
+| rain / sea waves | 0.71 | 0.91 (0.27) | 0.52 | 0.72 |
+| engine / vacuum cleaner | 0.69 | 0.71 | 0.62 | 0.82 |
+| church bells / clock alarm | 0.87 (0.12) | 0.80 | 0.63 | 0.81 |
+| fireworks / footsteps | 0.48 | 0.41 | 0.27 | 0.34 |
+| helicopter / airplane | 0.45 | 0.52 | 0.49 | 0.46 |
+| crying baby / laughing | **0.15** (reversed) | 0.17 | 0.27 | 0.59 |
+| cow / engine | 1.00 (0.10) | 1.00 | 1.00 (0.04) | 0.99 |
+| dog / rain | 1.00 (0.18) | 1.00 | 0.98 | 0.93 |
 
-1. What arrives (rotated by a map fitted without the start word) is pushed into the receiver while it processes ordinary inputs.
-2. The receiver's reaction is read over **all** its outputs: 527 AudioSet labels, 1000 ImageNet labels, or Qwen's whole vocabulary.
-3. The average reaction to other words arriving through the same map is subtracted (this removes hubs).
-4. That percept travels on as the weighted mean J-vector of its top words, which are then held out of every later map.
+- **On fresh recordings, cow/sheep and dog/cat get *stronger*,** at 0.96 and 0.95.
+- **The AST2 reversal does not replicate.** It is 0.54 now; with 6 + 6 clips it was noise.
+- **No single pair reaches p < 0.05.** A shuffled bridge also separates two well-separated sets of recordings; it only
+  has to get the direction right, which it does by chance about half the time. With 10 + 10 clips, this null is wide.
+  The honest summary is per pair:
+  - 7 of 10 point the right way at the main cell, 2 sit at chance, and crying baby/laughing is clearly reversed.
+  - The p-values for the best pairs (0.08) are close to what this design can reach.
 
-The last stop in Qwen also samples text with the push on the prompt, next to the same seed unpushed and pushed in a random direction.
+**2. Ignition at matched strength.** The translated pair endpoints are 0.36× as far apart as native text. Transition
+widths at Qwen layers 4, 10, 20 and 27:
 
-With `--dream`, vision and hearing stops also paint or sing what they received:
+| | L4 | L10 | L20 | L27 |
+|---|---|---|---|---|
+| sound | 0.80 | 0.74 | 0.71 | 0.68 |
+| sound **stretched** to text distance | 0.80 | 0.68 | 0.60 | **0.54** |
+| text | 0.80 | 0.62 | 0.56 | **0.48** |
+| text **shrunk** to sound distance | 0.80 | 0.75 | 0.68 | **0.64** |
 
-- An input is optimised so the model's own state moves along the arriving vector. No text model and no generator are involved: the ViT paints, the AST sings.
-- The dream is then fed back to the same model with no push, to see whether it recognises its own dream.
-- Hearing dreams are waveforms optimised through a differentiable copy of the AST's feature extractor, then played back through the real one.
-- Expect textures, not photographs or recordings.
+**Strength explains most of the gap.** Text weakened to the sound's strength sharpens like sound (0.64 against 0.68).
+Sound strengthened to text's strength sharpens almost like text (0.54 against 0.48). What is left, about 0.05, is the
+direction.
 
-Everything goes to `perceive/<name>/`: `report.txt`, `report.html` (images and audio players inline), `dream_V_*.png`, `dream_A_*.wav`.
+**3. The J-space component: the route failed as built.**
+
+- The top-16 J-component is **3.6%** of a class-name activation's squared norm (the paper: ~7%).
+- It is *less* predictable from hearing than the whole activation: held-out cosine **0.11 against 0.21**.
+- Added to the placeholder's natural state at its natural size, it barely moves Qwen:
+
+| route at AST12→Q8 | corrected median rank | absolute median rank |
+|---|---|---|
+| act→act (replace) | **800** | **105** |
+| act→Jcomp (add) | 6,022 | 173 |
+| act→Jcomp, shuffled | 7,007 | 170 |
+| oracle Jcomp (add) | 2,000 | 159 |
+
+Even the true component of the true class name is weak at that size. So the bottleneck is the delivery (3.6% of the
+norm, added rather than rescaled), not only the hearing side. The paper rescaled its interventions to equal
+magnitude. That is the fair next test, not a verdict on the route.
+
+**4. Several questions to one sound.** The bridge only ever saw names. The same patched clip, AST12→Q8, with each class
+held out of its own bridge and both answer orders:
+
+| question | AUC | 20 shuffled bridges | p |
+|---|---|---|---|
+| animal or machine? | **0.94** | 0.49 | 0.048 (beats all 20) |
+| continuous or repeated? | **0.67** | 0.42 | 0.048 (beats all 20) |
+
+**5. A property of this recording (Astra's bell).** For each of 460 test clips, a damped copy (same onset, fast fade)
+moved Qwen's answer to "was the sound short or long?" **toward *short* in 94% of clips** (mean +0.28 nats). The 20
+shuffled bridges gave −0.18 to +0.09, so the real one beats all of them (p = 0.048, the floor with 20).
+
+There is a confound to remove next. A damped copy is also *quieter* overall, so "short" may be riding on "less
+sound". A loudness-matched control (the original clip turned down to the damped copy's energy) separates the two.
+
+Against the predictions:
+
+1. **Fails by its own criterion:** no hard pair reaches p < 0.05. But two hard pairs reach AUC 0.95–0.96 on fresh
+   recordings, and the reversal did not replicate, as predicted.
+2. **Holds, more strongly than predicted.** Strength is most of the ignition gap, not just part of it.
+3. **Fails.** The J-component is 3.6% of the norm, it is *less* predictable than the whole activation, and act→Jcomp
+   is far worse than act→act as built.
+4. **Holds.** Animal/machine 0.94, continuous/repeated 0.67.
+5. **Fails, in the good direction.** A duration change in one particular recording crossed, beyond every shuffled
+   bridge, pending the loudness control.
 
 ## Run (Windows, RTX 3060)
 
@@ -712,6 +881,13 @@ pip install -r requirements.txt
 python3.13 extract.py      REM downloads the ViT (~350 MB), the AST (~350 MB), Imagenette and ESC-50 parts
 python3.13 analyze.py
 python3.13 steer.py        REM or --dirs LA,AL for just language <-> hearing
+python3.13 perceive.py --word dog --dream
+python3.13 listen.py --gen
+python3.13 tci.py
+python3.13 stream.py --esc church_bells
+python3.13 audit.py
+python3.13 layers.py
+python3.13 workspace.py    REM computes and caches Qwen's J at layer 8 the first time
 ```
 
 or `run_all.bat`. Your own photos or sounds can replace the datasets: `--images D:\THINGS`, `--audio D:\sounds`
