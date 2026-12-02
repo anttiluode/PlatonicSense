@@ -280,3 +280,54 @@ class QwenReceiver:
         finally:
             self._add = None
         return lg[:, self.add_from:, :][..., token_ids].float().mean(dim=(0, 1)).cpu().numpy()
+
+
+# ------------------------------------------------------------------ contrastive speech
+class PromptAdder:
+    """Adds A[t] at prompt position t (t < len(A)) at one Qwen layer, for any sequence length >= len(A)
+    (no KV cache: the whole sequence is re-run every step)."""
+
+    def __init__(self, model, li):
+        self.A = None
+        model.model.layers[li].register_forward_hook(self.hook)
+
+    def hook(self, mod, inp, out):
+        is_tuple = isinstance(out, tuple)
+        h = out[0] if is_tuple else out
+        if self.A is not None and h.shape[1] >= self.A.shape[0]:
+            h = h.clone()
+            h[:, :self.A.shape[0]] += self.A.to(h.dtype)[None]
+        return (h,) + tuple(out[1:]) if is_tuple else h
+
+
+@torch.no_grad()
+def contrastive_generate(model, adder, tok, ids, A, A_ref, gamma=1.0, max_new_tokens=40, seed=0,
+                         temperature=0.7, top_p=0.9, repetition_penalty=1.3):
+    """Sample with  logits = l(no push) + gamma * (l(push A) - l(push A_ref)).
+
+    The plain pushed text is dominated by what EVERY push does ("something odd is in the prompt"),
+    so different sounds give near-identical text with the same seed. Subtracting the response to a
+    reference push (the average sound) keeps only what is specific to this one; if nothing is
+    specific, Qwen falls back to its unpushed continuation. A or A_ref None = that term unpushed."""
+    dev = ids.device
+    g = torch.Generator(device="cpu").manual_seed(seed)
+    seq = ids
+    for _ in range(max_new_tokens):
+        out = []
+        for M in (None, A, A_ref):
+            adder.A = M
+            out.append(model(input_ids=seq, use_cache=False).logits[0, -1].float())
+        adder.A = None
+        l0, lp, lr = out
+        lg = l0 + gamma * (lp - lr) if A is not None else l0
+        for t in set(seq[0].tolist()):
+            lg[t] = lg[t] / repetition_penalty if lg[t] > 0 else lg[t] * repetition_penalty
+        p = torch.softmax(lg / temperature, -1).cpu()
+        sp, si = torch.sort(p, descending=True)
+        keep = torch.cumsum(sp, 0) - sp < top_p
+        sp = sp * keep
+        nxt = si[torch.multinomial(sp / sp.sum(), 1, generator=g)]
+        if int(nxt) == tok.eos_token_id:
+            break
+        seq = torch.cat([seq, nxt.view(1, 1).to(dev)], 1)
+    return tok.decode(seq[0, ids.shape[1]:], skip_special_tokens=True).strip().replace("\n", " ")

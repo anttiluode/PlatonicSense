@@ -15,8 +15,10 @@ together."  listen.py averaged a whole clip's patches into one vector; this walk
   readout   at every step: Qwen's nearest words for each scale and for C, beside what the AST's
             own classifier says about the same window
   speech    Qwen gets the trajectory as K placeholder tokens, one moment per token (added at the
-            lens layer), then "The sound I just heard was". Arms, same seed: in order, shuffled
-            order, the whole-clip mean at every placeholder, and nothing.
+            lens layer), then "The sound I just heard was". Plain pushed text came out nearly the
+            same for every sound (what every push shares dominates), so speech is CONTRASTIVE:
+            logits = l(nothing) + gamma (l(this sound) - l(the average ESC-50 sound)), several
+            seeds. Arms: in order, shuffled order, the whole-clip mean at every placeholder.
 
     python stream.py --sound .\\whyworry.wav
     python stream.py --esc church_bells         (an ESC-50 clip; its class is left out of the maps)
@@ -68,7 +70,7 @@ def loud_window(x, W, rng):
     return best
 
 
-class PositionAdder:
+class PositionAdder:  # kept for tests; speech now uses receivers.PromptAdder
     """Adds A[t] at position t of the prompt (prefill only) at one Qwen layer."""
 
     def __init__(self, model, li):
@@ -99,6 +101,8 @@ def main():
     ap.add_argument("--k", type=int, default=8, help="moments given to Qwen as placeholder tokens")
     ap.add_argument("--scale", type=float, default=1.0, help="push per placeholder, x Qwen's median norm")
     ap.add_argument("--per-class", type=int, default=4, help="ESC-50 clips per class for fitting the maps")
+    ap.add_argument("--gamma", type=float, default=1.5, help="contrastive speech strength")
+    ap.add_argument("--seeds", type=int, default=3)
     ap.add_argument("--out", default=None)
     a = ap.parse_args()
     add_projector_to_path(a.projector)
@@ -153,7 +157,7 @@ def main():
 
     # ---- one map per scale
     rng = np.random.default_rng(0)
-    maps, mus = {}, {}
+    maps, mus, ref = {}, {}, {}
     if a.route == "state-J":
         iA = {w: i for i, w in enumerate(S["A"]["words"])}
         ws = [w for w in S["A"]["words"] if w in iW and w not in hold]
@@ -161,7 +165,7 @@ def main():
     for W in scales:
         Hs, _ = window_states(ast, proc, [loud_window(w, W, rng) for _, w in esc for _ in range(2)], W)
         cls = [c for c, _ in esc for _ in range(2)]
-        mus[W] = Hs.mean(0)
+        mus[W], ref[W] = Hs.mean(0), Hs
         if a.route == "state-fit":
             tr = [c for c in sorted(set(cls)) if names.get(c) and c != held and names[c] not in hold]
             cents = np.array([Hs[[i for i, k in enumerate(cls) if k == c]].mean(0) for c in tr])
@@ -208,10 +212,10 @@ def main():
         emerge = None
 
     # ---- Qwen hears the trajectory as K moments
-    from receivers import QwenReceiver
+    from receivers import PromptAdder, QwenReceiver, contrastive_generate
     q = QwenReceiver(lm, meta["language"]["layer"], dev)
     rq = q.state_norm(get_contexts(tok, 2, 128, seed=1))
-    adder = PositionAdder(lm, meta["language"]["layer"])
+    adder = PromptAdder(lm, meta["language"]["layer"])
     ph = tok.encode(" .", add_special_tokens=False)[0]
     pre = tok.encode("Listen:", add_special_tokens=False)
     post = tok.encode("\nThe sound I just heard was", add_special_tokens=False)
@@ -219,29 +223,35 @@ def main():
     pick = np.linspace(0, len(times) - 1, K).round().astype(int)
     moments = U[pick]
     ids = torch.tensor([pre + [ph] * K + post], device=dev)
+    # the average sound: ESC-50 windows through the same maps, unit vectors averaged over windows and scales
+    hub = np.mean([(lambda Zt: (Zt / np.linalg.norm(Zt, axis=1, keepdims=True)).mean(0))(
+        np.array([maps[W].point(h) if a.route == "state-fit" else maps[W].disp(h - mus[W]) for h in ref[W]]))
+        for W in scales], 0)
 
-    def speak(M, seed=0):
+    def place(M):
         if M is None:
-            adder.A = None
-        else:
-            A = np.zeros((ids.shape[1], VL.shape[1]))
-            Mn = M / np.linalg.norm(M, axis=1, keepdims=True)
-            A[len(pre):len(pre) + K] = rq * a.scale * Mn
-            adder.A = torch.as_tensor(A, dtype=torch.float32, device=dev)
-        torch.manual_seed(seed)
-        with torch.no_grad():
-            out = lm.generate(ids, attention_mask=torch.ones_like(ids), max_new_tokens=40, do_sample=True,
-                              temperature=0.7, top_p=0.9, repetition_penalty=1.3, pad_token_id=tok.eos_token_id)
-        adder.A = None
-        return tok.decode(out[0, ids.shape[1]:], skip_special_tokens=True).strip().replace("\n", " ")
+            return None
+        A = np.zeros((len(pre) + K, VL.shape[1]))
+        A[len(pre):] = rq * a.scale * M / np.linalg.norm(M, axis=1, keepdims=True)
+        return torch.as_tensor(A, dtype=torch.float32, device=dev)
 
+    ref_A = place(np.repeat(hub[None], K, 0))
+    cs = (moments / np.linalg.norm(moments, axis=1, keepdims=True)) @ (hub / np.linalg.norm(hub))
+    print(f"\n[shared part] cosine of each moment with the average ESC-50 sound: {np.round(cs, 2).tolist()}")
     arms = {"in order": moments, "shuffled order": moments[np.random.default_rng(1).permutation(K)],
-            "whole-clip mean": np.repeat(U.mean(0, keepdims=True), K, 0), "nothing": None}
-    print(f"\n[speech] {K} moments as placeholder tokens, push {a.scale} x {rq:.0f}, same seed")
-    speech = {}
+            "whole-clip mean": np.repeat(U.mean(0, keepdims=True), K, 0)}
+    print(f"\n[speech] {K} moments as placeholder tokens, push {a.scale} x {rq:.0f}")
+    print("   plain push, seed 0 (what every push shares dominates; this is the version that copied itself):")
+    speech = {"nothing": contrastive_generate(lm, adder, tok, ids, None, None)}
+    speech["plain, in order"] = contrastive_generate(lm, adder, tok, ids, place(moments), None, gamma=1.0)
+    print(f"      nothing         : {speech['nothing']}")
+    print(f"      plain, in order : {speech['plain, in order']}")
+    print(f"   contrastive: l(nothing) + {a.gamma} * (l(this sound) - l(the average sound)), seeds 0-{a.seeds - 1}:")
     for k2, M in arms.items():
-        speech[k2] = speak(M)
-        print(f"   {k2:16s}: {speech[k2]}")
+        speech[k2] = [contrastive_generate(lm, adder, tok, ids, place(M), ref_A, a.gamma, seed=sd)
+                      for sd in range(a.seeds)]
+        for sd, txt in enumerate(speech[k2]):
+            print(f"      {k2 if sd == 0 else '':16s} [{sd}] {txt}")
     out = a.out or f"results/stream_{name}.json"
     save_json(dict(input=name, route=a.route, scales=scales, hop=a.hop, rows=rows, emergence=emerge,
                    speech=speech), out)

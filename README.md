@@ -298,8 +298,8 @@ centroids against its J-vectors is +0.339 (null +0.095).
 | label | **12** | 0.86 | **108** | 0.49 |
 | state-fit | 45 | 0.70 | 560 | 0.23 |
 | state-J | 96.5 | 0.51 | 1,695 | 0.14 |
-| state-fit, shuffled map | 312.5 | 0.23 | (added after this run) | |
-| state-J, shuffled map | 243.5 | 0.24 | (added after this run) | |
+| state-fit, shuffled map | 312.5 | 0.23 | 6,727 | 0.04 |
+| state-J, shuffled map | 243.5 | 0.24 | 6,676 | 0.03 |
 
 With no label and no word list, Qwen's most-raised words still often name the right kind of sound:
 
@@ -389,6 +389,67 @@ python3.13 stream.py --esc church_bells
 python3.13 stream.py --esc dog
 ```
 
+### Stage 6 results (2 December 2026)
+
+**`tci.py`: the hearing model integrates over about a third of a second, at every depth, and tracks clock time.**
+
+Windows are in seconds (the material: 400 ESC-50 clips). Layer 8 is the lens block.
+
+| AST layer | natural | stretched √3 | compressed √3 | yoking |
+|---|---|---|---|---|
+| 0 (patch embedding) | 0.18 | 0.25 | 0.19 | +0.23 |
+| 1–3 | 0.16–0.18 | 0.17–0.19 | 0.16–0.18 | +0.04 to +0.05 |
+| 4–6 | 0.19–0.26 | 0.23–0.44 | 0.19–0.46 | −0.05 to +0.15 |
+| 7–8 (lens) | 0.31 | 0.51 | 0.50–0.51 | +0.01 to +0.02 |
+| 9–12 | 0.34–0.36 | 0.61–0.68 | 0.55–0.58 | +0.10 to +0.14 |
+| **translated into Qwen** | **0.27** | 0.41 | 0.35 | +0.13 |
+
+Against the predictions:
+
+1. **Half holds.** The windows are finite early (0.16–0.20 s) and grow with depth. But they do **not** reach the whole
+   clip: even the last layer, which can attend to all 10 s, integrates over about 0.36 s. That is the same order as
+   the cortex's 80 → 270 ms ladder, offset by the AST's 160 ms patch width.
+2. **Fails in the interesting direction.** The AST is time-yoked at every depth, like auditory cortex and unlike
+   DeepSpeech2. The layer-0 patch embedding, which is local by construction and must read 0, reads +0.23. So about
+   ±0.2 is this estimate's noise, and the late +0.13 cannot be told from 0. The phase vocoder also costs something:
+   from layer 5 up, *both* processed versions need longer segments than natural sound (0.51 s against 0.31 s).
+3. **Holds roughly.** What crosses into Qwen keeps a lens-sized window (0.27 s against 0.31 s).
+
+**`stream.py`: the trajectories move, and the speech copied itself.** Qwen's nearest words, moment by moment:
+
+| sound | the AST's own label | what crosses into Qwen |
+|---|---|---|
+| piano F#5 | Ding, Tuning fork | knock, glass, bell, tick; *breathing, cough* as the note decays |
+| Wurlitzer Maj7 chord | Music, Gong | bell, cow, thunder, knock |
+| male aircraft dialogue | Speech | cough, laugh, baby, pig, cow |
+| "why worry" (vocoded) | Boing, Speech | cow, frog, can, alarm, then knock, cough, breathing into the silence |
+| church bells (class held out) | Church bell, Change ringing | horn, glass, cow. *bell* sits at rank 16–51 and never surfaces |
+
+What limits these trajectories:
+
+- **The state-fit map can only answer in the ~45 ESC-50 class names it was fitted on** (rank ≤ 44). Speech has no
+  class, so it arrives as the nearest human sounds (*cough, laugh, baby*).
+- **Silence arrives as *breathing*,** the quietest class.
+- **A held-out class's own name is outside the map entirely,** so prediction 4 (gradual emergence) could not succeed
+  for church bells.
+
+**Why Qwen's text was nearly a copy every time.** Across the five streams and the listen run, 35 continuations fall
+into two openings: "a 10,569 Hz tone…" and "a deep, low rumble…" (the second is also the unpushed default). Two causes:
+
+1. **Same seed.** On purpose, every arm draws the same random numbers. The text changes only where the push changes
+   a token's probability enough to cross the same draw.
+2. **The push is mostly shared.** A push the size of the state on 8 placeholder tokens mostly tells Qwen "something
+   odd is in the prompt". Its sound-specific part is small next to that, so all sounds fall into the same attractor.
+   The token readouts never showed this, because they subtract the average push. The free text did not.
+
+**The fix: contrastive speech**, in `stream.py` and `listen.py --gen`:
+
+  logits = l(nothing) + γ · ( l(this sound) − l(the average ESC-50 sound) ),  γ = 1.5, 3 seeds
+
+What every sound shares cancels. If nothing specific is left, Qwen says its unpushed sentence, which is an honest
+null. `stream.py` also prints the cosine of each moment with the average sound, so the shared part has a number.
+A check on a tiny Qwen confirms that pushing with the reference itself gives exactly the unpushed text.
+
 ## Stage 4: send something through and look, listen, read — `perceive.py`
 
 ```
@@ -441,6 +502,7 @@ or `run_all.bat`. Your own photos or sounds can replace the datasets: `--images 
 differentiable front end matches the real extractor, and the relay runs end to end from a word, a sound file and an image through vision and
 hearing stops. Language stops need Qwen and run only on the real machine.
 `python tests/test_listen.py`: the state routes on a planted world (above).
+`python tests/test_speech.py`: contrastive speech on a tiny Qwen3 (reference push = unpushed text exactly).
 `python tests/test_tci.py`: the phase vocoder keeps pitch (439 Hz) while scaling length by √3 either way, and the
 cross-context machinery recovers planted moving-average windows (0.1/0.3/0.8 s → 0.10/0.23/0.55 s). The simple 0.75
 threshold under-reads long windows by about a third. The paper uses a parametric fit, and the windows here should be

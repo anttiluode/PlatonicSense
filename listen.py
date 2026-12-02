@@ -23,7 +23,7 @@ For every clip the class's own words (dog/bark for 'dog', bell/bells/church for 
               hearing raises grunt" is removed); rank of the class's best word among ~English
               word tokens
   speech    : (--gen) for one clip per class, Qwen continues "The sound I just heard was" with the
-              push on the prompt, beside the same seed unpushed
+              push on the prompt, contrastively: l(nothing) + gamma (l(this clip) - l(average clip))
 
 And inside the hearing model alone: do its states live in its J-geometry? Gram correlation
 between class state centroids and the AST's own J-vectors for those classes' words.
@@ -168,6 +168,7 @@ def main():
     ap.add_argument("--k", type=int, default=6, help="words in the label route's percept")
     ap.add_argument("--scale", type=float, default=1.0)
     ap.add_argument("--gen", action="store_true", help="let Qwen speak for one clip per class")
+    ap.add_argument("--gamma", type=float, default=1.5, help="contrastive speech strength")
     ap.add_argument("--out", default="results/listen.json")
     a = ap.parse_args()
     add_projector_to_path(a.projector)
@@ -298,15 +299,25 @@ def main():
         print(f"   {c:17s} {', '.join(p1.get('top', [])[:5]):45s} | {', '.join(p2.get('top', [])[:5])}")
 
     if a.gen:
+        from receivers import PromptAdder, contrastive_generate
+        adder = PromptAdder(lm, meta["language"]["layer"])
         prompt = "The sound I just heard was"
-        print(f"\n== speech: \"{prompt}\" (push on the prompt only, same seed)")
-        print(f"   unpushed: {q.generate(tok, prompt).strip()}")
+        ids = tok(prompt, return_tensors="pt").input_ids.to(dev)
+        n = ids.shape[1]
+
+        def place(v):
+            A = np.zeros((n, v.shape[0]))
+            A[1:] = rq * a.scale * v / np.linalg.norm(v)
+            return torch.as_tensor(A, dtype=torch.float32, device=dev)
+
+        hubs = {r: np.mean([v / np.linalg.norm(v) for v in vec[r].values()], 0) for r in ("state-J", "state-fit")}
+        print(f"\n== speech: \"{prompt}\", push on the prompt only. Plain pushed text was nearly the same for "
+              f"every sound, so: contrastive, l(nothing) + {a.gamma} (l(this clip) - l(the average clip)), seed 0")
+        print(f"   unpushed: {contrastive_generate(lm, adder, tok, ids, None, None)}")
         for c in classes:
             i = next(i for i in sorted(vec["state-J"]) if cls[i] == c)
-            out = {}
-            for r in ("state-J", "state-fit"):
-                v = vec[r][i]
-                out[r] = q.generate(tok, prompt, rq * a.scale * v / np.linalg.norm(v)).strip().replace("\n", " ")
+            out = {r: contrastive_generate(lm, adder, tok, ids, place(vec[r][i]), place(hubs[r]), a.gamma)
+                   for r in ("state-J", "state-fit")}
             rep["speech"][c] = out
             print(f"   [{c}]\n      state-J  : {out['state-J']}\n      state-fit: {out['state-fit']}")
     save_json(rep, a.out)
