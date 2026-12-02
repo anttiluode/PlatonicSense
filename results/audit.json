@@ -1,0 +1,9354 @@
+{
+  "layers": [
+    4,
+    8,
+    14,
+    20,
+    23
+  ],
+  "n_clips": 184,
+  "classes": [
+    "airplane",
+    "breathing",
+    "brushing_teeth",
+    "can_opening",
+    "car_horn",
+    "cat",
+    "chainsaw",
+    "chirping_birds",
+    "church_bells",
+    "clapping",
+    "clock_alarm",
+    "clock_tick",
+    "coughing",
+    "cow",
+    "crackling_fire",
+    "crickets",
+    "crow",
+    "crying_baby",
+    "dog",
+    "door_wood_knock",
+    "drinking_sipping",
+    "engine",
+    "fireworks",
+    "footsteps",
+    "frog",
+    "glass_breaking",
+    "hand_saw",
+    "helicopter",
+    "hen",
+    "insects",
+    "keyboard_typing",
+    "laughing",
+    "mouse_click",
+    "pig",
+    "pouring_water",
+    "rain",
+    "rooster",
+    "sea_waves",
+    "sheep",
+    "thunderstorm",
+    "toilet_flush",
+    "train",
+    "vacuum_cleaner",
+    "washing_machine",
+    "water_drops",
+    "wind"
+  ],
+  "routes": {
+    "act->act L4": {
+      "raw": {
+        "n": 184,
+        "median_rank": 953.5,
+        "top1": 0.005434782608695652,
+        "top10": 0.043478260869565216,
+        "top100": 0.17391304347826086
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 1941.0,
+        "top1": 0.005434782608695652,
+        "top10": 0.04891304347826087,
+        "top100": 0.13043478260869565
+      },
+      "top": {
+        "airplane": [
+          "transformers",
+          "transformer",
+          "tornado",
+          "turbine",
+          "rotor",
+          "turbines"
+        ],
+        "breathing": [
+          "socket",
+          "sockets",
+          "locksmith",
+          "blackjack",
+          "clock",
+          "sock"
+        ],
+        "brushing_teeth": [
+          "palms",
+          "breathe",
+          "paj",
+          "sigh",
+          "pocket",
+          "pager"
+        ],
+        "can_opening": [
+          "alcohol",
+          "soda",
+          "glass",
+          "drink",
+          "champagne",
+          "glasses"
+        ],
+        "car_horn": [
+          "porcelain",
+          "glass",
+          "container",
+          "kitchen",
+          "vase",
+          "cup"
+        ],
+        "cat": [
+          "electrical",
+          "lightning",
+          "fireplace",
+          "bedside",
+          "toaster",
+          "wiring"
+        ],
+        "chainsaw": [
+          "cows",
+          "cow",
+          "washing",
+          "cocina",
+          "ranch",
+          "washer"
+        ],
+        "chirping_birds": [
+          "males",
+          "juven",
+          "calls",
+          "cris",
+          "cro",
+          "male"
+        ],
+        "church_bells": [
+          "hawk",
+          "hen",
+          "egret",
+          "pig",
+          "juven",
+          "bird"
+        ],
+        "clapping": [
+          "fireworks",
+          "firefighters",
+          "bombs",
+          "fires",
+          "guns",
+          "cannons"
+        ],
+        "clock_alarm": [
+          "driv",
+          "automotive",
+          "skate",
+          "indexing",
+          "parking",
+          "crank"
+        ],
+        "clock_tick": [
+          "fuse",
+          "heating",
+          "fridge",
+          "heater",
+          "circuit",
+          "fireplace"
+        ],
+        "coughing": [
+          "canine",
+          "dog",
+          "dogs",
+          "puppy",
+          "puppies",
+          "pupper"
+        ],
+        "cow": [
+          "sheep",
+          "sow",
+          "sac",
+          "pig",
+          "pigs",
+          "sdf"
+        ],
+        "crackling_fire": [
+          "rain",
+          "rainfall",
+          "raining",
+          "washing",
+          "dripping",
+          "torrent"
+        ],
+        "crickets": [
+          "mosquitoes",
+          "rain",
+          "wing",
+          "mosquito",
+          "rainfall",
+          "pond"
+        ],
+        "crow": [
+          "pouch",
+          "puppies",
+          "wag",
+          "breed",
+          "wang",
+          "hog"
+        ],
+        "crying_baby": [
+          "sow",
+          "canine",
+          "muc",
+          "sac",
+          "dog",
+          "hog"
+        ],
+        "dog": [
+          "calf",
+          "trot",
+          "moo",
+          "hog",
+          "wang",
+          "sow"
+        ],
+        "door_wood_knock": [
+          "bottle",
+          "containers",
+          "sockets",
+          "soda",
+          "bottled",
+          "cigarette"
+        ],
+        "drinking_sipping": [
+          "feet",
+          "frog",
+          "foot",
+          "frogs",
+          "footer",
+          "dog"
+        ],
+        "engine": [
+          "vacuum",
+          "cycl",
+          "tornado",
+          "hurricanes",
+          "rain",
+          "hurricane"
+        ],
+        "fireworks": [
+          "feet",
+          "footsteps",
+          "walks",
+          "steps",
+          "shoes",
+          "boots"
+        ],
+        "footsteps": [
+          "fireworks",
+          "explosions",
+          "explosives",
+          "deton",
+          "explosive",
+          "explosion"
+        ],
+        "frog": [
+          "crow",
+          "cougar",
+          "venom",
+          "predators",
+          "lion",
+          "euth"
+        ],
+        "glass_breaking": [
+          "clock",
+          "cock",
+          "locksmith",
+          "cooker",
+          "roommate",
+          "clocks"
+        ],
+        "hand_saw": [
+          "leash",
+          "toilet",
+          "bile",
+          "puppy",
+          "pupper",
+          "dog"
+        ],
+        "helicopter": [
+          "train",
+          "railway",
+          "trains",
+          "airport",
+          "bombers",
+          "turbine"
+        ],
+        "hen": [
+          "cock",
+          "cocaine",
+          "cocks",
+          "coc",
+          "kok",
+          "coke"
+        ],
+        "insects": [
+          "washer",
+          "washing",
+          "wash",
+          "plumber",
+          "shower",
+          "faucet"
+        ],
+        "keyboard_typing": [
+          "blackjack",
+          "champagne",
+          "liquor",
+          "bottle",
+          "drink",
+          "punch"
+        ],
+        "laughing": [
+          "dog",
+          "puppies",
+          "pupper",
+          "canine",
+          "puppy",
+          "dogs"
+        ],
+        "mouse_click": [
+          "fingers",
+          "patient",
+          "brushing",
+          "vaping",
+          "fingertips",
+          "teeth"
+        ],
+        "pig": [
+          "cock",
+          "cous",
+          "pouch",
+          "cocks",
+          "curled",
+          "cough"
+        ],
+        "pouring_water": [
+          "tea",
+          "toilet",
+          "overflow",
+          "drinking",
+          "cup",
+          "porcelain"
+        ],
+        "rain": [
+          "insects",
+          "cricket",
+          "birds",
+          "flights",
+          "bishops",
+          "wings"
+        ],
+        "rooster": [
+          "gob",
+          "pig",
+          "cabbage",
+          "lamb",
+          "omas",
+          "calf"
+        ],
+        "sea_waves": [
+          "rain",
+          "rainfall",
+          "raining",
+          "rains",
+          "pouring",
+          "pudd"
+        ],
+        "sheep": [
+          "cow",
+          "cows",
+          "calf",
+          "cattle",
+          "pasture",
+          "horns"
+        ],
+        "thunderstorm": [
+          "wind",
+          "winds",
+          "trees",
+          "windows",
+          "breeze",
+          "gust"
+        ],
+        "toilet_flush": [
+          "swim",
+          "waves",
+          "dolphin",
+          "splash",
+          "whales",
+          "swimming"
+        ],
+        "train": [
+          "pilot",
+          "pilots",
+          "rotor",
+          "engines",
+          "bomber",
+          "plane"
+        ],
+        "vacuum_cleaner": [
+          "engine",
+          "rpm",
+          "revolutions",
+          "seized",
+          "machining",
+          "diesel"
+        ],
+        "washing_machine": [
+          "blades",
+          "spinning",
+          "upholstery",
+          "rotating",
+          "motor",
+          "revolving"
+        ],
+        "water_drops": [
+          "dog",
+          "canine",
+          "watchdog",
+          "cat",
+          "crim",
+          "crow"
+        ],
+        "wind": [
+          "waves",
+          "seas",
+          "shoreline",
+          "whales",
+          "ships",
+          "boats"
+        ]
+      }
+    },
+    "act->act shuffled L4": {
+      "raw": {
+        "n": 184,
+        "median_rank": 4688.0,
+        "top1": 0.005434782608695652,
+        "top10": 0.016304347826086956,
+        "top100": 0.06521739130434782
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 11229.5,
+        "top1": 0.005434782608695652,
+        "top10": 0.005434782608695652,
+        "top100": 0.021739130434782608
+      },
+      "top": {
+        "airplane": [
+          "slugg",
+          "pest",
+          "peg",
+          "beetle",
+          "nymph",
+          "ticks"
+        ],
+        "breathing": [
+          "storms",
+          "explosions",
+          "thunder",
+          "wildfires",
+          "volcan",
+          "earthquakes"
+        ],
+        "brushing_teeth": [
+          "lungs",
+          "muc",
+          "cyst",
+          "respiratory",
+          "lung",
+          "bron"
+        ],
+        "can_opening": [
+          "skiing",
+          "breathing",
+          "hiking",
+          "winds",
+          "footsteps",
+          "storms"
+        ],
+        "car_horn": [
+          "explosions",
+          "deton",
+          "fireworks",
+          "guns",
+          "explosives",
+          "bombs"
+        ],
+        "cat": [
+          "paint",
+          "brush",
+          "sock",
+          "knitting",
+          "painting",
+          "kitchen"
+        ],
+        "chainsaw": [
+          "pig",
+          "pigs",
+          "farmer",
+          "pork",
+          "pigment",
+          "farmers"
+        ],
+        "chirping_birds": [
+          "abdomen",
+          "antenn",
+          "cerc",
+          "insect",
+          "buzzing",
+          "insects"
+        ],
+        "church_bells": [
+          "cat",
+          "cats",
+          "kitten",
+          "kittens",
+          "kitt",
+          "claws"
+        ],
+        "clapping": [
+          "wash",
+          "washing",
+          "washed",
+          "cast",
+          "launder",
+          "cups"
+        ],
+        "clock_alarm": [
+          "kenn",
+          "hawk",
+          "ske",
+          "flock",
+          "wolves",
+          "wolf"
+        ],
+        "clock_tick": [
+          "wings",
+          "cricket",
+          "wing",
+          "knight",
+          "beetle",
+          "blitz"
+        ],
+        "coughing": [
+          "fire",
+          "wind",
+          "wildfire",
+          "birds",
+          "forest",
+          "blaze"
+        ],
+        "cow": [
+          "cans",
+          "candy",
+          "can",
+          "cane",
+          "cocoa",
+          "cake"
+        ],
+        "crackling_fire": [
+          "gallon",
+          "champagne",
+          "gasoline",
+          "faucet",
+          "glass",
+          "washer"
+        ],
+        "crickets": [
+          "groove",
+          "cog",
+          "shoe",
+          "bog",
+          "shoes",
+          "footwear"
+        ],
+        "crow": [
+          "crow",
+          "wolf",
+          "cursor",
+          "fox",
+          "mouse",
+          "cub"
+        ],
+        "crying_baby": [
+          "cow",
+          "cattle",
+          "cows",
+          "horse",
+          "horses",
+          "tractor"
+        ],
+        "dog": [
+          "claw",
+          "paw",
+          "claws",
+          "teeth",
+          "toe",
+          "tooth"
+        ],
+        "door_wood_knock": [
+          "champagne",
+          "fireworks",
+          "deton",
+          "booze",
+          "explosives",
+          "firearms"
+        ],
+        "drinking_sipping": [
+          "wings",
+          "wing",
+          "migrate",
+          "airplanes",
+          "egret",
+          "frog"
+        ],
+        "engine": [
+          "drinking",
+          "drink",
+          "cups",
+          "drank",
+          "pouring",
+          "bottles"
+        ],
+        "fireworks": [
+          "rain",
+          "storm",
+          "storms",
+          "rainfall",
+          "weather",
+          "rotor"
+        ],
+        "footsteps": [
+          "rain",
+          "rainfall",
+          "rains",
+          "raining",
+          "hail",
+          "rainy"
+        ],
+        "frog": [
+          "wings",
+          "wing",
+          "feathers",
+          "chir",
+          "males",
+          "nests"
+        ],
+        "glass_breaking": [
+          "toilet",
+          "plumber",
+          "plumbing",
+          "dryer",
+          "pump",
+          "laundry"
+        ],
+        "hand_saw": [
+          "storms",
+          "winds",
+          "storm",
+          "drones",
+          "drilling",
+          "hurricane"
+        ],
+        "helicopter": [
+          "mouse",
+          "flea",
+          "mice",
+          "fur",
+          "cat",
+          "kittens"
+        ],
+        "hen": [
+          "comedian",
+          "laugh",
+          "laughs",
+          "laughter",
+          "laughing",
+          "humor"
+        ],
+        "insects": [
+          "sag",
+          "frog",
+          "tog",
+          "frogs",
+          "floppy",
+          "cog"
+        ],
+        "keyboard_typing": [
+          "breath",
+          "breathing",
+          "breathed",
+          "breathe",
+          "inhal",
+          "pulmonary"
+        ],
+        "laughing": [
+          "rotor",
+          "pilots",
+          "engines",
+          "rotating",
+          "rotations",
+          "turbine"
+        ],
+        "mouse_click": [
+          "rotor",
+          "blades",
+          "mower",
+          "helicopt",
+          "turbine",
+          "rotary"
+        ],
+        "pig": [
+          "ceiling",
+          "elevator",
+          "attic",
+          "spinner",
+          "washing",
+          "fan"
+        ],
+        "pouring_water": [
+          "glass",
+          "gears",
+          "skl",
+          "blade",
+          "mirror",
+          "numbered"
+        ],
+        "rain": [
+          "teeth",
+          "dentist",
+          "tooth",
+          "dental",
+          "patient",
+          "dent"
+        ],
+        "rooster": [
+          "dealership",
+          "vehicle",
+          "parking",
+          "automotive",
+          "car",
+          "parked"
+        ],
+        "sea_waves": [
+          "glass",
+          "glasses",
+          "wine",
+          "vase",
+          "bottles",
+          "gems"
+        ],
+        "sheep": [
+          "fire",
+          "flames",
+          "flame",
+          "burner",
+          "fireplace",
+          "burning"
+        ],
+        "thunderstorm": [
+          "wing",
+          "wings",
+          "nymph",
+          "pcb",
+          "pivot",
+          "beet"
+        ],
+        "toilet_flush": [
+          "washing",
+          "wash",
+          "laundering",
+          "washer",
+          "washed",
+          "laundry"
+        ],
+        "train": [
+          "venom",
+          "tendon",
+          "tus",
+          "tes",
+          "muscle",
+          "tiger"
+        ],
+        "vacuum_cleaner": [
+          "dog",
+          "bark",
+          "contagious",
+          "puppy",
+          "canine",
+          "dogs"
+        ],
+        "washing_machine": [
+          "frogs",
+          "frog",
+          "tad",
+          "pudd",
+          "ponds",
+          "jumps"
+        ],
+        "water_drops": [
+          "hawk",
+          "calls",
+          "cir",
+          "kald",
+          "owl",
+          "egret"
+        ],
+        "wind": [
+          "cans",
+          "bottles",
+          "bottle",
+          "cocktails",
+          "cider",
+          "champagne"
+        ]
+      }
+    },
+    "mean activation L4": {
+      "raw": {
+        "n": 184,
+        "median_rank": 1575.5,
+        "top1": 0.0,
+        "top10": 0.043478260869565216,
+        "top100": 0.10869565217391304
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 0.0,
+        "top1": 1.0,
+        "top10": 1.0,
+        "top100": 1.0
+      },
+      "top": {
+        "airplane": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "breathing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "brushing_teeth": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "can_opening": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "car_horn": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "cat": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "chainsaw": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "chirping_birds": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "church_bells": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "clapping": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "clock_alarm": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "clock_tick": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "coughing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "cow": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crackling_fire": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crickets": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crow": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crying_baby": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "dog": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "door_wood_knock": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "drinking_sipping": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "engine": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "fireworks": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "footsteps": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "frog": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "glass_breaking": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "hand_saw": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "helicopter": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "hen": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "insects": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "keyboard_typing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "laughing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "mouse_click": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "pig": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "pouring_water": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "rain": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "rooster": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "sea_waves": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "sheep": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "thunderstorm": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "toilet_flush": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "train": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "vacuum_cleaner": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "washing_machine": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "water_drops": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "wind": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ]
+      }
+    },
+    "oracle L4": {
+      "raw": {
+        "n": 184,
+        "median_rank": 0.0,
+        "top1": 0.9347826086956522,
+        "top10": 1.0,
+        "top100": 1.0
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 0.0,
+        "top1": 0.9130434782608695,
+        "top10": 1.0,
+        "top100": 1.0
+      },
+      "top": {
+        "airplane": [
+          "engines",
+          "pilots",
+          "plane",
+          "airplanes",
+          "airplane",
+          "fus"
+        ],
+        "breathing": [
+          "breathing",
+          "breath",
+          "lungs",
+          "respiratory",
+          "inhal",
+          "breathe"
+        ],
+        "brushing_teeth": [
+          "teeth",
+          "dentist",
+          "tooth",
+          "dental",
+          "enamel",
+          "gums"
+        ],
+        "can_opening": [
+          "can",
+          "cans",
+          "kann",
+          "canonical",
+          "canned",
+          "kan"
+        ],
+        "car_horn": [
+          "horn",
+          "horns",
+          "trumpet",
+          "unicorn",
+          "note",
+          "brass"
+        ],
+        "cat": [
+          "cat",
+          "kittens",
+          "cats",
+          "kitten",
+          "pur",
+          "paw"
+        ],
+        "chainsaw": [
+          "saw",
+          "seen",
+          "sees",
+          "see",
+          "teeth",
+          "saber"
+        ],
+        "chirping_birds": [
+          "birds",
+          "nests",
+          "calls",
+          "bird",
+          "nesting",
+          "migr"
+        ],
+        "church_bells": [
+          "bell",
+          "bells",
+          "school",
+          "monastery",
+          "church",
+          "toll"
+        ],
+        "clapping": [
+          "clap",
+          "cls",
+          "hand",
+          "palms",
+          "clazz",
+          "classe"
+        ],
+        "clock_alarm": [
+          "alarm",
+          "alarms",
+          "alarmed",
+          "alert",
+          "security",
+          "alarming"
+        ],
+        "clock_tick": [
+          "tick",
+          "ticks",
+          "ticking",
+          "clock",
+          "tik",
+          "mosquito"
+        ],
+        "coughing": [
+          "cough",
+          "pneumonia",
+          "lungs",
+          "lung",
+          "asthma",
+          "tuberculosis"
+        ],
+        "cow": [
+          "cow",
+          "calf",
+          "cows",
+          "moo",
+          "cattle",
+          "cud"
+        ],
+        "crackling_fire": [
+          "fire",
+          "flames",
+          "firefighters",
+          "firefighter",
+          "fires",
+          "fireplace"
+        ],
+        "crickets": [
+          "cricket",
+          "chir",
+          "males",
+          "cic",
+          "nymph",
+          "caste"
+        ],
+        "crow": [
+          "crow",
+          "crowned",
+          "crown",
+          "nests",
+          "cuckold",
+          "crowdfunding"
+        ],
+        "crying_baby": [
+          "baby",
+          "babies",
+          "parents",
+          "babys",
+          "pediatric",
+          "diaper"
+        ],
+        "dog": [
+          "dog",
+          "leash",
+          "dogs",
+          "bark",
+          "pupper",
+          "canine"
+        ],
+        "door_wood_knock": [
+          "knock",
+          "knocking",
+          "door",
+          "knocks",
+          "knocked",
+          "knob"
+        ],
+        "drinking_sipping": [
+          "drinking",
+          "drink",
+          "drank",
+          "drinks",
+          "drinkers",
+          "beverage"
+        ],
+        "engine": [
+          "engine",
+          "engines",
+          "diesel",
+          "turbo",
+          "fuel",
+          "exhaust"
+        ],
+        "fireworks": [
+          "fireworks",
+          "explosions",
+          "explosives",
+          "explosive",
+          "ignite",
+          "rockets"
+        ],
+        "footsteps": [
+          "footsteps",
+          "feet",
+          "steps",
+          "footwear",
+          "shoes",
+          "sneakers"
+        ],
+        "frog": [
+          "frog",
+          "frogs",
+          "tad",
+          "cro",
+          "amphib",
+          "ponds"
+        ],
+        "glass_breaking": [
+          "glass",
+          "glasses",
+          "vase",
+          "wine",
+          "shards",
+          "cup"
+        ],
+        "hand_saw": [
+          "saw",
+          "seen",
+          "sees",
+          "see",
+          "teeth",
+          "saber"
+        ],
+        "helicopter": [
+          "rotor",
+          "helicopt",
+          "helicopter",
+          "helicopters",
+          "blades",
+          "rot"
+        ],
+        "hen": [
+          "hen",
+          "coop",
+          "chicks",
+          "chicken",
+          "chick",
+          "chickens"
+        ],
+        "insects": [
+          "insect",
+          "insects",
+          "antenn",
+          "abdomen",
+          "larvae",
+          "cricket"
+        ],
+        "keyboard_typing": [
+          "typing",
+          "typed",
+          "typ",
+          "keyboard",
+          "keyboards",
+          "typings"
+        ],
+        "laughing": [
+          "laugh",
+          "laughs",
+          "laughed",
+          "laughter",
+          "humor",
+          "comedian"
+        ],
+        "mouse_click": [
+          "button",
+          "click",
+          "coin",
+          "buckle",
+          "switch",
+          "pill"
+        ],
+        "pig": [
+          "pig",
+          "pigs",
+          "pork",
+          "pigment",
+          "hog",
+          "sow"
+        ],
+        "pouring_water": [
+          "pour",
+          "poured",
+          "pours",
+          "pouring",
+          "drink",
+          "brewers"
+        ],
+        "rain": [
+          "rain",
+          "rainfall",
+          "rains",
+          "raining",
+          "rainy",
+          "patter"
+        ],
+        "rooster": [
+          "cock",
+          "cocks",
+          "kok",
+          "coch",
+          "cocaine",
+          "coc"
+        ],
+        "sea_waves": [
+          "waves",
+          "wave",
+          "ocean",
+          "oceans",
+          "seas",
+          "surfing"
+        ],
+        "sheep": [
+          "sheep",
+          "fleece",
+          "wool",
+          "lamb",
+          "shepherd",
+          "lam"
+        ],
+        "thunderstorm": [
+          "lightning",
+          "thunder",
+          "clouds",
+          "storm",
+          "storms",
+          "cloud"
+        ],
+        "toilet_flush": [
+          "toilet",
+          "flushing",
+          "toilets",
+          "flushed",
+          "flush",
+          "sewage"
+        ],
+        "train": [
+          "train",
+          "trains",
+          "railway",
+          "stations",
+          "station",
+          "rails"
+        ],
+        "vacuum_cleaner": [
+          "vacuum",
+          "vac",
+          "vacc",
+          "suction",
+          "evacuated",
+          "vak"
+        ],
+        "washing_machine": [
+          "washing",
+          "washer",
+          "wash",
+          "laundering",
+          "detergent",
+          "laundry"
+        ],
+        "water_drops": [
+          "drip",
+          "dri",
+          "dripping",
+          "dro",
+          "drainage",
+          "drib"
+        ],
+        "wind": [
+          "wind",
+          "winds",
+          "gust",
+          "trees",
+          "breeze",
+          "blowing"
+        ]
+      }
+    },
+    "act->act L8": {
+      "raw": {
+        "n": 184,
+        "median_rank": 673.0,
+        "top1": 0.0,
+        "top10": 0.021739130434782608,
+        "top100": 0.22282608695652173
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 1636.5,
+        "top1": 0.005434782608695652,
+        "top10": 0.021739130434782608,
+        "top100": 0.15217391304347827
+      },
+      "top": {
+        "airplane": [
+          "turbine",
+          "turbines",
+          "thunder",
+          "horn",
+          "turbulence",
+          "tornado"
+        ],
+        "breathing": [
+          "knocked",
+          "knock",
+          "cock",
+          "sock",
+          "knob",
+          "knocking"
+        ],
+        "brushing_teeth": [
+          "stap",
+          "scrape",
+          "sap",
+          "sift",
+          "saw",
+          "fibr"
+        ],
+        "can_opening": [
+          "glass",
+          "champagne",
+          "glasses",
+          "bottle",
+          "drink",
+          "soda"
+        ],
+        "car_horn": [
+          "cig",
+          "candle",
+          "cup",
+          "container",
+          "glass",
+          "cylinder"
+        ],
+        "cat": [
+          "fire",
+          "fireplace",
+          "firefight",
+          "wired",
+          "sink",
+          "firing"
+        ],
+        "chainsaw": [
+          "cows",
+          "cow",
+          "dairy",
+          "ranch",
+          "milk",
+          "cattle"
+        ],
+        "chirping_birds": [
+          "cris",
+          "cro",
+          "crc",
+          "cricket",
+          "crater",
+          "frog"
+        ],
+        "church_bells": [
+          "pig",
+          "hog",
+          "mare",
+          "trot",
+          "pigs",
+          "hawk"
+        ],
+        "clapping": [
+          "fireworks",
+          "fires",
+          "guns",
+          "firearms",
+          "bombs",
+          "firefighters"
+        ],
+        "clock_alarm": [
+          "tick",
+          "ticket",
+          "ticks",
+          "rack",
+          "teeth",
+          "crank"
+        ],
+        "clock_tick": [
+          "fuel",
+          "diesel",
+          "fire",
+          "fuse",
+          "firewall",
+          "firefight"
+        ],
+        "coughing": [
+          "dog",
+          "canine",
+          "dogs",
+          "puppy",
+          "puppies",
+          "pack"
+        ],
+        "cow": [
+          "sheep",
+          "pig",
+          "pigs",
+          "pasture",
+          "wool",
+          "sow"
+        ],
+        "crackling_fire": [
+          "rainfall",
+          "torrent",
+          "rain",
+          "torrents",
+          "raining",
+          "diesel"
+        ],
+        "crickets": [
+          "fish",
+          "pisc",
+          "trout",
+          "aquatic",
+          "fishes",
+          "fisheries"
+        ],
+        "crow": [
+          "rab",
+          "bab",
+          "puppy",
+          "puppies",
+          "dog",
+          "bob"
+        ],
+        "crying_baby": [
+          "sow",
+          "naw",
+          "wolves",
+          "sheep",
+          "sac",
+          "wag"
+        ],
+        "dog": [
+          "calf",
+          "trot",
+          "leash",
+          "tad",
+          "pups",
+          "tog"
+        ],
+        "door_wood_knock": [
+          "cigarette",
+          "cigarettes",
+          "cig",
+          "cylinder",
+          "cylinders",
+          "fingert"
+        ],
+        "drinking_sipping": [
+          "fire",
+          "frog",
+          "flames",
+          "frogs",
+          "flame",
+          "firebase"
+        ],
+        "engine": [
+          "rain",
+          "vacuum",
+          "faucet",
+          "rainfall",
+          "rains",
+          "drains"
+        ],
+        "fireworks": [
+          "birds",
+          "feet",
+          "footsteps",
+          "shoes",
+          "sandals",
+          "footwear"
+        ],
+        "footsteps": [
+          "fireworks",
+          "explosions",
+          "explosive",
+          "fire",
+          "explosives",
+          "deton"
+        ],
+        "frog": [
+          "crow",
+          "juvenile",
+          "bull",
+          "breeds",
+          "bird",
+          "hawk"
+        ],
+        "glass_breaking": [
+          "cock",
+          "cockpit",
+          "cocks",
+          "coke",
+          "cooker",
+          "knocked"
+        ],
+        "hand_saw": [
+          "toilet",
+          "wag",
+          "tumor",
+          "train",
+          "tumors",
+          "wagon"
+        ],
+        "helicopter": [
+          "turbine",
+          "cruise",
+          "turbines",
+          "aircraft",
+          "airplane",
+          "passengers"
+        ],
+        "hen": [
+          "cock",
+          "cocks",
+          "coc",
+          "cocaine",
+          "coke",
+          "kok"
+        ],
+        "insects": [
+          "washing",
+          "washer",
+          "soap",
+          "sales",
+          "tea",
+          "slicing"
+        ],
+        "keyboard_typing": [
+          "click",
+          "knock",
+          "fingers",
+          "fingert",
+          "button",
+          "clap"
+        ],
+        "laughing": [
+          "dog",
+          "puppy",
+          "puppies",
+          "pupper",
+          "cat",
+          "pup"
+        ],
+        "mouse_click": [
+          "tapping",
+          "brushing",
+          "blackjack",
+          "knitting",
+          "vaping",
+          "printing"
+        ],
+        "pig": [
+          "cock",
+          "cocks",
+          "cough",
+          "coc",
+          "cog",
+          "cob"
+        ],
+        "pouring_water": [
+          "tea",
+          "drink",
+          "drinking",
+          "toilet",
+          "cup",
+          "beer"
+        ],
+        "rain": [
+          "insects",
+          "earthquakes",
+          "birds",
+          "clips",
+          "beaches",
+          "drones"
+        ],
+        "rooster": [
+          "cup",
+          "cann",
+          "cabbage",
+          "lamb",
+          "cough",
+          "cass"
+        ],
+        "sea_waves": [
+          "rain",
+          "rainfall",
+          "pudd",
+          "rains",
+          "flood",
+          "raining"
+        ],
+        "sheep": [
+          "calf",
+          "cow",
+          "cows",
+          "calves",
+          "cattle",
+          "cowboy"
+        ],
+        "thunderstorm": [
+          "wind",
+          "winds",
+          "windy",
+          "flutter",
+          "airflow",
+          "gust"
+        ],
+        "toilet_flush": [
+          "swim",
+          "pisc",
+          "river",
+          "pour",
+          "poured",
+          "pours"
+        ],
+        "train": [
+          "helicopters",
+          "airplane",
+          "aircraft",
+          "helicopter",
+          "airplanes",
+          "pilots"
+        ],
+        "vacuum_cleaner": [
+          "engine",
+          "diesel",
+          "engines",
+          "turbine",
+          "derail",
+          "wagon"
+        ],
+        "washing_machine": [
+          "ticket",
+          "tickets",
+          "gearbox",
+          "wheels",
+          "axle",
+          "passenger"
+        ],
+        "water_drops": [
+          "cat",
+          "cats",
+          "watchdog",
+          "clock",
+          "dog",
+          "cursor"
+        ],
+        "wind": [
+          "waves",
+          "whales",
+          "wave",
+          "fisheries",
+          "shoreline",
+          "ocean"
+        ]
+      }
+    },
+    "act->act shuffled L8": {
+      "raw": {
+        "n": 184,
+        "median_rank": 4203.5,
+        "top1": 0.0,
+        "top10": 0.016304347826086956,
+        "top100": 0.05434782608695652
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 9766.0,
+        "top1": 0.0,
+        "top10": 0.0,
+        "top100": 0.02717391304347826
+      },
+      "top": {
+        "airplane": [
+          "pig",
+          "peg",
+          "pigment",
+          "pigs",
+          "paw",
+          "sag"
+        ],
+        "breathing": [
+          "fireworks",
+          "explosions",
+          "thunder",
+          "earthquakes",
+          "disasters",
+          "storms"
+        ],
+        "brushing_teeth": [
+          "cough",
+          "cyst",
+          "cps",
+          "coping",
+          "inhal",
+          "cervical"
+        ],
+        "can_opening": [
+          "breathing",
+          "trek",
+          "breath",
+          "breathe",
+          "breathed",
+          "hiking"
+        ],
+        "car_horn": [
+          "fireworks",
+          "explosions",
+          "deton",
+          "fires",
+          "eruption",
+          "explosives"
+        ],
+        "cat": [
+          "pig",
+          "river",
+          "fish",
+          "pigment",
+          "wine",
+          "drinkers"
+        ],
+        "chainsaw": [
+          "pig",
+          "pigs",
+          "pork",
+          "farmer",
+          "farmers",
+          "pigment"
+        ],
+        "chirping_birds": [
+          "ticks",
+          "insect",
+          "chir",
+          "insects",
+          "tick",
+          "larvae"
+        ],
+        "church_bells": [
+          "cat",
+          "cats",
+          "kitten",
+          "kittens",
+          "kitty",
+          "kitt"
+        ],
+        "clapping": [
+          "wash",
+          "cast",
+          "washing",
+          "cups",
+          "casts",
+          "washed"
+        ],
+        "clock_alarm": [
+          "birds",
+          "wolves",
+          "rho",
+          "flock",
+          "kenn",
+          "bird"
+        ],
+        "clock_tick": [
+          "cricket",
+          "motorcycle",
+          "wing",
+          "knight",
+          "engine",
+          "pygame"
+        ],
+        "coughing": [
+          "fire",
+          "wildfire",
+          "fires",
+          "firefighters",
+          "flames",
+          "burn"
+        ],
+        "cow": [
+          "can",
+          "cans",
+          "cann",
+          "cane",
+          "canned",
+          "kann"
+        ],
+        "crackling_fire": [
+          "vase",
+          "mug",
+          "glasses",
+          "gallon",
+          "bottles",
+          "glass"
+        ],
+        "crickets": [
+          "jug",
+          "jog",
+          "wagon",
+          "jogging",
+          "jar",
+          "jars"
+        ],
+        "crow": [
+          "fox",
+          "wolf",
+          "wolves",
+          "hawk",
+          "kak",
+          "bulls"
+        ],
+        "crying_baby": [
+          "cow",
+          "cows",
+          "cattle",
+          "livestock",
+          "horse",
+          "horses"
+        ],
+        "dog": [
+          "paw",
+          "claw",
+          "teeth",
+          "clk",
+          "stap",
+          "tooth"
+        ],
+        "door_wood_knock": [
+          "fireworks",
+          "booze",
+          "champagne",
+          "liquor",
+          "firearms",
+          "firearm"
+        ],
+        "drinking_sipping": [
+          "pig",
+          "pigs",
+          "airplane",
+          "locom",
+          "trains",
+          "pilots"
+        ],
+        "engine": [
+          "drinking",
+          "drink",
+          "drank",
+          "wine",
+          "drinks",
+          "drinkers"
+        ],
+        "fireworks": [
+          "rain",
+          "rains",
+          "rainfall",
+          "storm",
+          "weather",
+          "storms"
+        ],
+        "footsteps": [
+          "rain",
+          "rains",
+          "rainfall",
+          "raining",
+          "rainy",
+          "pudd"
+        ],
+        "frog": [
+          "wings",
+          "bird",
+          "wing",
+          "hawk",
+          "migr",
+          "chir"
+        ],
+        "glass_breaking": [
+          "toilet",
+          "laugh",
+          "loaf",
+          "laughs",
+          "laughter",
+          "toilets"
+        ],
+        "hand_saw": [
+          "drinking",
+          "drilling",
+          "drone",
+          "vaping",
+          "breathing",
+          "drones"
+        ],
+        "helicopter": [
+          "trout",
+          "tick",
+          "fish",
+          "tap",
+          "turtle",
+          "tad"
+        ],
+        "hen": [
+          "laugh",
+          "laughs",
+          "laughter",
+          "laughing",
+          "wolf",
+          "balloons"
+        ],
+        "insects": [
+          "frog",
+          "frogs",
+          "sag",
+          "sdf",
+          "hog",
+          "sponge"
+        ],
+        "keyboard_typing": [
+          "breathing",
+          "breath",
+          "respir",
+          "breathe",
+          "breathed",
+          "breat"
+        ],
+        "laughing": [
+          "squadron",
+          "airplanes",
+          "airplane",
+          "engines",
+          "pilots",
+          "rotor"
+        ],
+        "mouse_click": [
+          "helicopt",
+          "helicopters",
+          "helicopter",
+          "wagon",
+          "mower",
+          "rop"
+        ],
+        "pig": [
+          "airplane",
+          "airplanes",
+          "plane",
+          "airst",
+          "airl",
+          "aircraft"
+        ],
+        "pouring_water": [
+          "blade",
+          "blades",
+          "glass",
+          "skew",
+          "skl",
+          "glide"
+        ],
+        "rain": [
+          "teeth",
+          "dentist",
+          "tooth",
+          "dental",
+          "tea",
+          "trains"
+        ],
+        "rooster": [
+          "tooth",
+          "teeth",
+          "dental",
+          "dentist",
+          "torque",
+          "dent"
+        ],
+        "sea_waves": [
+          "glass",
+          "glasses",
+          "vase",
+          "wine",
+          "bottled",
+          "pottery"
+        ],
+        "sheep": [
+          "fire",
+          "flames",
+          "fireplace",
+          "firefighters",
+          "fires",
+          "furnace"
+        ],
+        "thunderstorm": [
+          "chicken",
+          "poultry",
+          "chickens",
+          "pivot",
+          "wing",
+          "hen"
+        ],
+        "toilet_flush": [
+          "washing",
+          "wash",
+          "washed",
+          "washer",
+          "laundry",
+          "laundering"
+        ],
+        "train": [
+          "teeth",
+          "tooth",
+          "venom",
+          "tendon",
+          "tes",
+          "toy"
+        ],
+        "vacuum_cleaner": [
+          "dog",
+          "frog",
+          "puppy",
+          "laughing",
+          "laugh",
+          "comedian"
+        ],
+        "washing_machine": [
+          "frogs",
+          "frog",
+          "amphib",
+          "tad",
+          "waterfall",
+          "pudd"
+        ],
+        "water_drops": [
+          "circus",
+          "hawk",
+          "cage",
+          "cir",
+          "airport",
+          "owl"
+        ],
+        "wind": [
+          "cans",
+          "can",
+          "cylinder",
+          "cylinders",
+          "cane",
+          "canned"
+        ]
+      }
+    },
+    "mean activation L8": {
+      "raw": {
+        "n": 184,
+        "median_rank": 1470.0,
+        "top1": 0.0,
+        "top10": 0.043478260869565216,
+        "top100": 0.1956521739130435
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 0.0,
+        "top1": 1.0,
+        "top10": 1.0,
+        "top100": 1.0
+      },
+      "top": {
+        "airplane": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "breathing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "brushing_teeth": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "can_opening": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "car_horn": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "cat": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "chainsaw": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "chirping_birds": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "church_bells": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "clapping": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "clock_alarm": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "clock_tick": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "coughing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "cow": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crackling_fire": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crickets": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crow": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crying_baby": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "dog": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "door_wood_knock": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "drinking_sipping": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "engine": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "fireworks": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "footsteps": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "frog": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "glass_breaking": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "hand_saw": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "helicopter": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "hen": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "insects": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "keyboard_typing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "laughing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "mouse_click": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "pig": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "pouring_water": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "rain": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "rooster": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "sea_waves": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "sheep": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "thunderstorm": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "toilet_flush": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "train": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "vacuum_cleaner": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "washing_machine": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "water_drops": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "wind": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ]
+      }
+    },
+    "oracle L8": {
+      "raw": {
+        "n": 184,
+        "median_rank": 0.0,
+        "top1": 1.0,
+        "top10": 1.0,
+        "top100": 1.0
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 0.0,
+        "top1": 0.9782608695652174,
+        "top10": 1.0,
+        "top100": 1.0
+      },
+      "top": {
+        "airplane": [
+          "pilots",
+          "plane",
+          "airplane",
+          "airplanes",
+          "pilot",
+          "passengers"
+        ],
+        "breathing": [
+          "breathing",
+          "breath",
+          "breathe",
+          "breathed",
+          "respir",
+          "respiratory"
+        ],
+        "brushing_teeth": [
+          "teeth",
+          "tooth",
+          "dentist",
+          "dental",
+          "dent",
+          "enamel"
+        ],
+        "can_opening": [
+          "can",
+          "cans",
+          "canonical",
+          "kann",
+          "kan",
+          "dapat"
+        ],
+        "car_horn": [
+          "horn",
+          "horns",
+          "unicorn",
+          "corn",
+          "trumpet",
+          "cuckold"
+        ],
+        "cat": [
+          "cat",
+          "kittens",
+          "cats",
+          "kitten",
+          "kitty",
+          "pur"
+        ],
+        "chainsaw": [
+          "saw",
+          "sees",
+          "seen",
+          "see",
+          "seeing",
+          "saber"
+        ],
+        "chirping_birds": [
+          "birds",
+          "bird",
+          "nests",
+          "avi",
+          "nest",
+          "feathers"
+        ],
+        "church_bells": [
+          "bell",
+          "bells",
+          "toll",
+          "tel",
+          "monastery",
+          "ringing"
+        ],
+        "clapping": [
+          "clap",
+          "cls",
+          "clas",
+          "slapped",
+          "clazz",
+          "slap"
+        ],
+        "clock_alarm": [
+          "alarm",
+          "alarms",
+          "alarmed",
+          "alert",
+          "alarming",
+          "alerts"
+        ],
+        "clock_tick": [
+          "tick",
+          "ticks",
+          "ticking",
+          "ticker",
+          "tic",
+          "tik"
+        ],
+        "coughing": [
+          "cough",
+          "pneumonia",
+          "lung",
+          "asthma",
+          "smoker",
+          "lungs"
+        ],
+        "cow": [
+          "cow",
+          "cows",
+          "calf",
+          "moo",
+          "cattle",
+          "herd"
+        ],
+        "crackling_fire": [
+          "fire",
+          "flames",
+          "fires",
+          "firefighters",
+          "firefight",
+          "firefighter"
+        ],
+        "crickets": [
+          "cricket",
+          "cic",
+          "chir",
+          "batting",
+          "outfield",
+          "bats"
+        ],
+        "crow": [
+          "crow",
+          "crown",
+          "crowd",
+          "crowds",
+          "crowned",
+          "crowdfunding"
+        ],
+        "crying_baby": [
+          "baby",
+          "babies",
+          "infant",
+          "babys",
+          "parents",
+          "mommy"
+        ],
+        "dog": [
+          "dog",
+          "leash",
+          "dogs",
+          "bark",
+          "pupper",
+          "kenn"
+        ],
+        "door_wood_knock": [
+          "knock",
+          "knocking",
+          "knocks",
+          "knocked",
+          "knob",
+          "door"
+        ],
+        "drinking_sipping": [
+          "drinking",
+          "drink",
+          "drank",
+          "drinkers",
+          "drinks",
+          "beverage"
+        ],
+        "engine": [
+          "engine",
+          "engines",
+          "diesel",
+          "fuel",
+          "turbo",
+          "combustion"
+        ],
+        "fireworks": [
+          "fireworks",
+          "explosives",
+          "explosions",
+          "fire",
+          "rockets",
+          "explosive"
+        ],
+        "footsteps": [
+          "footsteps",
+          "feet",
+          "footwear",
+          "steps",
+          "shoes",
+          "boots"
+        ],
+        "frog": [
+          "frog",
+          "frogs",
+          "tad",
+          "amphib",
+          "pond",
+          "ponds"
+        ],
+        "glass_breaking": [
+          "glass",
+          "glasses",
+          "transparency",
+          "vase",
+          "shards",
+          "wine"
+        ],
+        "hand_saw": [
+          "saw",
+          "sees",
+          "seen",
+          "see",
+          "seeing",
+          "saber"
+        ],
+        "helicopter": [
+          "helicopter",
+          "helicopt",
+          "helicopters",
+          "hel",
+          "rotor",
+          "pilot"
+        ],
+        "hen": [
+          "hen",
+          "chicken",
+          "chickens",
+          "coop",
+          "poultry",
+          "henne"
+        ],
+        "insects": [
+          "insect",
+          "insects",
+          "antenn",
+          "beetle",
+          "beet",
+          "larvae"
+        ],
+        "keyboard_typing": [
+          "typing",
+          "typed",
+          "typ",
+          "keyboard",
+          "typings",
+          "keyboards"
+        ],
+        "laughing": [
+          "laugh",
+          "laughs",
+          "laughter",
+          "laughed",
+          "laughing",
+          "humor"
+        ],
+        "mouse_click": [
+          "click",
+          "clicks",
+          "button",
+          "clicking",
+          "clickable",
+          "clicked"
+        ],
+        "pig": [
+          "pig",
+          "pigs",
+          "pork",
+          "pigment",
+          "hog",
+          "pixel"
+        ],
+        "pouring_water": [
+          "pour",
+          "poured",
+          "pours",
+          "pouring",
+          "liqu",
+          "bottles"
+        ],
+        "rain": [
+          "rain",
+          "rainfall",
+          "rains",
+          "raining",
+          "rainy",
+          "precipitation"
+        ],
+        "rooster": [
+          "cock",
+          "cocks",
+          "coc",
+          "kok",
+          "cocaine",
+          "coke"
+        ],
+        "sea_waves": [
+          "waves",
+          "wave",
+          "ocean",
+          "seas",
+          "oceans",
+          "sea"
+        ],
+        "sheep": [
+          "sheep",
+          "lamb",
+          "shepherd",
+          "wool",
+          "lam",
+          "fleece"
+        ],
+        "thunderstorm": [
+          "thunder",
+          "lightning",
+          "storm",
+          "storms",
+          "clouds",
+          "crashes"
+        ],
+        "toilet_flush": [
+          "toilet",
+          "toilets",
+          "flushing",
+          "sewage",
+          "flushed",
+          "toile"
+        ],
+        "train": [
+          "train",
+          "trains",
+          "station",
+          "railway",
+          "stations",
+          "rails"
+        ],
+        "vacuum_cleaner": [
+          "vacuum",
+          "vac",
+          "vacc",
+          "evacuated",
+          "vak",
+          "vacancy"
+        ],
+        "washing_machine": [
+          "washing",
+          "wash",
+          "washer",
+          "washed",
+          "laundry",
+          "laundering"
+        ],
+        "water_drops": [
+          "drip",
+          "dri",
+          "dripping",
+          "dro",
+          "drainage",
+          "drains"
+        ],
+        "wind": [
+          "wind",
+          "winds",
+          "blowing",
+          "breeze",
+          "gust",
+          "windy"
+        ]
+      }
+    },
+    "act->act L14": {
+      "raw": {
+        "n": 184,
+        "median_rank": 951.0,
+        "top1": 0.0,
+        "top10": 0.059782608695652176,
+        "top100": 0.21739130434782608
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 1852.0,
+        "top1": 0.0,
+        "top10": 0.02717391304347826,
+        "top100": 0.14673913043478262
+      },
+      "top": {
+        "airplane": [
+          "thunder",
+          "turbine",
+          "turbulence",
+          "turbines",
+          "tornado",
+          "tunnel"
+        ],
+        "breathing": [
+          "knock",
+          "knocked",
+          "knob",
+          "cock",
+          "cork",
+          "knocking"
+        ],
+        "brushing_teeth": [
+          "sap",
+          "zap",
+          "saw",
+          "saber",
+          "stap",
+          "slap"
+        ],
+        "can_opening": [
+          "glass",
+          "glasses",
+          "bottle",
+          "drink",
+          "bottles",
+          "champagne"
+        ],
+        "car_horn": [
+          "cig",
+          "cork",
+          "container",
+          "cylinder",
+          "mug",
+          "cup"
+        ],
+        "cat": [
+          "sink",
+          "wired",
+          "tick",
+          "kir",
+          "squir",
+          "ink"
+        ],
+        "chainsaw": [
+          "vegetable",
+          "vegetables",
+          "cows",
+          "cow",
+          "veg",
+          "dairy"
+        ],
+        "chirping_birds": [
+          "cris",
+          "crc",
+          "crater",
+          "cro",
+          "crt",
+          "cricket"
+        ],
+        "church_bells": [
+          "pig",
+          "pigs",
+          "hog",
+          "pid",
+          "trot",
+          "pigeon"
+        ],
+        "clapping": [
+          "fireworks",
+          "rainfall",
+          "rains",
+          "rain",
+          "pots",
+          "bombs"
+        ],
+        "clock_alarm": [
+          "crank",
+          "rack",
+          "tick",
+          "ank",
+          "inject",
+          "nail"
+        ],
+        "clock_tick": [
+          "diesel",
+          "fire",
+          "smoke",
+          "fuel",
+          "firefight",
+          "firewall"
+        ],
+        "coughing": [
+          "dog",
+          "puppy",
+          "pack",
+          "canine",
+          "puppies",
+          "dogs"
+        ],
+        "cow": [
+          "sheep",
+          "pig",
+          "sow",
+          "pasture",
+          "pigs",
+          "shepherd"
+        ],
+        "crackling_fire": [
+          "rain",
+          "washing",
+          "rainfall",
+          "diesel",
+          "washer",
+          "gasoline"
+        ],
+        "crickets": [
+          "fish",
+          "trout",
+          "pisc",
+          "aquatic",
+          "fishes",
+          "fisheries"
+        ],
+        "crow": [
+          "bab",
+          "hog",
+          "rab",
+          "dog",
+          "puppy",
+          "puppies"
+        ],
+        "crying_baby": [
+          "sow",
+          "wolves",
+          "dog",
+          "naw",
+          "wag",
+          "canine"
+        ],
+        "dog": [
+          "wag",
+          "calf",
+          "trot",
+          "leash",
+          "hog",
+          "paw"
+        ],
+        "door_wood_knock": [
+          "cigarette",
+          "cig",
+          "cigarettes",
+          "smoking",
+          "cylinder",
+          "cigar"
+        ],
+        "drinking_sipping": [
+          "frog",
+          "frogs",
+          "fox",
+          "foam",
+          "firebase",
+          "flames"
+        ],
+        "engine": [
+          "rain",
+          "rainfall",
+          "faucet",
+          "rains",
+          "vacuum",
+          "rainy"
+        ],
+        "fireworks": [
+          "shoes",
+          "footsteps",
+          "sandals",
+          "feet",
+          "footwear",
+          "swords"
+        ],
+        "footsteps": [
+          "fireworks",
+          "fire",
+          "fires",
+          "explosions",
+          "flames",
+          "explosion"
+        ],
+        "frog": [
+          "crow",
+          "bull",
+          "breeds",
+          "hen",
+          "hawk",
+          "cro"
+        ],
+        "glass_breaking": [
+          "cock",
+          "knock",
+          "knocked",
+          "cooker",
+          "cocks",
+          "coke"
+        ],
+        "hand_saw": [
+          "toilet",
+          "wag",
+          "trot",
+          "pups",
+          "leash",
+          "tart"
+        ],
+        "helicopter": [
+          "cruise",
+          "turbine",
+          "passengers",
+          "airplane",
+          "ship",
+          "turbines"
+        ],
+        "hen": [
+          "cock",
+          "cocks",
+          "coc",
+          "cocaine",
+          "coke",
+          "kok"
+        ],
+        "insects": [
+          "washing",
+          "washer",
+          "soap",
+          "wash",
+          "sales",
+          "slicing"
+        ],
+        "keyboard_typing": [
+          "click",
+          "clicks",
+          "klik",
+          "clickable",
+          "knock",
+          "clic"
+        ],
+        "laughing": [
+          "dog",
+          "puppy",
+          "puppies",
+          "canine",
+          "pupper",
+          "dogs"
+        ],
+        "mouse_click": [
+          "vaping",
+          "smoking",
+          "brushing",
+          "tapping",
+          "knitting",
+          "writing"
+        ],
+        "pig": [
+          "cock",
+          "cocks",
+          "cough",
+          "cog",
+          "cob",
+          "cous"
+        ],
+        "pouring_water": [
+          "tea",
+          "toilet",
+          "drinking",
+          "drink",
+          "toilets",
+          "drinks"
+        ],
+        "rain": [
+          "earthquakes",
+          "crystals",
+          "cones",
+          "plates",
+          "insects",
+          "satellites"
+        ],
+        "rooster": [
+          "cann",
+          "cup",
+          "cabbage",
+          "lamb",
+          "cass",
+          "gluten"
+        ],
+        "sea_waves": [
+          "rain",
+          "rainfall",
+          "pudd",
+          "drainage",
+          "rains",
+          "waterfall"
+        ],
+        "sheep": [
+          "calf",
+          "cow",
+          "cows",
+          "calves",
+          "wagon",
+          "cattle"
+        ],
+        "thunderstorm": [
+          "wind",
+          "windy",
+          "winds",
+          "breeze",
+          "airflow",
+          "gust"
+        ],
+        "toilet_flush": [
+          "river",
+          "swim",
+          "poured",
+          "pour",
+          "rivers",
+          "aquatic"
+        ],
+        "train": [
+          "helicopter",
+          "helicopters",
+          "airplane",
+          "helicopt",
+          "helm",
+          "rotor"
+        ],
+        "vacuum_cleaner": [
+          "engine",
+          "diesel",
+          "washer",
+          "engines",
+          "wagon",
+          "motor"
+        ],
+        "washing_machine": [
+          "passengers",
+          "ticket",
+          "passenger",
+          "gearbox",
+          "tickets",
+          "railway"
+        ],
+        "water_drops": [
+          "dog",
+          "watchdog",
+          "cat",
+          "clock",
+          "dogs",
+          "cursor"
+        ],
+        "wind": [
+          "waves",
+          "wave",
+          "whales",
+          "seas",
+          "ships",
+          "oceans"
+        ]
+      }
+    },
+    "act->act shuffled L14": {
+      "raw": {
+        "n": 184,
+        "median_rank": 3953.0,
+        "top1": 0.0,
+        "top10": 0.005434782608695652,
+        "top100": 0.09239130434782608
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 10667.0,
+        "top1": 0.0,
+        "top10": 0.0,
+        "top100": 0.016304347826086956
+      },
+      "top": {
+        "airplane": [
+          "pig",
+          "peg",
+          "pigs",
+          "sag",
+          "pigment",
+          "hog"
+        ],
+        "breathing": [
+          "thunder",
+          "fireworks",
+          "storms",
+          "earthquakes",
+          "explosions",
+          "rainfall"
+        ],
+        "brushing_teeth": [
+          "cough",
+          "cps",
+          "cyst",
+          "lungs",
+          "asthma",
+          "coping"
+        ],
+        "can_opening": [
+          "breathing",
+          "breath",
+          "breathe",
+          "breathed",
+          "respir",
+          "vaping"
+        ],
+        "car_horn": [
+          "fireworks",
+          "deton",
+          "fires",
+          "explosions",
+          "eruption",
+          "fire"
+        ],
+        "cat": [
+          "pig",
+          "pigment",
+          "wine",
+          "drinkers",
+          "river",
+          "drinking"
+        ],
+        "chainsaw": [
+          "pig",
+          "pigs",
+          "pork",
+          "pigment",
+          "farmer",
+          "farmers"
+        ],
+        "chirping_birds": [
+          "ticks",
+          "tick",
+          "insect",
+          "spider",
+          "flea",
+          "beetle"
+        ],
+        "church_bells": [
+          "cat",
+          "cats",
+          "kitt",
+          "kitty",
+          "kitten",
+          "kittens"
+        ],
+        "clapping": [
+          "cast",
+          "casts",
+          "wash",
+          "caster",
+          "casting",
+          "cil"
+        ],
+        "clock_alarm": [
+          "rho",
+          "docks",
+          "dock",
+          "ske",
+          "wolf",
+          "lambda"
+        ],
+        "clock_tick": [
+          "motorcycle",
+          "knight",
+          "knights",
+          "engine",
+          "pygame",
+          "drinking"
+        ],
+        "coughing": [
+          "bird",
+          "birds",
+          "wildfire",
+          "flock",
+          "fire",
+          "wildfires"
+        ],
+        "cow": [
+          "cans",
+          "can",
+          "cane",
+          "cann",
+          "cav",
+          "canned"
+        ],
+        "crackling_fire": [
+          "mug",
+          "vase",
+          "gallon",
+          "glass",
+          "wash",
+          "jug"
+        ],
+        "crickets": [
+          "wagon",
+          "jug",
+          "jog",
+          "jogging",
+          "bog",
+          "wag"
+        ],
+        "crow": [
+          "twitter",
+          "wolf",
+          "tweet",
+          "hawk",
+          "tick",
+          "kak"
+        ],
+        "crying_baby": [
+          "cow",
+          "cattle",
+          "cows",
+          "passengers",
+          "vehicle",
+          "cabin"
+        ],
+        "dog": [
+          "sap",
+          "snap",
+          "snapped",
+          "stap",
+          "snapping",
+          "slapped"
+        ],
+        "door_wood_knock": [
+          "fireworks",
+          "booze",
+          "champagne",
+          "liquor",
+          "balloons",
+          "celebr"
+        ],
+        "drinking_sipping": [
+          "frog",
+          "swim",
+          "pig",
+          "lake",
+          "amphib",
+          "locom"
+        ],
+        "engine": [
+          "drinking",
+          "drink",
+          "drinks",
+          "drank",
+          "drinkers",
+          "wine"
+        ],
+        "fireworks": [
+          "rain",
+          "rainfall",
+          "rains",
+          "rainy",
+          "precipitation",
+          "storm"
+        ],
+        "footsteps": [
+          "rain",
+          "rainfall",
+          "rains",
+          "rainy",
+          "raining",
+          "lake"
+        ],
+        "frog": [
+          "wings",
+          "pig",
+          "pige",
+          "wing",
+          "pigeon",
+          "pigs"
+        ],
+        "glass_breaking": [
+          "laugh",
+          "toilet",
+          "laughs",
+          "loaf",
+          "laughter",
+          "toilets"
+        ],
+        "hand_saw": [
+          "drinking",
+          "drink",
+          "drilling",
+          "vaping",
+          "drawing",
+          "drinks"
+        ],
+        "helicopter": [
+          "insect",
+          "tweet",
+          "mouse",
+          "tick",
+          "trout",
+          "telephone"
+        ],
+        "hen": [
+          "laugh",
+          "laughs",
+          "laughter",
+          "laughing",
+          "coy",
+          "cougar"
+        ],
+        "insects": [
+          "sag",
+          "hog",
+          "frog",
+          "wag",
+          "tog",
+          "jig"
+        ],
+        "keyboard_typing": [
+          "breathing",
+          "breath",
+          "breathe",
+          "respir",
+          "breathed",
+          "inhal"
+        ],
+        "laughing": [
+          "airplane",
+          "rotor",
+          "chassis",
+          "cavalry",
+          "airplanes",
+          "squadron"
+        ],
+        "mouse_click": [
+          "helicopt",
+          "pup",
+          "helicopters",
+          "helicopter",
+          "jeep",
+          "coop"
+        ],
+        "pig": [
+          "plugin",
+          "plugs",
+          "plugins",
+          "plut",
+          "plug",
+          "airplane"
+        ],
+        "pouring_water": [
+          "glass",
+          "blade",
+          "blades",
+          "glide",
+          "glasses",
+          "grille"
+        ],
+        "rain": [
+          "teeth",
+          "tooth",
+          "dentist",
+          "dental",
+          "tea",
+          "teas"
+        ],
+        "rooster": [
+          "tooth",
+          "teeth",
+          "dental",
+          "tors",
+          "dentist",
+          "dent"
+        ],
+        "sea_waves": [
+          "glass",
+          "glasses",
+          "vase",
+          "zinc",
+          "tess",
+          "slicing"
+        ],
+        "sheep": [
+          "fire",
+          "firefighters",
+          "flames",
+          "firefighter",
+          "furnace",
+          "fires"
+        ],
+        "thunderstorm": [
+          "chicken",
+          "hen",
+          "chickens",
+          "poultry",
+          "wing",
+          "pcb"
+        ],
+        "toilet_flush": [
+          "washing",
+          "wash",
+          "washed",
+          "laundry",
+          "washer",
+          "laundering"
+        ],
+        "train": [
+          "teeth",
+          "fing",
+          "tooth",
+          "venom",
+          "bitten",
+          "dentist"
+        ],
+        "vacuum_cleaner": [
+          "dog",
+          "puppy",
+          "dogs",
+          "laugh",
+          "laughing",
+          "frog"
+        ],
+        "washing_machine": [
+          "frogs",
+          "frog",
+          "amphib",
+          "birds",
+          "wings",
+          "spiders"
+        ],
+        "water_drops": [
+          "cage",
+          "cages",
+          "helicopter",
+          "airport",
+          "hawk",
+          "circus"
+        ],
+        "wind": [
+          "cans",
+          "can",
+          "canned",
+          "cylinder",
+          "cylinders",
+          "cane"
+        ]
+      }
+    },
+    "mean activation L14": {
+      "raw": {
+        "n": 184,
+        "median_rank": 1443.0,
+        "top1": 0.0,
+        "top10": 0.043478260869565216,
+        "top100": 0.17391304347826086
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 0.0,
+        "top1": 1.0,
+        "top10": 1.0,
+        "top100": 1.0
+      },
+      "top": {
+        "airplane": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "breathing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "brushing_teeth": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "can_opening": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "car_horn": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "cat": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "chainsaw": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "chirping_birds": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "church_bells": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "clapping": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "clock_alarm": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "clock_tick": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "coughing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "cow": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crackling_fire": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crickets": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crow": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crying_baby": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "dog": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "door_wood_knock": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "drinking_sipping": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "engine": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "fireworks": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "footsteps": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "frog": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "glass_breaking": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "hand_saw": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "helicopter": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "hen": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "insects": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "keyboard_typing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "laughing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "mouse_click": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "pig": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "pouring_water": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "rain": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "rooster": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "sea_waves": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "sheep": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "thunderstorm": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "toilet_flush": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "train": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "vacuum_cleaner": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "washing_machine": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "water_drops": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "wind": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ]
+      }
+    },
+    "oracle L14": {
+      "raw": {
+        "n": 184,
+        "median_rank": 0.0,
+        "top1": 1.0,
+        "top10": 1.0,
+        "top100": 1.0
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 0.0,
+        "top1": 1.0,
+        "top10": 1.0,
+        "top100": 1.0
+      },
+      "top": {
+        "airplane": [
+          "airplane",
+          "plane",
+          "pilots",
+          "airplanes",
+          "pilot",
+          "planes"
+        ],
+        "breathing": [
+          "breathing",
+          "breathe",
+          "breath",
+          "breathed",
+          "respir",
+          "lungs"
+        ],
+        "brushing_teeth": [
+          "teeth",
+          "tooth",
+          "dental",
+          "dentist",
+          "dent",
+          "enamel"
+        ],
+        "can_opening": [
+          "can",
+          "cans",
+          "kann",
+          "canonical",
+          "kan",
+          "dapat"
+        ],
+        "car_horn": [
+          "horn",
+          "horns",
+          "corn",
+          "horny",
+          "unicorn",
+          "blown"
+        ],
+        "cat": [
+          "cat",
+          "cats",
+          "kittens",
+          "kitten",
+          "kitty",
+          "kitt"
+        ],
+        "chainsaw": [
+          "saw",
+          "seen",
+          "sees",
+          "see",
+          "seeing",
+          "saber"
+        ],
+        "chirping_birds": [
+          "birds",
+          "bird",
+          "nests",
+          "avi",
+          "feathers",
+          "chicks"
+        ],
+        "church_bells": [
+          "bell",
+          "bells",
+          "tel",
+          "toll",
+          "ringing",
+          "tele"
+        ],
+        "clapping": [
+          "clap",
+          "clas",
+          "cls",
+          "clazz",
+          "slap",
+          "clamp"
+        ],
+        "clock_alarm": [
+          "alarm",
+          "alarms",
+          "alert",
+          "alarmed",
+          "alerts",
+          "alarming"
+        ],
+        "clock_tick": [
+          "tick",
+          "ticks",
+          "ticking",
+          "tik",
+          "ticker",
+          "clock"
+        ],
+        "coughing": [
+          "cough",
+          "pneumonia",
+          "lung",
+          "asthma",
+          "smoker",
+          "lungs"
+        ],
+        "cow": [
+          "cow",
+          "cows",
+          "cattle",
+          "calf",
+          "moo",
+          "dairy"
+        ],
+        "crackling_fire": [
+          "fire",
+          "fires",
+          "flames",
+          "firefighters",
+          "fireplace",
+          "firefight"
+        ],
+        "crickets": [
+          "cricket",
+          "batting",
+          "bats",
+          "chir",
+          "crab",
+          "cic"
+        ],
+        "crow": [
+          "crow",
+          "crowd",
+          "crown",
+          "crowds",
+          "crowned",
+          "crowdfunding"
+        ],
+        "crying_baby": [
+          "baby",
+          "babies",
+          "infant",
+          "infants",
+          "newborn",
+          "diaper"
+        ],
+        "dog": [
+          "dog",
+          "dogs",
+          "leash",
+          "canine",
+          "pupper",
+          "puppy"
+        ],
+        "door_wood_knock": [
+          "knock",
+          "knocking",
+          "knocks",
+          "knocked",
+          "knob",
+          "knockout"
+        ],
+        "drinking_sipping": [
+          "drinking",
+          "drink",
+          "drank",
+          "drinkers",
+          "drinks",
+          "beverage"
+        ],
+        "engine": [
+          "engine",
+          "engines",
+          "fuel",
+          "diesel",
+          "motor",
+          "combustion"
+        ],
+        "fireworks": [
+          "fireworks",
+          "fire",
+          "fires",
+          "firefighters",
+          "rockets",
+          "explosives"
+        ],
+        "footsteps": [
+          "footsteps",
+          "feet",
+          "footwear",
+          "steps",
+          "shoes",
+          "foot"
+        ],
+        "frog": [
+          "frog",
+          "frogs",
+          "tad",
+          "amphib",
+          "pond",
+          "ponds"
+        ],
+        "glass_breaking": [
+          "glass",
+          "glasses",
+          "transparency",
+          "shards",
+          "transparent",
+          "vase"
+        ],
+        "hand_saw": [
+          "saw",
+          "seen",
+          "sees",
+          "see",
+          "seeing",
+          "saber"
+        ],
+        "helicopter": [
+          "helicopter",
+          "helicopt",
+          "hel",
+          "helicopters",
+          "rotor",
+          "pilot"
+        ],
+        "hen": [
+          "hen",
+          "chicken",
+          "chickens",
+          "poultry",
+          "henne",
+          "coop"
+        ],
+        "insects": [
+          "insect",
+          "insects",
+          "beetle",
+          "antenn",
+          "mosquito",
+          "bugs"
+        ],
+        "keyboard_typing": [
+          "typing",
+          "typ",
+          "typed",
+          "typings",
+          "types",
+          "keyboard"
+        ],
+        "laughing": [
+          "laugh",
+          "laughs",
+          "laughter",
+          "laughing",
+          "laughed",
+          "humor"
+        ],
+        "mouse_click": [
+          "click",
+          "clicks",
+          "clickable",
+          "clicking",
+          "clicked",
+          "klik"
+        ],
+        "pig": [
+          "pig",
+          "pigs",
+          "pigment",
+          "pork",
+          "hog",
+          "pixel"
+        ],
+        "pouring_water": [
+          "pour",
+          "poured",
+          "pours",
+          "pouring",
+          "drink",
+          "bottles"
+        ],
+        "rain": [
+          "rain",
+          "rainfall",
+          "rains",
+          "raining",
+          "rainy",
+          "precipitation"
+        ],
+        "rooster": [
+          "cock",
+          "cocks",
+          "coc",
+          "kok",
+          "coke",
+          "cocaine"
+        ],
+        "sea_waves": [
+          "waves",
+          "wave",
+          "ocean",
+          "seas",
+          "sea",
+          "oceans"
+        ],
+        "sheep": [
+          "sheep",
+          "lamb",
+          "shepherd",
+          "lam",
+          "wool",
+          "fleece"
+        ],
+        "thunderstorm": [
+          "thunder",
+          "lightning",
+          "storm",
+          "storms",
+          "clouds",
+          "cloud"
+        ],
+        "toilet_flush": [
+          "toilet",
+          "toilets",
+          "bathroom",
+          "restroom",
+          "toile",
+          "sewage"
+        ],
+        "train": [
+          "train",
+          "trains",
+          "railway",
+          "rails",
+          "station",
+          "railways"
+        ],
+        "vacuum_cleaner": [
+          "vacuum",
+          "vac",
+          "vacc",
+          "evacuated",
+          "vak",
+          "vacancy"
+        ],
+        "washing_machine": [
+          "washing",
+          "wash",
+          "washer",
+          "washed",
+          "laundry",
+          "laundering"
+        ],
+        "water_drops": [
+          "drip",
+          "dri",
+          "dripping",
+          "dro",
+          "drain",
+          "drop"
+        ],
+        "wind": [
+          "wind",
+          "winds",
+          "windy",
+          "turbines",
+          "breeze",
+          "gust"
+        ]
+      }
+    },
+    "act->act L20": {
+      "raw": {
+        "n": 184,
+        "median_rank": 577.0,
+        "top1": 0.005434782608695652,
+        "top10": 0.07608695652173914,
+        "top100": 0.27717391304347827
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 1297.0,
+        "top1": 0.005434782608695652,
+        "top10": 0.010869565217391304,
+        "top100": 0.15760869565217392
+      },
+      "top": {
+        "airplane": [
+          "thunder",
+          "horn",
+          "turbine",
+          "turbines",
+          "wind",
+          "storm"
+        ],
+        "breathing": [
+          "knocked",
+          "knock",
+          "cock",
+          "knocking",
+          "kok",
+          "cork"
+        ],
+        "brushing_teeth": [
+          "saw",
+          "see",
+          "sees",
+          "saber",
+          "seeing",
+          "sour"
+        ],
+        "can_opening": [
+          "drink",
+          "glass",
+          "glasses",
+          "drinks",
+          "bottle",
+          "bottles"
+        ],
+        "car_horn": [
+          "glass",
+          "glasses",
+          "vase",
+          "bottle",
+          "jar",
+          "potassium"
+        ],
+        "cat": [
+          "flooding",
+          "dripping",
+          "fire",
+          "dri",
+          "drip",
+          "thunder"
+        ],
+        "chainsaw": [
+          "cow",
+          "cows",
+          "ranch",
+          "cattle",
+          "vacuum",
+          "calf"
+        ],
+        "chirping_birds": [
+          "cid",
+          "cnn",
+          "frogs",
+          "frog",
+          "cro",
+          "crow"
+        ],
+        "church_bells": [
+          "hawk",
+          "hog",
+          "pigs",
+          "hen",
+          "horn",
+          "pig"
+        ],
+        "clapping": [
+          "fireworks",
+          "rainfall",
+          "rain",
+          "footwear",
+          "rains",
+          "firefighters"
+        ],
+        "clock_alarm": [
+          "inject",
+          "injector",
+          "ticking",
+          "dot",
+          "tick",
+          "dash"
+        ],
+        "clock_tick": [
+          "fuel",
+          "fire",
+          "deton",
+          "firefight",
+          "diesel",
+          "firewall"
+        ],
+        "coughing": [
+          "dog",
+          "puppy",
+          "puppies",
+          "dogs",
+          "canine",
+          "kick"
+        ],
+        "cow": [
+          "sheep",
+          "goat",
+          "pig",
+          "sow",
+          "pigs",
+          "hog"
+        ],
+        "crackling_fire": [
+          "rain",
+          "rainfall",
+          "raining",
+          "washing",
+          "rains",
+          "rainy"
+        ],
+        "crickets": [
+          "irrigation",
+          "mosquito",
+          "wastewater",
+          "insect",
+          "mosquitoes",
+          "vortex"
+        ],
+        "crow": [
+          "puppy",
+          "puppies",
+          "dog",
+          "hog",
+          "calf",
+          "sow"
+        ],
+        "crying_baby": [
+          "sheep",
+          "lamb",
+          "dog",
+          "canine",
+          "cough",
+          "sow"
+        ],
+        "dog": [
+          "calf",
+          "hog",
+          "sow",
+          "pigs",
+          "frog",
+          "cougar"
+        ],
+        "door_wood_knock": [
+          "dripping",
+          "glass",
+          "drip",
+          "glasses",
+          "pinch",
+          "cylinder"
+        ],
+        "drinking_sipping": [
+          "frogs",
+          "fox",
+          "frog",
+          "panda",
+          "firebase",
+          "foam"
+        ],
+        "engine": [
+          "vacuum",
+          "vacc",
+          "vortex",
+          "rain",
+          "vac",
+          "vacancy"
+        ],
+        "fireworks": [
+          "feet",
+          "footsteps",
+          "foot",
+          "footwear",
+          "shoes",
+          "footprint"
+        ],
+        "footsteps": [
+          "fireworks",
+          "fire",
+          "fires",
+          "explosions",
+          "wildfire",
+          "flames"
+        ],
+        "frog": [
+          "hawk",
+          "crow",
+          "hen",
+          "breeds",
+          "veterin",
+          "horn"
+        ],
+        "glass_breaking": [
+          "cock",
+          "cocks",
+          "kok",
+          "cocaine",
+          "cockpit",
+          "knocking"
+        ],
+        "hand_saw": [
+          "toilet",
+          "pig",
+          "pigs",
+          "toilets",
+          "hog",
+          "train"
+        ],
+        "helicopter": [
+          "passengers",
+          "cruise",
+          "passenger",
+          "turbine",
+          "airplane",
+          "airplanes"
+        ],
+        "hen": [
+          "cock",
+          "cocks",
+          "kok",
+          "coc",
+          "cig",
+          "coch"
+        ],
+        "insects": [
+          "washing",
+          "washer",
+          "firefighter",
+          "slicing",
+          "soap",
+          "slice"
+        ],
+        "keyboard_typing": [
+          "click",
+          "knock",
+          "fingers",
+          "hit",
+          "clap",
+          "knocked"
+        ],
+        "laughing": [
+          "dog",
+          "puppy",
+          "canine",
+          "puppies",
+          "dogs",
+          "pups"
+        ],
+        "mouse_click": [
+          "drinking",
+          "tapping",
+          "smoking",
+          "typing",
+          "vaping",
+          "fingertips"
+        ],
+        "pig": [
+          "cock",
+          "cocks",
+          "cough",
+          "kok",
+          "coff",
+          "cob"
+        ],
+        "pouring_water": [
+          "toilet",
+          "drinking",
+          "dental",
+          "drink",
+          "tea",
+          "drinks"
+        ],
+        "rain": [
+          "earthquakes",
+          "satellites",
+          "eclips",
+          "guitars",
+          "orbits",
+          "beams"
+        ],
+        "rooster": [
+          "hen",
+          "pig",
+          "poultry",
+          "chicken",
+          "bottle",
+          "broth"
+        ],
+        "sea_waves": [
+          "rain",
+          "rainfall",
+          "toilet",
+          "rains",
+          "toilets",
+          "rainy"
+        ],
+        "sheep": [
+          "cow",
+          "calf",
+          "cows",
+          "calves",
+          "cattle",
+          "cowboy"
+        ],
+        "thunderstorm": [
+          "wind",
+          "winds",
+          "windy",
+          "breeze",
+          "gust",
+          "airflow"
+        ],
+        "toilet_flush": [
+          "pour",
+          "poured",
+          "pours",
+          "pouring",
+          "river",
+          "rivers"
+        ],
+        "train": [
+          "rotor",
+          "airplane",
+          "helicopters",
+          "helicopter",
+          "rpm",
+          "passengers"
+        ],
+        "vacuum_cleaner": [
+          "engine",
+          "engines",
+          "wagon",
+          "motor",
+          "rotor",
+          "axle"
+        ],
+        "washing_machine": [
+          "vacuum",
+          "vac",
+          "ticket",
+          "passenger",
+          "tickets",
+          "railway"
+        ],
+        "water_drops": [
+          "dog",
+          "cat",
+          "dogs",
+          "cats",
+          "fox",
+          "kitty"
+        ],
+        "wind": [
+          "waves",
+          "wave",
+          "storms",
+          "beaches",
+          "hurricanes",
+          "ships"
+        ]
+      }
+    },
+    "act->act shuffled L20": {
+      "raw": {
+        "n": 184,
+        "median_rank": 3062.5,
+        "top1": 0.0,
+        "top10": 0.02717391304347826,
+        "top100": 0.08695652173913043
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 10703.0,
+        "top1": 0.0,
+        "top10": 0.005434782608695652,
+        "top100": 0.03260869565217391
+      },
+      "top": {
+        "airplane": [
+          "pig",
+          "pigs",
+          "tog",
+          "insect",
+          "pork",
+          "tick"
+        ],
+        "breathing": [
+          "thunder",
+          "fireworks",
+          "explosions",
+          "earthquakes",
+          "bombs",
+          "storms"
+        ],
+        "brushing_teeth": [
+          "cough",
+          "vaping",
+          "vape",
+          "vap",
+          "hepatitis",
+          "vacuum"
+        ],
+        "can_opening": [
+          "breathing",
+          "breath",
+          "breathe",
+          "breathed",
+          "brewing",
+          "entrepreneurship"
+        ],
+        "car_horn": [
+          "fireworks",
+          "explosions",
+          "deton",
+          "explosives",
+          "fires",
+          "fire"
+        ],
+        "cat": [
+          "pig",
+          "drinking",
+          "drinkers",
+          "pigment",
+          "wolf",
+          "wine"
+        ],
+        "chainsaw": [
+          "pig",
+          "pigs",
+          "pork",
+          "pigment",
+          "hog",
+          "sheep"
+        ],
+        "chirping_birds": [
+          "insect",
+          "beetle",
+          "bitten",
+          "insects",
+          "rept",
+          "tick"
+        ],
+        "church_bells": [
+          "cat",
+          "cats",
+          "kitt",
+          "kitty",
+          "kittens",
+          "clap"
+        ],
+        "clapping": [
+          "washed",
+          "wash",
+          "cast",
+          "caster",
+          "click",
+          "rain"
+        ],
+        "clock_alarm": [
+          "hurricanes",
+          "docking",
+          "hurricane",
+          "wind",
+          "deck",
+          "rho"
+        ],
+        "clock_tick": [
+          "boxing",
+          "xbox",
+          "motorcycle",
+          "football",
+          "boxer",
+          "gaming"
+        ],
+        "coughing": [
+          "wildfire",
+          "firefighters",
+          "birds",
+          "flock",
+          "wildfires",
+          "fire"
+        ],
+        "cow": [
+          "can",
+          "cans",
+          "cane",
+          "cann",
+          "kann",
+          "kan"
+        ],
+        "crackling_fire": [
+          "glass",
+          "glasses",
+          "vase",
+          "glove",
+          "pots",
+          "hos"
+        ],
+        "crickets": [
+          "hatch",
+          "groove",
+          "tren",
+          "hos",
+          "canoe",
+          "kne"
+        ],
+        "crow": [
+          "wind",
+          "winds",
+          "wolf",
+          "flutter",
+          "windy",
+          "tweet"
+        ],
+        "crying_baby": [
+          "vehicle",
+          "wagon",
+          "passenger",
+          "ranch",
+          "passengers",
+          "truck"
+        ],
+        "dog": [
+          "paw",
+          "saw",
+          "saber",
+          "slash",
+          "toe",
+          "stap"
+        ],
+        "door_wood_knock": [
+          "booze",
+          "liquor",
+          "fireworks",
+          "drinking",
+          "champagne",
+          "drink"
+        ],
+        "drinking_sipping": [
+          "train",
+          "trains",
+          "airplane",
+          "railway",
+          "railroad",
+          "rails"
+        ],
+        "engine": [
+          "drinking",
+          "drink",
+          "drinkers",
+          "drank",
+          "drinks",
+          "bottles"
+        ],
+        "fireworks": [
+          "rain",
+          "rains",
+          "rainfall",
+          "weather",
+          "rainy",
+          "raining"
+        ],
+        "footsteps": [
+          "rain",
+          "rains",
+          "rainfall",
+          "rainy",
+          "raining",
+          "hen"
+        ],
+        "frog": [
+          "hawk",
+          "birds",
+          "bird",
+          "wings",
+          "avi",
+          "swarm"
+        ],
+        "glass_breaking": [
+          "laugh",
+          "toilet",
+          "balloon",
+          "humor",
+          "alarm",
+          "apologize"
+        ],
+        "hand_saw": [
+          "drinking",
+          "breathing",
+          "vaping",
+          "breathed",
+          "drink",
+          "drank"
+        ],
+        "helicopter": [
+          "cat",
+          "cats",
+          "mouse",
+          "email",
+          "dog",
+          "kitt"
+        ],
+        "hen": [
+          "laugh",
+          "laughter",
+          "laughs",
+          "laughing",
+          "laughed",
+          "chuck"
+        ],
+        "insects": [
+          "frog",
+          "frogs",
+          "telegram",
+          "gou",
+          "sdf",
+          "cougar"
+        ],
+        "keyboard_typing": [
+          "breathing",
+          "blade",
+          "blades",
+          "breath",
+          "teeth",
+          "sweeping"
+        ],
+        "laughing": [
+          "airplane",
+          "aviation",
+          "airplanes",
+          "rotor",
+          "aircraft",
+          "helicopter"
+        ],
+        "mouse_click": [
+          "helicopters",
+          "vacuum",
+          "helicopter",
+          "suction",
+          "jeep",
+          "helicopt"
+        ],
+        "pig": [
+          "injector",
+          "vinyl",
+          "taps",
+          "airplane",
+          "turbo",
+          "tpl"
+        ],
+        "pouring_water": [
+          "glass",
+          "blade",
+          "blades",
+          "slicing",
+          "serr",
+          "cutter"
+        ],
+        "rain": [
+          "teeth",
+          "dental",
+          "tooth",
+          "dentist",
+          "trains",
+          "dent"
+        ],
+        "rooster": [
+          "tooth",
+          "tls",
+          "teeth",
+          "cattle",
+          "dental",
+          "cow"
+        ],
+        "sea_waves": [
+          "glass",
+          "typing",
+          "glasses",
+          "tess",
+          "tubing",
+          "spelling"
+        ],
+        "sheep": [
+          "fire",
+          "furnace",
+          "firefighter",
+          "firefighters",
+          "flame",
+          "stove"
+        ],
+        "thunderstorm": [
+          "hen",
+          "chickens",
+          "insect",
+          "chicken",
+          "poultry",
+          "hatch"
+        ],
+        "toilet_flush": [
+          "washing",
+          "wash",
+          "washer",
+          "washed",
+          "laundry",
+          "wiping"
+        ],
+        "train": [
+          "teeth",
+          "tooth",
+          "venom",
+          "bitten",
+          "infant",
+          "zinc"
+        ],
+        "vacuum_cleaner": [
+          "dog",
+          "dogs",
+          "puppy",
+          "frog",
+          "puppies",
+          "laugh"
+        ],
+        "washing_machine": [
+          "frogs",
+          "frog",
+          "rain",
+          "feet",
+          "amphib",
+          "rainfall"
+        ],
+        "water_drops": [
+          "helicopter",
+          "fireworks",
+          "circus",
+          "helicopters",
+          "pilots",
+          "airport"
+        ],
+        "wind": [
+          "cans",
+          "can",
+          "canonical",
+          "cane",
+          "canned",
+          "kann"
+        ]
+      }
+    },
+    "mean activation L20": {
+      "raw": {
+        "n": 184,
+        "median_rank": 480.0,
+        "top1": 0.021739130434782608,
+        "top10": 0.043478260869565216,
+        "top100": 0.2391304347826087
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 0.0,
+        "top1": 1.0,
+        "top10": 1.0,
+        "top100": 1.0
+      },
+      "top": {
+        "airplane": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "breathing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "brushing_teeth": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "can_opening": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "car_horn": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "cat": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "chainsaw": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "chirping_birds": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "church_bells": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "clapping": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "clock_alarm": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "clock_tick": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "coughing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "cow": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crackling_fire": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crickets": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crow": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crying_baby": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "dog": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "door_wood_knock": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "drinking_sipping": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "engine": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "fireworks": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "footsteps": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "frog": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "glass_breaking": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "hand_saw": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "helicopter": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "hen": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "insects": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "keyboard_typing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "laughing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "mouse_click": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "pig": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "pouring_water": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "rain": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "rooster": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "sea_waves": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "sheep": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "thunderstorm": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "toilet_flush": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "train": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "vacuum_cleaner": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "washing_machine": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "water_drops": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "wind": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ]
+      }
+    },
+    "oracle L20": {
+      "raw": {
+        "n": 184,
+        "median_rank": 0.0,
+        "top1": 1.0,
+        "top10": 1.0,
+        "top100": 1.0
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 0.0,
+        "top1": 1.0,
+        "top10": 1.0,
+        "top100": 1.0
+      },
+      "top": {
+        "airplane": [
+          "airplane",
+          "plane",
+          "airplanes",
+          "planes",
+          "pilots",
+          "pilot"
+        ],
+        "breathing": [
+          "breathing",
+          "breathe",
+          "breath",
+          "breathed",
+          "respir",
+          "respiratory"
+        ],
+        "brushing_teeth": [
+          "teeth",
+          "tooth",
+          "dental",
+          "dentist",
+          "dent",
+          "enamel"
+        ],
+        "can_opening": [
+          "can",
+          "kann",
+          "cans",
+          "kan",
+          "dapat",
+          "pueden"
+        ],
+        "car_horn": [
+          "horn",
+          "horns",
+          "corn",
+          "horny",
+          "blown",
+          "holland"
+        ],
+        "cat": [
+          "cat",
+          "cats",
+          "kittens",
+          "kitten",
+          "kitty",
+          "kitt"
+        ],
+        "chainsaw": [
+          "saw",
+          "seen",
+          "sees",
+          "see",
+          "seeing",
+          "witnessed"
+        ],
+        "chirping_birds": [
+          "birds",
+          "bird",
+          "avi",
+          "nests",
+          "pige",
+          "feathers"
+        ],
+        "church_bells": [
+          "bell",
+          "bells",
+          "tel",
+          "tele",
+          "ringing",
+          "ring"
+        ],
+        "clapping": [
+          "clap",
+          "clas",
+          "cls",
+          "clamp",
+          "clazz",
+          "cla"
+        ],
+        "clock_alarm": [
+          "alarm",
+          "alarms",
+          "alert",
+          "alarmed",
+          "alerts",
+          "warning"
+        ],
+        "clock_tick": [
+          "tick",
+          "ticks",
+          "ticking",
+          "tik",
+          "ticker",
+          "clock"
+        ],
+        "coughing": [
+          "cough",
+          "pneumonia",
+          "lung",
+          "cervical",
+          "asthma",
+          "covid"
+        ],
+        "cow": [
+          "cow",
+          "cows",
+          "cattle",
+          "calf",
+          "cowboy",
+          "moo"
+        ],
+        "crackling_fire": [
+          "fire",
+          "fires",
+          "firefighters",
+          "flames",
+          "firefighter",
+          "firefight"
+        ],
+        "crickets": [
+          "cricket",
+          "crab",
+          "crater",
+          "crackers",
+          "batting",
+          "bats"
+        ],
+        "crow": [
+          "crow",
+          "crowd",
+          "crown",
+          "crowds",
+          "crowned",
+          "crowdfunding"
+        ],
+        "crying_baby": [
+          "baby",
+          "babies",
+          "infant",
+          "infants",
+          "newborn",
+          "babys"
+        ],
+        "dog": [
+          "dog",
+          "dogs",
+          "canine",
+          "leash",
+          "pupper",
+          "puppy"
+        ],
+        "door_wood_knock": [
+          "knock",
+          "knocking",
+          "knocks",
+          "knocked",
+          "knockout",
+          "knob"
+        ],
+        "drinking_sipping": [
+          "drinking",
+          "drink",
+          "drank",
+          "drinkers",
+          "drinks",
+          "alcohol"
+        ],
+        "engine": [
+          "engine",
+          "engines",
+          "fuel",
+          "diesel",
+          "motor",
+          "eng"
+        ],
+        "fireworks": [
+          "fireworks",
+          "fire",
+          "firefighters",
+          "fires",
+          "flames",
+          "firefighter"
+        ],
+        "footsteps": [
+          "footsteps",
+          "feet",
+          "steps",
+          "footwear",
+          "foot",
+          "footprint"
+        ],
+        "frog": [
+          "frog",
+          "frogs",
+          "amphib",
+          "tad",
+          "fern",
+          "fro"
+        ],
+        "glass_breaking": [
+          "glass",
+          "glasses",
+          "window",
+          "transparent",
+          "transparency",
+          "windows"
+        ],
+        "hand_saw": [
+          "saw",
+          "seen",
+          "sees",
+          "see",
+          "seeing",
+          "witnessed"
+        ],
+        "helicopter": [
+          "helicopter",
+          "hel",
+          "helicopt",
+          "helicopters",
+          "rotor",
+          "helium"
+        ],
+        "hen": [
+          "hen",
+          "chicken",
+          "poultry",
+          "chickens",
+          "henne",
+          "hawk"
+        ],
+        "insects": [
+          "insect",
+          "insects",
+          "beetle",
+          "mosquito",
+          "bugs",
+          "bug"
+        ],
+        "keyboard_typing": [
+          "typing",
+          "typ",
+          "typed",
+          "typings",
+          "types",
+          "type"
+        ],
+        "laughing": [
+          "laugh",
+          "laughter",
+          "laughed",
+          "laughing",
+          "laughs",
+          "humor"
+        ],
+        "mouse_click": [
+          "click",
+          "clicks",
+          "clicking",
+          "clicked",
+          "clickable",
+          "klik"
+        ],
+        "pig": [
+          "pig",
+          "pigs",
+          "pigment",
+          "pork",
+          "hog",
+          "pixel"
+        ],
+        "pouring_water": [
+          "pour",
+          "pours",
+          "poured",
+          "pouring",
+          "pou",
+          "para"
+        ],
+        "rain": [
+          "rain",
+          "rainfall",
+          "rains",
+          "raining",
+          "rainy",
+          "precipitation"
+        ],
+        "rooster": [
+          "cock",
+          "cocks",
+          "coc",
+          "kok",
+          "coke",
+          "coch"
+        ],
+        "sea_waves": [
+          "waves",
+          "wave",
+          "ocean",
+          "seas",
+          "oceans",
+          "waveform"
+        ],
+        "sheep": [
+          "sheep",
+          "lamb",
+          "shepherd",
+          "lam",
+          "wool",
+          "she"
+        ],
+        "thunderstorm": [
+          "thunder",
+          "lightning",
+          "storm",
+          "storms",
+          "thor",
+          "throm"
+        ],
+        "toilet_flush": [
+          "toilet",
+          "toilets",
+          "restroom",
+          "bathroom",
+          "toile",
+          "bathrooms"
+        ],
+        "train": [
+          "train",
+          "trains",
+          "railway",
+          "rail",
+          "railroad",
+          "rails"
+        ],
+        "vacuum_cleaner": [
+          "vacuum",
+          "vac",
+          "vacc",
+          "vak",
+          "evacuated",
+          "vacancy"
+        ],
+        "washing_machine": [
+          "washing",
+          "wash",
+          "washer",
+          "washed",
+          "laundry",
+          "laundering"
+        ],
+        "water_drops": [
+          "drip",
+          "dri",
+          "dripping",
+          "dru",
+          "dro",
+          "drop"
+        ],
+        "wind": [
+          "wind",
+          "winds",
+          "windy",
+          "breeze",
+          "blowing",
+          "wnd"
+        ]
+      }
+    },
+    "act->act L23": {
+      "raw": {
+        "n": 184,
+        "median_rank": 673.0,
+        "top1": 0.0,
+        "top10": 0.08695652173913043,
+        "top100": 0.266304347826087
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 1716.0,
+        "top1": 0.0,
+        "top10": 0.005434782608695652,
+        "top100": 0.11956521739130435
+      },
+      "top": {
+        "airplane": [
+          "thunder",
+          "thor",
+          "horn",
+          "horns",
+          "wind",
+          "lightning"
+        ],
+        "breathing": [
+          "knock",
+          "knocked",
+          "cock",
+          "glass",
+          "knocks",
+          "cork"
+        ],
+        "brushing_teeth": [
+          "saw",
+          "saber",
+          "zap",
+          "zie",
+          "sour",
+          "raz"
+        ],
+        "can_opening": [
+          "glass",
+          "click",
+          "glasses",
+          "bubble",
+          "firebase",
+          "clickable"
+        ],
+        "car_horn": [
+          "glass",
+          "glasses",
+          "cork",
+          "kok",
+          "cock",
+          "potassium"
+        ],
+        "cat": [
+          "fire",
+          "fires",
+          "firefight",
+          "wildfire",
+          "firefighter",
+          "flooding"
+        ],
+        "chainsaw": [
+          "cow",
+          "cows",
+          "washing",
+          "cattle",
+          "vegetable",
+          "ranch"
+        ],
+        "chirping_birds": [
+          "cid",
+          "cnn",
+          "ccp",
+          "fran",
+          "frog",
+          "crt"
+        ],
+        "church_bells": [
+          "pigs",
+          "hog",
+          "horn",
+          "pig",
+          "hawk",
+          "hen"
+        ],
+        "clapping": [
+          "fireworks",
+          "fire",
+          "fires",
+          "firefighters",
+          "firefight",
+          "flames"
+        ],
+        "clock_alarm": [
+          "horn",
+          "injector",
+          "cron",
+          "hone",
+          "ticks",
+          "crank"
+        ],
+        "clock_tick": [
+          "fire",
+          "fires",
+          "firewall",
+          "firefight",
+          "wildfire",
+          "fuel"
+        ],
+        "coughing": [
+          "puppies",
+          "baby",
+          "canine",
+          "dog",
+          "puppy",
+          "babies"
+        ],
+        "cow": [
+          "sheep",
+          "goat",
+          "pigs",
+          "goats",
+          "pig",
+          "shepherd"
+        ],
+        "crackling_fire": [
+          "rain",
+          "rainfall",
+          "raining",
+          "fuel",
+          "washing",
+          "engine"
+        ],
+        "crickets": [
+          "irrigation",
+          "vacuum",
+          "park",
+          "parks",
+          "gardens",
+          "garden"
+        ],
+        "crow": [
+          "baby",
+          "puppy",
+          "babies",
+          "infant",
+          "puppies",
+          "hog"
+        ],
+        "crying_baby": [
+          "sheep",
+          "naw",
+          "calf",
+          "camps",
+          "cough",
+          "crow"
+        ],
+        "dog": [
+          "calf",
+          "toilet",
+          "hog",
+          "calves",
+          "pigs",
+          "frog"
+        ],
+        "door_wood_knock": [
+          "glass",
+          "dripping",
+          "cork",
+          "glasses",
+          "pinch",
+          "gly"
+        ],
+        "drinking_sipping": [
+          "firebase",
+          "fire",
+          "flames",
+          "fires",
+          "firestore",
+          "flame"
+        ],
+        "engine": [
+          "vacuum",
+          "vacc",
+          "vac",
+          "vacancy",
+          "vak",
+          "rain"
+        ],
+        "fireworks": [
+          "feet",
+          "footsteps",
+          "fires",
+          "footwear",
+          "foot",
+          "camps"
+        ],
+        "footsteps": [
+          "fire",
+          "fireworks",
+          "fires",
+          "flames",
+          "wildfire",
+          "firefight"
+        ],
+        "frog": [
+          "crow",
+          "cud",
+          "drm",
+          "bron",
+          "drone",
+          "cid"
+        ],
+        "glass_breaking": [
+          "cock",
+          "kok",
+          "cockpit",
+          "cocks",
+          "coke",
+          "alarm"
+        ],
+        "hand_saw": [
+          "toilet",
+          "toilets",
+          "bathroom",
+          "pig",
+          "pigs",
+          "flushed"
+        ],
+        "helicopter": [
+          "passenger",
+          "turbine",
+          "airplane",
+          "wind",
+          "passengers",
+          "airplanes"
+        ],
+        "hen": [
+          "cock",
+          "cocks",
+          "kok",
+          "coc",
+          "tick",
+          "ticks"
+        ],
+        "insects": [
+          "fire",
+          "fires",
+          "fired",
+          "firefighter",
+          "washing",
+          "fireplace"
+        ],
+        "keyboard_typing": [
+          "click",
+          "clickable",
+          "klik",
+          "clicked",
+          "clap",
+          "clicks"
+        ],
+        "laughing": [
+          "dog",
+          "puppies",
+          "puppy",
+          "canine",
+          "infant",
+          "breastfeeding"
+        ],
+        "mouse_click": [
+          "fires",
+          "drinking",
+          "fire",
+          "smoking",
+          "combustion",
+          "vaping"
+        ],
+        "pig": [
+          "cock",
+          "cocks",
+          "coff",
+          "cork",
+          "cough",
+          "coc"
+        ],
+        "pouring_water": [
+          "toilet",
+          "toilets",
+          "toile",
+          "drinking",
+          "dental",
+          "coffee"
+        ],
+        "rain": [
+          "lasers",
+          "laps",
+          "cams",
+          "cones",
+          "decks",
+          "clips"
+        ],
+        "rooster": [
+          "hen",
+          "pig",
+          "porcelain",
+          "pigment",
+          "pigs",
+          "chicken"
+        ],
+        "sea_waves": [
+          "toilet",
+          "rain",
+          "rainfall",
+          "rains",
+          "toilets",
+          "rainy"
+        ],
+        "sheep": [
+          "cow",
+          "calf",
+          "cows",
+          "calves",
+          "cowboy",
+          "naw"
+        ],
+        "thunderstorm": [
+          "wind",
+          "windy",
+          "winds",
+          "breathing",
+          "breathe",
+          "kar"
+        ],
+        "toilet_flush": [
+          "pouring",
+          "poured",
+          "pour",
+          "sow",
+          "river",
+          "pours"
+        ],
+        "train": [
+          "helicopters",
+          "helicopter",
+          "rotor",
+          "hone",
+          "hern",
+          "hinge"
+        ],
+        "vacuum_cleaner": [
+          "engine",
+          "engines",
+          "washer",
+          "turbine",
+          "wagon",
+          "motor"
+        ],
+        "washing_machine": [
+          "vacuum",
+          "vac",
+          "vak",
+          "vacancy",
+          "vacc",
+          "ticket"
+        ],
+        "water_drops": [
+          "cat",
+          "cats",
+          "dogs",
+          "todd",
+          "dog",
+          "kenn"
+        ],
+        "wind": [
+          "waves",
+          "wave",
+          "ocean",
+          "hurricanes",
+          "beaches",
+          "shoreline"
+        ]
+      }
+    },
+    "act->act shuffled L23": {
+      "raw": {
+        "n": 184,
+        "median_rank": 2636.5,
+        "top1": 0.0,
+        "top10": 0.021739130434782608,
+        "top100": 0.10326086956521739
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 11160.5,
+        "top1": 0.0,
+        "top10": 0.0,
+        "top100": 0.016304347826086956
+      },
+      "top": {
+        "airplane": [
+          "pig",
+          "pigment",
+          "pigs",
+          "pork",
+          "tog",
+          "hog"
+        ],
+        "breathing": [
+          "thunder",
+          "storms",
+          "earthquakes",
+          "bombs",
+          "hurricanes",
+          "fireworks"
+        ],
+        "brushing_teeth": [
+          "cough",
+          "cps",
+          "vaping",
+          "cups",
+          "hepatitis",
+          "cup"
+        ],
+        "can_opening": [
+          "breathing",
+          "breathe",
+          "breath",
+          "breathed",
+          "bre",
+          "entrepreneurship"
+        ],
+        "car_horn": [
+          "fireworks",
+          "fires",
+          "fire",
+          "thunder",
+          "wildfires",
+          "explosives"
+        ],
+        "cat": [
+          "pig",
+          "pigment",
+          "pigs",
+          "cow",
+          "wolf",
+          "pixel"
+        ],
+        "chainsaw": [
+          "pig",
+          "pigs",
+          "pigment",
+          "pork",
+          "pixel",
+          "chrom"
+        ],
+        "chirping_birds": [
+          "beetle",
+          "tick",
+          "helicopter",
+          "insect",
+          "arbitr",
+          "flea"
+        ],
+        "church_bells": [
+          "cats",
+          "cat",
+          "kitt",
+          "kittens",
+          "kitty",
+          "kitten"
+        ],
+        "clapping": [
+          "washed",
+          "wash",
+          "washing",
+          "rain",
+          "clic",
+          "soap"
+        ],
+        "clock_alarm": [
+          "docking",
+          "hackers",
+          "hover",
+          "wnd",
+          "rho",
+          "hacker"
+        ],
+        "clock_tick": [
+          "motorcycle",
+          "boxing",
+          "biking",
+          "nginx",
+          "firefight",
+          "xbox"
+        ],
+        "coughing": [
+          "fire",
+          "fires",
+          "firefighters",
+          "wildfire",
+          "flames",
+          "wildfires"
+        ],
+        "cow": [
+          "can",
+          "cans",
+          "kan",
+          "cann",
+          "cane",
+          "kann"
+        ],
+        "crackling_fire": [
+          "glass",
+          "hos",
+          "glasses",
+          "washer",
+          "knob",
+          "gallon"
+        ],
+        "crickets": [
+          "kne",
+          "jogging",
+          "hos",
+          "jog",
+          "strokes",
+          "wagon"
+        ],
+        "crow": [
+          "wind",
+          "winds",
+          "windy",
+          "wildfire",
+          "wnd",
+          "rabbit"
+        ],
+        "crying_baby": [
+          "cane",
+          "ranch",
+          "cow",
+          "vaccine",
+          "farm",
+          "climate"
+        ],
+        "dog": [
+          "claw",
+          "paw",
+          "fark",
+          "toe",
+          "saw",
+          "sek"
+        ],
+        "door_wood_knock": [
+          "booze",
+          "liquor",
+          "drunk",
+          "drink",
+          "drunken",
+          "vacuum"
+        ],
+        "drinking_sipping": [
+          "pig",
+          "airplane",
+          "rail",
+          "train",
+          "rabbit",
+          "frog"
+        ],
+        "engine": [
+          "drinking",
+          "drinkers",
+          "drank",
+          "washing",
+          "drink",
+          "drinks"
+        ],
+        "fireworks": [
+          "rain",
+          "rains",
+          "rainfall",
+          "tornado",
+          "weather",
+          "precipitation"
+        ],
+        "footsteps": [
+          "rain",
+          "rains",
+          "rainfall",
+          "hen",
+          "rainy",
+          "raining"
+        ],
+        "frog": [
+          "pigs",
+          "panda",
+          "pig",
+          "viet",
+          "pige",
+          "pwm"
+        ],
+        "glass_breaking": [
+          "laugh",
+          "toilet",
+          "dungeon",
+          "loaf",
+          "restroom",
+          "alarm"
+        ],
+        "hand_saw": [
+          "breathing",
+          "breathe",
+          "breathed",
+          "breath",
+          "vaping",
+          "drinking"
+        ],
+        "helicopter": [
+          "cat",
+          "cats",
+          "email",
+          "mail",
+          "emails",
+          "mails"
+        ],
+        "hen": [
+          "laughter",
+          "laugh",
+          "laughs",
+          "lah",
+          "waiver",
+          "waivers"
+        ],
+        "insects": [
+          "frog",
+          "frogs",
+          "gou",
+          "sdf",
+          "sap",
+          "telegram"
+        ],
+        "keyboard_typing": [
+          "breathing",
+          "breath",
+          "breathe",
+          "breat",
+          "breathed",
+          "sweeping"
+        ],
+        "laughing": [
+          "airplane",
+          "airplanes",
+          "rotor",
+          "cow",
+          "bomber",
+          "helicopters"
+        ],
+        "mouse_click": [
+          "helicopters",
+          "helicopter",
+          "vacuum",
+          "helicopt",
+          "hoof",
+          "jeep"
+        ],
+        "pig": [
+          "vinyl",
+          "tpl",
+          "nicotine",
+          "clipboard",
+          "turret",
+          "plc"
+        ],
+        "pouring_water": [
+          "glass",
+          "glasses",
+          "blade",
+          "blades",
+          "glucose",
+          "glu"
+        ],
+        "rain": [
+          "teeth",
+          "tooth",
+          "dentist",
+          "dental",
+          "trains",
+          "painted"
+        ],
+        "rooster": [
+          "cow",
+          "tls",
+          "horn",
+          "vtx",
+          "tooth",
+          "cattle"
+        ],
+        "sea_waves": [
+          "glass",
+          "glasses",
+          "glazed",
+          "typing",
+          "tess",
+          "tubing"
+        ],
+        "sheep": [
+          "fire",
+          "fires",
+          "firefighters",
+          "flames",
+          "firefighter",
+          "flame"
+        ],
+        "thunderstorm": [
+          "hen",
+          "chickens",
+          "chicken",
+          "ven",
+          "hemp",
+          "hend"
+        ],
+        "toilet_flush": [
+          "washing",
+          "wash",
+          "washed",
+          "washer",
+          "soap",
+          "wiping"
+        ],
+        "train": [
+          "neon",
+          "infants",
+          "infant",
+          "unborn",
+          "zinc",
+          "venom"
+        ],
+        "vacuum_cleaner": [
+          "dog",
+          "dogs",
+          "firebase",
+          "puppy",
+          "puppies",
+          "frog"
+        ],
+        "washing_machine": [
+          "frogs",
+          "frog",
+          "babes",
+          "infants",
+          "infant",
+          "thunder"
+        ],
+        "water_drops": [
+          "firewall",
+          "circus",
+          "fireplace",
+          "fireworks",
+          "flames",
+          "carousel"
+        ],
+        "wind": [
+          "cans",
+          "can",
+          "kan",
+          "kann",
+          "canned",
+          "cane"
+        ]
+      }
+    },
+    "mean activation L23": {
+      "raw": {
+        "n": 184,
+        "median_rank": 250.0,
+        "top1": 0.021739130434782608,
+        "top10": 0.10869565217391304,
+        "top100": 0.30434782608695654
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 0.0,
+        "top1": 1.0,
+        "top10": 1.0,
+        "top100": 1.0
+      },
+      "top": {
+        "airplane": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "breathing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "brushing_teeth": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "can_opening": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "car_horn": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "cat": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "chainsaw": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "chirping_birds": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "church_bells": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "clapping": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "clock_alarm": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "clock_tick": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "coughing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "cow": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crackling_fire": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crickets": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crow": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "crying_baby": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "dog": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "door_wood_knock": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "drinking_sipping": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "engine": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "fireworks": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "footsteps": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "frog": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "glass_breaking": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "hand_saw": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "helicopter": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "hen": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "insects": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "keyboard_typing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "laughing": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "mouse_click": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "pig": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "pouring_water": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "rain": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "rooster": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "sea_waves": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "sheep": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "thunderstorm": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "toilet_flush": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "train": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "vacuum_cleaner": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "washing_machine": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "water_drops": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ],
+        "wind": [
+          "the",
+          "and",
+          "for",
+          "con",
+          "this",
+          "that"
+        ]
+      }
+    },
+    "oracle L23": {
+      "raw": {
+        "n": 184,
+        "median_rank": 0.0,
+        "top1": 1.0,
+        "top10": 1.0,
+        "top100": 1.0
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 0.0,
+        "top1": 1.0,
+        "top10": 1.0,
+        "top100": 1.0
+      },
+      "top": {
+        "airplane": [
+          "airplane",
+          "plane",
+          "airplanes",
+          "planes",
+          "airline",
+          "aircraft"
+        ],
+        "breathing": [
+          "breathing",
+          "breathe",
+          "breath",
+          "breathed",
+          "respir",
+          "bre"
+        ],
+        "brushing_teeth": [
+          "teeth",
+          "tooth",
+          "dental",
+          "dentist",
+          "dent",
+          "enamel"
+        ],
+        "can_opening": [
+          "can",
+          "kan",
+          "kann",
+          "cans",
+          "canonical",
+          "dapat"
+        ],
+        "car_horn": [
+          "horn",
+          "horns",
+          "horny",
+          "corn",
+          "holland",
+          "hern"
+        ],
+        "cat": [
+          "cat",
+          "cats",
+          "kitty",
+          "kittens",
+          "kitten",
+          "kitt"
+        ],
+        "chainsaw": [
+          "saw",
+          "seen",
+          "sees",
+          "seeing",
+          "see",
+          "appeared"
+        ],
+        "chirping_birds": [
+          "birds",
+          "bird",
+          "chickens",
+          "pige",
+          "cats",
+          "ducks"
+        ],
+        "church_bells": [
+          "bell",
+          "tel",
+          "bells",
+          "tele",
+          "telephone",
+          "teleport"
+        ],
+        "clapping": [
+          "clap",
+          "clas",
+          "clamp",
+          "cla",
+          "clazz",
+          "cls"
+        ],
+        "clock_alarm": [
+          "alarm",
+          "alarms",
+          "alarmed",
+          "alert",
+          "alerts",
+          "alm"
+        ],
+        "clock_tick": [
+          "tick",
+          "ticks",
+          "ticking",
+          "tik",
+          "ticker",
+          "clock"
+        ],
+        "coughing": [
+          "cough",
+          "pneumonia",
+          "cuff",
+          "lung",
+          "covid",
+          "cuffs"
+        ],
+        "cow": [
+          "cow",
+          "cows",
+          "cattle",
+          "cowboy",
+          "calf",
+          "bull"
+        ],
+        "crackling_fire": [
+          "fire",
+          "fires",
+          "firefighters",
+          "firefighter",
+          "firefight",
+          "flames"
+        ],
+        "crickets": [
+          "cricket",
+          "crater",
+          "crab",
+          "rtc",
+          "krat",
+          "batting"
+        ],
+        "crow": [
+          "crow",
+          "crowd",
+          "crowds",
+          "crowded",
+          "crown",
+          "row"
+        ],
+        "crying_baby": [
+          "baby",
+          "babies",
+          "infant",
+          "infants",
+          "newborn",
+          "embryo"
+        ],
+        "dog": [
+          "dog",
+          "dogs",
+          "canine",
+          "pet",
+          "puppy",
+          "kenn"
+        ],
+        "door_wood_knock": [
+          "knock",
+          "knocks",
+          "knocked",
+          "knocking",
+          "knob",
+          "knockout"
+        ],
+        "drinking_sipping": [
+          "drinking",
+          "drink",
+          "drank",
+          "drinkers",
+          "drinks",
+          "alcohol"
+        ],
+        "engine": [
+          "engine",
+          "engines",
+          "fuel",
+          "motor",
+          "diesel",
+          "mote"
+        ],
+        "fireworks": [
+          "fireworks",
+          "fire",
+          "fires",
+          "firefighters",
+          "flames",
+          "wildfire"
+        ],
+        "footsteps": [
+          "footsteps",
+          "feet",
+          "steps",
+          "footwear",
+          "foot",
+          "footprint"
+        ],
+        "frog": [
+          "frog",
+          "frogs",
+          "amphib",
+          "ftp",
+          "tad",
+          "sdf"
+        ],
+        "glass_breaking": [
+          "glass",
+          "glasses",
+          "window",
+          "windows",
+          "transparent",
+          "glazed"
+        ],
+        "hand_saw": [
+          "saw",
+          "seen",
+          "sees",
+          "seeing",
+          "see",
+          "appeared"
+        ],
+        "helicopter": [
+          "helicopter",
+          "helicopt",
+          "helicopters",
+          "hel",
+          "helium",
+          "rotor"
+        ],
+        "hen": [
+          "hen",
+          "zen",
+          "henne",
+          "chicken",
+          "hin",
+          "ken"
+        ],
+        "insects": [
+          "insect",
+          "insects",
+          "beetle",
+          "pest",
+          "mosquito",
+          "pests"
+        ],
+        "keyboard_typing": [
+          "typing",
+          "typ",
+          "typed",
+          "type",
+          "typings",
+          "types"
+        ],
+        "laughing": [
+          "laugh",
+          "laughs",
+          "laughing",
+          "laughter",
+          "laughed",
+          "joke"
+        ],
+        "mouse_click": [
+          "click",
+          "clicks",
+          "clicked",
+          "clicking",
+          "clickable",
+          "klik"
+        ],
+        "pig": [
+          "pig",
+          "pigs",
+          "pigment",
+          "pork",
+          "hog",
+          "chrom"
+        ],
+        "pouring_water": [
+          "pour",
+          "pours",
+          "poured",
+          "pouring",
+          "pou",
+          "para"
+        ],
+        "rain": [
+          "rain",
+          "rainfall",
+          "rains",
+          "raining",
+          "rainy",
+          "precipitation"
+        ],
+        "rooster": [
+          "cock",
+          "cocks",
+          "kok",
+          "coc",
+          "coke",
+          "cockpit"
+        ],
+        "sea_waves": [
+          "waves",
+          "wave",
+          "ocean",
+          "seas",
+          "waveform",
+          "beaches"
+        ],
+        "sheep": [
+          "sheep",
+          "lamb",
+          "shepherd",
+          "lam",
+          "lambda",
+          "wool"
+        ],
+        "thunderstorm": [
+          "thunder",
+          "lightning",
+          "thor",
+          "storm",
+          "throm",
+          "storms"
+        ],
+        "toilet_flush": [
+          "toilet",
+          "toilets",
+          "toile",
+          "bathroom",
+          "restroom",
+          "poop"
+        ],
+        "train": [
+          "train",
+          "trains",
+          "railway",
+          "rail",
+          "railroad",
+          "tren"
+        ],
+        "vacuum_cleaner": [
+          "vacuum",
+          "vac",
+          "vak",
+          "vacc",
+          "vacancy",
+          "vacant"
+        ],
+        "washing_machine": [
+          "washing",
+          "wash",
+          "washer",
+          "washed",
+          "laundry",
+          "laundering"
+        ],
+        "water_drops": [
+          "drip",
+          "dri",
+          "dripping",
+          "dru",
+          "drib",
+          "drainage"
+        ],
+        "wind": [
+          "wind",
+          "winds",
+          "windy",
+          "gust",
+          "breeze",
+          "wnd"
+        ]
+      }
+    },
+    "state-J L23 (push)": {
+      "raw": {
+        "n": 184,
+        "median_rank": 4011.0,
+        "top1": 0.0,
+        "top10": 0.005434782608695652,
+        "top100": 0.07065217391304347
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 5271.0,
+        "top1": 0.0,
+        "top10": 0.005434782608695652,
+        "top100": 0.03260869565217391
+      },
+      "top": {
+        "airplane": [
+          "oxid",
+          "xml",
+          "xen",
+          "xmin",
+          "xmax",
+          "xmm"
+        ],
+        "breathing": [
+          "trembling",
+          "neighbours",
+          "ecstatic",
+          "twig",
+          "bourbon",
+          "bud"
+        ],
+        "brushing_teeth": [
+          "herr",
+          "wah",
+          "bew",
+          "sew",
+          "dank",
+          "eskort"
+        ],
+        "can_opening": [
+          "seventeen",
+          "outputs",
+          "crops",
+          "extracts",
+          "sevent",
+          "seventy"
+        ],
+        "car_horn": [
+          "xmax",
+          "xen",
+          "xxxx",
+          "xlink",
+          "xcb",
+          "xtype"
+        ],
+        "cat": [
+          "xsi",
+          "mlx",
+          "xen",
+          "lex",
+          "xmin",
+          "xmax"
+        ],
+        "chainsaw": [
+          "safety",
+          "beneficiary",
+          "person",
+          "stake",
+          "receptor",
+          "experiences"
+        ],
+        "chirping_birds": [
+          "xpath",
+          "xbox",
+          "xen",
+          "xpos",
+          "xmax",
+          "xcb"
+        ],
+        "church_bells": [
+          "ant",
+          "anim",
+          "lor",
+          "firm",
+          "insult",
+          "fir"
+        ],
+        "clapping": [
+          "vard",
+          "cog",
+          "phosph",
+          "depress",
+          "shortcuts",
+          "layered"
+        ],
+        "clock_alarm": [
+          "xmax",
+          "xcb",
+          "xmin",
+          "xmm",
+          "xsi",
+          "xbox"
+        ],
+        "clock_tick": [
+          "parties",
+          "audiences",
+          "believers",
+          "exponential",
+          "allies",
+          "hurricane"
+        ],
+        "coughing": [
+          "tur",
+          "spa",
+          "eyed",
+          "nap",
+          "wah",
+          "vac"
+        ],
+        "cow": [
+          "phase",
+          "xyz",
+          "xen",
+          "xxxx",
+          "xls",
+          "wind"
+        ],
+        "crackling_fire": [
+          "pedals",
+          "interfaces",
+          "curves",
+          "interacting",
+          "replic",
+          "arrows"
+        ],
+        "crickets": [
+          "japanese",
+          "fox",
+          "oxidation",
+          "japan",
+          "jap",
+          "phoenix"
+        ],
+        "crow": [
+          "tur",
+          "sentence",
+          "mong",
+          "jewels",
+          "shade",
+          "accelerating"
+        ],
+        "crying_baby": [
+          "thai",
+          "swung",
+          "pys",
+          "vess",
+          "kull",
+          "italia"
+        ],
+        "dog": [
+          "creeping",
+          "lightning",
+          "wah",
+          "raining",
+          "thief",
+          "interfering"
+        ],
+        "door_wood_knock": [
+          "voice",
+          "canal",
+          "sanctioned",
+          "domination",
+          "parten",
+          "regions"
+        ],
+        "drinking_sipping": [
+          "balcon",
+          "jasmine",
+          "sound",
+          "wind",
+          "petals",
+          "trees"
+        ],
+        "engine": [
+          "squat",
+          "wah",
+          "cucumber",
+          "pry",
+          "snapping",
+          "frightening"
+        ],
+        "fireworks": [
+          "xen",
+          "xmax",
+          "xmin",
+          "xhttp",
+          "xpath",
+          "xbox"
+        ],
+        "footsteps": [
+          "xen",
+          "xlink",
+          "xmax",
+          "xyz",
+          "xtype",
+          "xhttp"
+        ],
+        "frog": [
+          "incremental",
+          "admission",
+          "organizers",
+          "man",
+          "association",
+          "fractures"
+        ],
+        "glass_breaking": [
+          "xcb",
+          "xmax",
+          "xmm",
+          "mex",
+          "xsi",
+          "xen"
+        ],
+        "hand_saw": [
+          "thieves",
+          "spark",
+          "thugs",
+          "synagogue",
+          "eyeb",
+          "itch"
+        ],
+        "helicopter": [
+          "australia",
+          "fox",
+          "texas",
+          "oxidation",
+          "mex",
+          "wax"
+        ],
+        "hen": [
+          "man",
+          "magn",
+          "incon",
+          "bas",
+          "chosen",
+          "manipulated"
+        ],
+        "insects": [
+          "wind",
+          "cross",
+          "buffalo",
+          "experience",
+          "regions",
+          "displacement"
+        ],
+        "keyboard_typing": [
+          "deck",
+          "numeral",
+          "clipped",
+          "sketches",
+          "racist",
+          "clip"
+        ],
+        "laughing": [
+          "man",
+          "country",
+          "details",
+          "thai",
+          "authenticity",
+          "veterans"
+        ],
+        "mouse_click": [
+          "xmax",
+          "maximum",
+          "aaa",
+          "maks",
+          "chinese",
+          "flags"
+        ],
+        "pig": [
+          "viv",
+          "man",
+          "sind",
+          "winds",
+          "residue",
+          "mud"
+        ],
+        "pouring_water": [
+          "tur",
+          "academy",
+          "winters",
+          "wind",
+          "men",
+          "conqu"
+        ],
+        "rain": [
+          "xml",
+          "oxidation",
+          "xpath",
+          "mex",
+          "wax",
+          "oxid"
+        ],
+        "rooster": [
+          "query",
+          "sql",
+          "minion",
+          "boiler",
+          "bir",
+          "http"
+        ],
+        "sea_waves": [
+          "pinch",
+          "hin",
+          "snork",
+          "finger",
+          "vess",
+          "thickness"
+        ],
+        "sheep": [
+          "heroine",
+          "themes",
+          "oath",
+          "subcontract",
+          "actress",
+          "popped"
+        ],
+        "thunderstorm": [
+          "xmin",
+          "xpath",
+          "xmax",
+          "xsi",
+          "xpos",
+          "xbox"
+        ],
+        "toilet_flush": [
+          "pallet",
+          "exiting",
+          "dances",
+          "gravel",
+          "walker",
+          "bac"
+        ],
+        "train": [
+          "nar",
+          "abduction",
+          "destruction",
+          "rebuilding",
+          "expulsion",
+          "fox"
+        ],
+        "vacuum_cleaner": [
+          "paris",
+          "its",
+          "whats",
+          "nich",
+          "oxy",
+          "existe"
+        ],
+        "washing_machine": [
+          "mex",
+          "australia",
+          "lua",
+          "texas",
+          "oxidation",
+          "japan"
+        ],
+        "water_drops": [
+          "filename",
+          "canonical",
+          "respondent",
+          "cairo",
+          "gchar",
+          "tied"
+        ],
+        "wind": [
+          "xlink",
+          "xmin",
+          "xmm",
+          "wax",
+          "seaside",
+          "xbox"
+        ]
+      }
+    },
+    "state-fit L23 (push)": {
+      "raw": {
+        "n": 184,
+        "median_rank": 3409.5,
+        "top1": 0.0,
+        "top10": 0.010869565217391304,
+        "top100": 0.09239130434782608
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 3478.5,
+        "top1": 0.0,
+        "top10": 0.0,
+        "top100": 0.043478260869565216
+      },
+      "top": {
+        "airplane": [
+          "piercing",
+          "ker",
+          "sacks",
+          "sne",
+          "accelerating",
+          "scratching"
+        ],
+        "breathing": [
+          "experiences",
+          "sinc",
+          "suk",
+          "valleys",
+          "lids",
+          "mong"
+        ],
+        "brushing_teeth": [
+          "stom",
+          "court",
+          "lace",
+          "mount",
+          "exam",
+          "stupid"
+        ],
+        "can_opening": [
+          "quantum",
+          "clic",
+          "porcelain",
+          "penis",
+          "bacon",
+          "wind"
+        ],
+        "car_horn": [
+          "xxx",
+          "experience",
+          "person",
+          "hil",
+          "tur",
+          "hen"
+        ],
+        "cat": [
+          "xml",
+          "fox",
+          "oxidation",
+          "xen",
+          "mlx",
+          "axiom"
+        ],
+        "chainsaw": [
+          "ranch",
+          "washer",
+          "washing",
+          "desi",
+          "neh",
+          "vaz"
+        ],
+        "chirping_birds": [
+          "wind",
+          "echoed",
+          "palm",
+          "rice",
+          "cur",
+          "disgust"
+        ],
+        "church_bells": [
+          "franc",
+          "owl",
+          "nurses",
+          "oxidative",
+          "mos",
+          "geo"
+        ],
+        "clapping": [
+          "xmm",
+          "xen",
+          "xtype",
+          "xcb",
+          "xhr",
+          "xls"
+        ],
+        "clock_alarm": [
+          "fox",
+          "xmax",
+          "xpath",
+          "xml",
+          "oxide",
+          "xlink"
+        ],
+        "clock_tick": [
+          "xmax",
+          "fox",
+          "xml",
+          "mex",
+          "oxidation",
+          "xpath"
+        ],
+        "coughing": [
+          "xxxx",
+          "vodka",
+          "slice",
+          "porter",
+          "kre",
+          "driveway"
+        ],
+        "cow": [
+          "sheep",
+          "lambda",
+          "lamb",
+          "goat",
+          "coconut",
+          "specials"
+        ],
+        "crackling_fire": [
+          "xen",
+          "mex",
+          "oxide",
+          "anxiety",
+          "rains",
+          "mexico"
+        ],
+        "crickets": [
+          "oxidation",
+          "xml",
+          "oxid",
+          "export",
+          "mex",
+          "axial"
+        ],
+        "crow": [
+          "puppies",
+          "neglect",
+          "pract",
+          "volunteers",
+          "protesters",
+          "neo"
+        ],
+        "crying_baby": [
+          "chuckled",
+          "buck",
+          "pasta",
+          "mong",
+          "capit",
+          "antis"
+        ],
+        "dog": [
+          "gdk",
+          "prophet",
+          "throne",
+          "haunt",
+          "russ",
+          "treasure"
+        ],
+        "door_wood_knock": [
+          "experiences",
+          "xcb",
+          "experience",
+          "minds",
+          "tumors",
+          "pests"
+        ],
+        "drinking_sipping": [
+          "delivered",
+          "stutter",
+          "buck",
+          "mong",
+          "drowning",
+          "interrog"
+        ],
+        "engine": [
+          "xyz",
+          "skeletons",
+          "vacuum",
+          "zaj",
+          "zones",
+          "lex"
+        ],
+        "fireworks": [
+          "duke",
+          "wal",
+          "bewild",
+          "voice",
+          "palms",
+          "bey"
+        ],
+        "footsteps": [
+          "lua",
+          "wildfire",
+          "fireworks",
+          "sigma",
+          "firefighters",
+          "bluetooth"
+        ],
+        "frog": [
+          "xml",
+          "axios",
+          "uuid",
+          "oxid",
+          "oxidative",
+          "alleg"
+        ],
+        "glass_breaking": [
+          "xhttp",
+          "xpos",
+          "xen",
+          "xxxx",
+          "xmin",
+          "xcb"
+        ],
+        "hand_saw": [
+          "withdrawal",
+          "gob",
+          "dum",
+          "pigs",
+          "stool",
+          "pieces"
+        ],
+        "helicopter": [
+          "airplanes",
+          "airplane",
+          "wind",
+          "railroad",
+          "caravan",
+          "airl"
+        ],
+        "hen": [
+          "experiences",
+          "exc",
+          "tun",
+          "experienced",
+          "shore",
+          "thyroid"
+        ],
+        "insects": [
+          "xcb",
+          "xmin",
+          "xmax",
+          "xen",
+          "xbox",
+          "xtype"
+        ],
+        "keyboard_typing": [
+          "clic",
+          "batteries",
+          "href",
+          "daughter",
+          "click",
+          "buiten"
+        ],
+        "laughing": [
+          "tyre",
+          "kop",
+          "gain",
+          "sill",
+          "duk",
+          "haircut"
+        ],
+        "mouse_click": [
+          "xxxx",
+          "xxx",
+          "xpos",
+          "xcb",
+          "xmin",
+          "xmax"
+        ],
+        "pig": [
+          "aden",
+          "enorm",
+          "lor",
+          "hills",
+          "islands",
+          "pyl"
+        ],
+        "pouring_water": [
+          "xcb",
+          "xsi",
+          "xen",
+          "xbox",
+          "xpath",
+          "xtype"
+        ],
+        "rain": [
+          "realised",
+          "childs",
+          "wizard",
+          "tyre",
+          "reef",
+          "dass"
+        ],
+        "rooster": [
+          "sog",
+          "suk",
+          "mong",
+          "lanc",
+          "vac",
+          "kop"
+        ],
+        "sea_waves": [
+          "rain",
+          "rainy",
+          "raining",
+          "toilet",
+          "chains",
+          "wind"
+        ],
+        "sheep": [
+          "behavioral",
+          "cow",
+          "traveled",
+          "norske",
+          "ranch",
+          "man"
+        ],
+        "thunderstorm": [
+          "mex",
+          "abc",
+          "nom",
+          "wind",
+          "systematic",
+          "texas"
+        ],
+        "toilet_flush": [
+          "pare",
+          "channels",
+          "obl",
+          "underscore",
+          "improv",
+          "yak"
+        ],
+        "train": [
+          "airplane",
+          "color",
+          "wind",
+          "rumors",
+          "plane",
+          "zipper"
+        ],
+        "vacuum_cleaner": [
+          "engine",
+          "engines",
+          "gearbox",
+          "xpath",
+          "xen",
+          "taxation"
+        ],
+        "washing_machine": [
+          "xen",
+          "taxation",
+          "xbox",
+          "taxes",
+          "tax",
+          "xcb"
+        ],
+        "water_drops": [
+          "xxxx",
+          "xyz",
+          "xen",
+          "xlink",
+          "xmin",
+          "xhttp"
+        ],
+        "wind": [
+          "fus",
+          "decad",
+          "mak",
+          "churn",
+          "loosen",
+          "elabor"
+        ]
+      }
+    },
+    "state-J shuffled L23 (push)": {
+      "raw": {
+        "n": 184,
+        "median_rank": 4401.0,
+        "top1": 0.0,
+        "top10": 0.0,
+        "top100": 0.016304347826086956
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 6389.5,
+        "top1": 0.0,
+        "top10": 0.0,
+        "top100": 0.016304347826086956
+      },
+      "top": {
+        "airplane": [
+          "hydrogen",
+          "gutter",
+          "astonished",
+          "japon",
+          "artic",
+          "representative"
+        ],
+        "breathing": [
+          "carniv",
+          "peculiar",
+          "acquaintance",
+          "elabor",
+          "mush",
+          "creeping"
+        ],
+        "brushing_teeth": [
+          "kir",
+          "british",
+          "brag",
+          "james",
+          "actu",
+          "fart"
+        ],
+        "can_opening": [
+          "xmax",
+          "xmm",
+          "xyz",
+          "oxid",
+          "xen",
+          "xlink"
+        ],
+        "car_horn": [
+          "oxid",
+          "oxide",
+          "xen",
+          "texas",
+          "lexical",
+          "ebx"
+        ],
+        "cat": [
+          "oxy",
+          "ups",
+          "mex",
+          "mare",
+          "xbox",
+          "warmth"
+        ],
+        "chainsaw": [
+          "wakes",
+          "waving",
+          "delivered",
+          "chauff",
+          "buffering",
+          "cms"
+        ],
+        "chirping_birds": [
+          "phosphory",
+          "wheel",
+          "caracter",
+          "radius",
+          "lup",
+          "luz"
+        ],
+        "church_bells": [
+          "xls",
+          "uda",
+          "printable",
+          "cattle",
+          "oxidative",
+          "indian"
+        ],
+        "clapping": [
+          "northeast",
+          "chr",
+          "por",
+          "west",
+          "east",
+          "euro"
+        ],
+        "clock_alarm": [
+          "shards",
+          "protr",
+          "armor",
+          "module",
+          "mathematics",
+          "probing"
+        ],
+        "clock_tick": [
+          "oxidation",
+          "person",
+          "xyz",
+          "comparison",
+          "oxid",
+          "xxxx"
+        ],
+        "coughing": [
+          "oxidation",
+          "xml",
+          "xpath",
+          "xbox",
+          "oxid",
+          "oxidative"
+        ],
+        "cow": [
+          "wind",
+          "man",
+          "reint",
+          "ris",
+          "person",
+          "prolonged"
+        ],
+        "crackling_fire": [
+          "softened",
+          "reign",
+          "deputy",
+          "grieving",
+          "servants",
+          "sow"
+        ],
+        "crickets": [
+          "xen",
+          "xmax",
+          "coordinates",
+          "grouped",
+          "xhttp",
+          "xpos"
+        ],
+        "crow": [
+          "mex",
+          "xml",
+          "axios",
+          "oxid",
+          "disgr",
+          "tacos"
+        ],
+        "crying_baby": [
+          "radi",
+          "flashes",
+          "winds",
+          "stem",
+          "craw",
+          "speeds"
+        ],
+        "dog": [
+          "mex",
+          "oxide",
+          "seller",
+          "calcium",
+          "mosquito",
+          "oxygen"
+        ],
+        "door_wood_knock": [
+          "xlink",
+          "xcb",
+          "xmm",
+          "xsi",
+          "xtype",
+          "xhttp"
+        ],
+        "drinking_sipping": [
+          "disgr",
+          "hur",
+          "quick",
+          "firm",
+          "discrete",
+          "isn"
+        ],
+        "engine": [
+          "perpet",
+          "pale",
+          "shores",
+          "parliament",
+          "monarch",
+          "juice"
+        ],
+        "fireworks": [
+          "xen",
+          "kel",
+          "tax",
+          "quant",
+          "grading",
+          "radiation"
+        ],
+        "footsteps": [
+          "florida",
+          "lake",
+          "county",
+          "boards",
+          "perl",
+          "desper"
+        ],
+        "frog": [
+          "nik",
+          "weakness",
+          "mars",
+          "kop",
+          "made",
+          "exhibited"
+        ],
+        "glass_breaking": [
+          "tiger",
+          "classification",
+          "husband",
+          "tot",
+          "had",
+          "punishment"
+        ],
+        "hand_saw": [
+          "ken",
+          "kal",
+          "wah",
+          "kop",
+          "kun",
+          "kata"
+        ],
+        "helicopter": [
+          "deser",
+          "damer",
+          "tyr",
+          "nisi",
+          "thai",
+          "spons"
+        ],
+        "hen": [
+          "kull",
+          "python",
+          "pup",
+          "italia",
+          "kul",
+          "ksz"
+        ],
+        "insects": [
+          "crane",
+          "drip",
+          "cock",
+          "bells",
+          "dagger",
+          "balk"
+        ],
+        "keyboard_typing": [
+          "british",
+          "lee",
+          "thai",
+          "hin",
+          "phrases",
+          "wedge"
+        ],
+        "laughing": [
+          "voice",
+          "wind",
+          "trumpet",
+          "fibers",
+          "muscle",
+          "faucet"
+        ],
+        "mouse_click": [
+          "russ",
+          "pale",
+          "properly",
+          "hydr",
+          "numpy",
+          "juice"
+        ],
+        "pig": [
+          "xmax",
+          "xmin",
+          "outdoors",
+          "cable",
+          "joint",
+          "campaign"
+        ],
+        "pouring_water": [
+          "xml",
+          "mex",
+          "xpath",
+          "txn",
+          "xsi",
+          "oxid"
+        ],
+        "rain": [
+          "wind",
+          "stuff",
+          "sequence",
+          "prot",
+          "forget",
+          "gar"
+        ],
+        "rooster": [
+          "goodbye",
+          "wah",
+          "pasta",
+          "italian",
+          "haircut",
+          "offices"
+        ],
+        "sea_waves": [
+          "xpos",
+          "xyz",
+          "xen",
+          "xmin",
+          "xcb",
+          "xhttp"
+        ],
+        "sheep": [
+          "xhttp",
+          "xpos",
+          "xen",
+          "xmin",
+          "xtype",
+          "xhr"
+        ],
+        "thunderstorm": [
+          "xbox",
+          "xmax",
+          "xmin",
+          "geomet",
+          "operators",
+          "semiclass"
+        ],
+        "toilet_flush": [
+          "crops",
+          "grapes",
+          "dispatch",
+          "seed",
+          "audiences",
+          "worker"
+        ],
+        "train": [
+          "sound",
+          "texas",
+          "oracle",
+          "antioxidants",
+          "rendered",
+          "exploding"
+        ],
+        "vacuum_cleaner": [
+          "jog",
+          "manh",
+          "discount",
+          "turkey",
+          "auditor",
+          "sik"
+        ],
+        "washing_machine": [
+          "fox",
+          "oxidation",
+          "australia",
+          "xml",
+          "xsi",
+          "oxid"
+        ],
+        "water_drops": [
+          "oxidative",
+          "oxy",
+          "oxidation",
+          "wax",
+          "antioxid",
+          "oxid"
+        ],
+        "wind": [
+          "subtract",
+          "gravitational",
+          "swe",
+          "shifts",
+          "electric",
+          "orbital"
+        ]
+      }
+    },
+    "state-fit shuffled L23 (push)": {
+      "raw": {
+        "n": 184,
+        "median_rank": 5173.0,
+        "top1": 0.005434782608695652,
+        "top10": 0.005434782608695652,
+        "top100": 0.043478260869565216
+      },
+      "corrected": {
+        "n": 184,
+        "median_rank": 5817.5,
+        "top1": 0.0,
+        "top10": 0.0,
+        "top100": 0.010869565217391304
+      },
+      "top": {
+        "airplane": [
+          "cat",
+          "hawk",
+          "shuttle",
+          "milan",
+          "joint",
+          "xyz"
+        ],
+        "breathing": [
+          "waved",
+          "chicago",
+          "crow",
+          "ohio",
+          "sharpen",
+          "thai"
+        ],
+        "brushing_teeth": [
+          "xsi",
+          "mex",
+          "xml",
+          "xlink",
+          "oxid",
+          "oxide"
+        ],
+        "can_opening": [
+          "tur",
+          "sid",
+          "kop",
+          "stream",
+          "dew",
+          "oud"
+        ],
+        "car_horn": [
+          "kindly",
+          "tourists",
+          "sche",
+          "cursed",
+          "flutter",
+          "man"
+        ],
+        "cat": [
+          "xsi",
+          "xhttp",
+          "xml",
+          "xen",
+          "xls",
+          "xpath"
+        ],
+        "chainsaw": [
+          "disgr",
+          "dogs",
+          "kenn",
+          "mascara",
+          "immigration",
+          "wealthy"
+        ],
+        "chirping_birds": [
+          "audiences",
+          "cafes",
+          "patrons",
+          "gravy",
+          "churches",
+          "benches"
+        ],
+        "church_bells": [
+          "crow",
+          "staying",
+          "duke",
+          "danske",
+          "kitt",
+          "pound"
+        ],
+        "clapping": [
+          "xhttp",
+          "xtype",
+          "xpos",
+          "xbox",
+          "xen",
+          "xmin"
+        ],
+        "clock_alarm": [
+          "lake",
+          "exchanged",
+          "washing",
+          "phosph",
+          "waved",
+          "transitional"
+        ],
+        "clock_tick": [
+          "xen",
+          "xhttp",
+          "xls",
+          "xpath",
+          "xsi",
+          "xlink"
+        ],
+        "coughing": [
+          "pys",
+          "duke",
+          "snippets",
+          "psycopg",
+          "luk",
+          "waive"
+        ],
+        "cow": [
+          "cricket",
+          "shell",
+          "kim",
+          "van",
+          "barber",
+          "bid"
+        ],
+        "crackling_fire": [
+          "xmax",
+          "xbox",
+          "xpos",
+          "xmin",
+          "xpath",
+          "xlabel"
+        ],
+        "crickets": [
+          "xmax",
+          "xyz",
+          "xxxx",
+          "xen",
+          "xcb",
+          "xtype"
+        ],
+        "crow": [
+          "rivers",
+          "litre",
+          "freshwater",
+          "coastal",
+          "shore",
+          "kop"
+        ],
+        "crying_baby": [
+          "electro",
+          "omega",
+          "mil",
+          "seals",
+          "finger",
+          "buck"
+        ],
+        "dog": [
+          "polls",
+          "headlines",
+          "branch",
+          "man",
+          "giants",
+          "pillows"
+        ],
+        "door_wood_knock": [
+          "laugh",
+          "shrugged",
+          "panicked",
+          "sad",
+          "chuckled",
+          "mad"
+        ],
+        "drinking_sipping": [
+          "horns",
+          "rehe",
+          "flutter",
+          "drip",
+          "rhythms",
+          "groom"
+        ],
+        "engine": [
+          "xyz",
+          "xxxx",
+          "pigs",
+          "lithium",
+          "xxx",
+          "intelligent"
+        ],
+        "fireworks": [
+          "calf",
+          "cow",
+          "burger",
+          "cattle",
+          "elephant",
+          "beast"
+        ],
+        "footsteps": [
+          "cow",
+          "soup",
+          "lam",
+          "welding",
+          "whale",
+          "bulls"
+        ],
+        "frog": [
+          "derail",
+          "initially",
+          "bands",
+          "postcode",
+          "illusion",
+          "rapp"
+        ],
+        "glass_breaking": [
+          "psycopg",
+          "racist",
+          "vacuum",
+          "neo",
+          "roku",
+          "pym"
+        ],
+        "hand_saw": [
+          "ihtiy",
+          "consistently",
+          "shoulders",
+          "worn",
+          "pract",
+          "duke"
+        ],
+        "helicopter": [
+          "xen",
+          "xcb",
+          "trains",
+          "xpath",
+          "boxing",
+          "taxation"
+        ],
+        "hen": [
+          "buck",
+          "respir",
+          "suk",
+          "wah",
+          "charge",
+          "mong"
+        ],
+        "insects": [
+          "hors",
+          "hint",
+          "person",
+          "recycle",
+          "honor",
+          "conflict"
+        ],
+        "keyboard_typing": [
+          "stem",
+          "xpath",
+          "xmm",
+          "xmax",
+          "xsi",
+          "xpos"
+        ],
+        "laughing": [
+          "puppies",
+          "python",
+          "knives",
+          "knitting",
+          "carpets",
+          "nik"
+        ],
+        "mouse_click": [
+          "hans",
+          "calves",
+          "scandal",
+          "wah",
+          "hakk",
+          "hated"
+        ],
+        "pig": [
+          "login",
+          "klient",
+          "rol",
+          "config",
+          "munch",
+          "schema"
+        ],
+        "pouring_water": [
+          "youre",
+          "ihtiya",
+          "thai",
+          "ogs",
+          "todav",
+          "consistently"
+        ],
+        "rain": [
+          "earnest",
+          "wind",
+          "lashes",
+          "regret",
+          "write",
+          "attach"
+        ],
+        "rooster": [
+          "wind",
+          "balk",
+          "blade",
+          "characteristic",
+          "von",
+          "terminal"
+        ],
+        "sea_waves": [
+          "gate",
+          "hare",
+          "man",
+          "zoo",
+          "peril",
+          "categorical"
+        ],
+        "sheep": [
+          "xls",
+          "xtype",
+          "hen",
+          "xbox",
+          "xyz",
+          "pot"
+        ],
+        "thunderstorm": [
+          "xcb",
+          "xpos",
+          "xen",
+          "xmin",
+          "xmax",
+          "xhr"
+        ],
+        "toilet_flush": [
+          "xmax",
+          "xbox",
+          "xyz",
+          "xen",
+          "oxidation",
+          "xpath"
+        ],
+        "train": [
+          "cops",
+          "moons",
+          "man",
+          "zoo",
+          "moon",
+          "exile"
+        ],
+        "vacuum_cleaner": [
+          "sound",
+          "clicked",
+          "man",
+          "protected",
+          "commas",
+          "preceding"
+        ],
+        "washing_machine": [
+          "zinc",
+          "mobility",
+          "agricultural",
+          "viability",
+          "phase",
+          "longitudinal"
+        ],
+        "water_drops": [
+          "cooks",
+          "metres",
+          "infants",
+          "cookbook",
+          "acne",
+          "toddlers"
+        ],
+        "wind": [
+          "xen",
+          "fire",
+          "xhttp",
+          "xmin",
+          "xcb",
+          "fires"
+        ]
+      }
+    }
+  },
+  "survival": {
+    "act->act L4": {
+      "cos": 0.11998832758930093,
+      "norm_ratio": 0.3557659787835144,
+      "span": 0.6284398549738104
+    },
+    "act->act L8": {
+      "cos": 0.1689273149936002,
+      "norm_ratio": 0.36697812188946793,
+      "span": 0.6284398549738104
+    },
+    "act->act L14": {
+      "cos": 0.17667557521009958,
+      "norm_ratio": 0.37097817814714773,
+      "span": 0.6284398549738104
+    },
+    "act->act L20": {
+      "cos": 0.14073664112447984,
+      "norm_ratio": 0.3659392913153887,
+      "span": 0.6284398549738104
+    },
+    "act->act L23": {
+      "cos": 0.13909270234579618,
+      "norm_ratio": 0.36403503902401785,
+      "span": 0.6284398549738104
+    },
+    "state-fit": {
+      "span": 0.5614916847107755
+    }
+  }
+}
