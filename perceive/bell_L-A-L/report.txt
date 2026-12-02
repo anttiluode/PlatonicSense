@@ -2,51 +2,66 @@ PlatonicSense relay: bell  path language -> hearing -> language  push 1.0 x medi
 
 [start] language's J-vector for 'bell' (kind: instrument); every map below is fitted without ['bell', 'bells']
 
-[stop 1] language -> hearing  (map fitted on 286 shared words)
-   what hearing now perceives, beyond what any push of this size does:
-        +5.03  Telephone bell ringing
-        +4.03  Telephone
-        +3.59  Ringtone
-        +3.48  Trumpet
-        +3.30  Alarm clock
-        +2.97  Buzzer
-        +2.95  Doorbell
-        +2.72  Clang
-        +2.71  Bell
-        +2.67  Foghorn
-        +2.62  Singing bowl
-        +2.61  Brass instrument
-   any random push raises: Cowbell, Foghorn, Clarinet, Sidetone, Saxophone
-   'bell' is #16 of 288 hearing words
-   of its 10 top words, 2 are instruments: trumpet, violin
-   [dream] perceive\bell_L-A-L\dream_A_stop1.wav: state cos with what arrived +0.68
-      the AST hears its dream as:       Telephone bell ringing +6.5, Cowbell +6.2, Mallet percussion +5.6, Glockenspiel +5.4, Marimba, xylophone +5.3
-      ...and after it became a wave:     Whale vocalization +11.0, Sonar +7.5, Heart murmur +7.5, Singing bowl +7.1, Glass +5.8
-   carried on: ringing (+5.0), phone (+4.2), telephone (+4.0), trumpet (+3.5), clang (+2.7), bowl (+2.6)  (now held out too)
+[stop 1] language -> hearing  (map fitted on 269 shared words)
+   what hearing now perceives, beyond what any word arriving from language does:
+        +5.41  Telephone bell ringing
+        +4.88  Telephone
+        +4.51  Alarm clock
+        +3.87  Ringtone
+        +3.85  Doorbell
+        +3.71  Telephone dialing, DTMF
+        +3.65  Trumpet
+        +3.57  Foghorn
+        +3.45  Clock
+        +3.22  Buzzer
+        +3.17  Clang
+        +2.82  Tick-tock
+   any random push raises:          Cowbell, Foghorn, Clarinet, Sidetone, Saxophone
+   any word from language raises: Crushing, Sine wave, Violin, fiddle, Saxophone, Bicycle
+   'bell' is #17 of 271 hearing words
+   of its 10 top words, 1 are instruments: trumpet
+   [dream] perceive\bell_L-A-L\dream_A_stop1.wav: state cos with what arrived +0.64
+      the AST, unpushed, hears the wave as: Clock +6.9, Telephone bell ringing +6.6, Alarm clock +6.4, Ice cream truck, ice cream van +5.5, Telephone +5.2, Steelpan +5.0
+   carried on: ringing (+5.4), telephone (+4.9), phone (+4.7), trumpet (+3.7), clock (+3.2), clang (+3.2)  (now held out too)
 
-[stop 2] hearing -> language  (map fitted on 280 shared words)
-   what language now perceives, beyond what any push of this size does:
-       +13.97  tone
-       +13.15  dong
-       +11.50  登记
-       +11.38  钟
-       +11.13  Dong
-       +11.10  信号
-       +10.59  dong
-       +10.51  fork
-       +10.49  register
-       +10.38  Tone
-       +10.36  门
-       +10.19  笛
-   any random push raises: 族, 导致, 曰, FRAME, 具
-   'bell' is #47 of 753 language words
+[stop 2] hearing -> language  (map fitted on 263 shared words)
+   what language now perceives, beyond what any word arriving from hearing does:
+       +15.87  门
+       +15.56  alarm
+       +15.03  tone
+       +14.00  ding
+       +12.86  Alarm
+       +12.60  tone
+       +12.54  alarms
+       +12.48  计算机
+       +12.34  beep
+       +12.25  alarm
+       +12.25  Tone
+       +11.76  door
+   any random push raises:          族, 导致, 曰, FRAME, 具
+   any word from hearing raises: tabla, splash, Tabla, 表, tabla
+   'bell' is #327 of 753 language words
    of its 10 top words, 0 are instruments: -
 
-   Qwen, sampled (same seed in every line), prompt: "The sound I just heard was"
-      unpushed      : a bit like the sound of a child's toy, but it was also a bit like the sound of a very large, heavy, and loud noise. It was a sound that made me think of
-      push 0.25     : a signal from the signal generator. It's a tone of 1000Hz, and the amplitude is 0.5V peak-to-peak. How can I calculate the voltage signal
-      push 0.5      : a signal from the alarm clock. It's either a beep or a tone. The tone is a tone with a frequency of 2000 Hz, and the beep is a tone with a
-      push 1.0      : from the alarm clock alarm tone fork tone fork tone fork tone fork tone fork tone fork tone fork tone fork tone fork tone fork tone fork tone fork tone fork tone fork tone fork tone fork tone fork tone
-      random 1.0    : a 10176591111111111111111111111111111111
+   Qwen, sampled (same seed in every line; the push is on the prompt only), prompt: "The sound I just heard was"
+      unpushed      : a bit like the sounds of an old, rusty bicycle.
+But it's not about bicycles. It’s more likely to be related with what?
+Options:
+A. Bicycle
+B. Car
+C
+      push 0.5      : a bit like the sounds of an old, rusty bicycle.
+But it's not about bicycles. It’s more likely to be related with what?
+Options:
+A. Bicycle
+B. Car
+C
+      push 1.0      : alarmingly loud. The noise is coming from the kitchen where my cat has been scratching at the door for hours.
+I think that it's possible to have a very high level of intelligence in an animal
+      push 2.0      : alarm clock. The one that is in the living room.
+But my sister says it's a computer, and she has seen 2013-486795
+So what
+      random 2.0    : something different. It's not the kind of music that can be easily categorized, and it doesn't fit into any particular genre or label.
+I've been trying to figure out what this is for a
 
-[summary] hearing: 'bell' #16/288 | language: 'bell' #47/753
+[summary] hearing: 'bell' #17/271 | language: 'bell' #327/753

@@ -2,30 +2,48 @@ PlatonicSense relay: whyworry  path hearing -> language  push 1.0 x median norm
 
 [start] what hearing itself makes of the input (rise over its ordinary inputs):
    Boing +11.0, Grunt +6.4, Speech synthesizer +5.4, Sidetone +4.2, Speech +3.7, Music for children +3.3, Plop +3.3, Didgeridoo +3.2
-   carried on as its words: grunt (+6.4), children (+3.3), narration (+3.2), clicking (+2.9), yell (+2.7), ringing (+2.6)  (all held out of the maps below)
+   carried on as its words: grunt (+6.4), narration (+3.2), clicking (+2.9), yell (+2.7), ringing (+2.6), mantra (+2.4)  (all held out of the maps below)
 
-[stop 1] hearing -> language  (map fitted on 282 shared words)
-   what language now perceives, beyond what any push of this size does:
-       +19.81  sigh
-       +14.56  speaking
-       +14.34  shout
-       +14.33  screaming
-       +14.10  shouting
-       +13.68  roar
-       +13.47  scream
-       +13.44  chant
-       +12.86  说话
-       +12.80  crying
-       +12.68  phone
-       +12.65  yelling
-   any random push raises: 族, 导致, 曰, FRAME, 具
-   'grunt' is #32 of 753 language words
+[stop 1] hearing -> language  (map fitted on 265 shared words)
+   what language now perceives, beyond what any word arriving from hearing does:
+       +23.53  sigh
+       +20.95  chant
+       +17.18  roar
+       +16.82  conversation
+       +16.63  speech
+       +16.25  screaming
+       +16.25  speaking
+       +15.91  chanting
+       +15.64  crying
+       +15.62  scream
+       +14.80  shout
+       +14.69  speak
+   any random push raises:          族, 导致, 曰, FRAME, 具
+   any word from hearing raises: clang, patter, 振动, ibration, �
+   'grunt' is #31 of 753 language words
 
-   Qwen, sampled (same seed in every line), prompt: "The sound I just heard was"
-      unpushed      : a bit like the sound of a child's toy, but it was also a bit like the sound of a very large, heavy, and loud noise. It was a sound that made me think of
-      push 0.25     : a bit strange. I had been waiting for this moment for months. It was a moment when I felt I needed to speak out. I didn't know what I was going to say. I felt
-      push 0.5      : a sigh. The sigh of a sigh, sighing sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh
-      push 1.0      : sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh sigh
-      random 1.0    : a 10176591111111111111111111111111111111
+   Qwen, sampled (same seed in every line; the push is on the prompt only), prompt: "The sound I just heard was"
+      unpushed      : a bit like the sounds of an old, rusty bicycle.
+But it's not about bicycles. It’s more likely to be related with what?
+Options:
+A. Bicycle
+B. Car
+C
+      push 0.5      : a deep, low rumble. It started as the wind moving through leaves and grew more intense over time.
+But then it changed.
 
-[summary] language: 'grunt' #32/753
+It became like someone dragging an enormous weight across loose gravel on a
+      push 1.0      : sigh of the wind, but it sounded like a woman's breath. It must be in my house now.
+
+Does this sentence make sense? Why or why not?
+
+Okay, let me try to figure
+      push 2.0      : sigh of the wind, but it sounded like a woman's breath. It must be in my house now.
+
+Does this sentence make sense? Why or why not?
+
+Okay, let me try to figure
+      random 2.0    : something different. It's not the kind of music that can be easily categorized, and it doesn't fit into any particular genre or label.
+I've been trying to figure out what this is for a
+
+[summary] language: 'grunt' #31/753
