@@ -1,0 +1,5704 @@
+{
+  "vision": {
+    "accordion": [
+      "accordion, piano accordion, squeeze box"
+    ],
+    "aid": [
+      "Band Aid"
+    ],
+    "altar": [
+      "altar"
+    ],
+    "ambulance": [
+      "ambulance"
+    ],
+    "ant": [
+      "ant, emmet, pismire"
+    ],
+    "apple": [
+      "custard apple"
+    ],
+    "arch": [
+      "triumphal arch"
+    ],
+    "armor": [
+      "chain mail, ring mail, mail, chain armor, chain armour, ring armor, ring armour"
+    ],
+    "armour": [
+      "chain mail, ring mail, mail, chain armor, chain armour, ring armor, ring armour"
+    ],
+    "atm": [
+      "cash machine, cash dispenser, automated teller machine, automatic teller machine, automated teller, automatic teller, ATM"
+    ],
+    "backpack": [
+      "backpack, back pack, knapsack, packsack, rucksack, haversack"
+    ],
+    "bag": [
+      "plastic bag",
+      "punching bag, punch bag, punching ball, punchball",
+      "sleeping bag"
+    ],
+    "bakery": [
+      "bakery, bakeshop, bakehouse"
+    ],
+    "ball": [
+      "croquet ball",
+      "golf ball",
+      "ping-pong ball",
+      "punching bag, punch bag, punching ball, punchball",
+      "rugby ball",
+      "soccer ball",
+      "tennis ball"
+    ],
+    "balloon": [
+      "balloon"
+    ],
+    "banana": [
+      "banana"
+    ],
+    "bank": [
+      "piggy bank, penny bank"
+    ],
+    "bar": [
+      "horizontal bar, high bar",
+      "sandbar, sand bar"
+    ],
+    "barn": [
+      "barn"
+    ],
+    "barrel": [
+      "ashcan, trash can, garbage can, wastebin, ash bin, ash-bin, ashbin, dustbin, trash barrel, trash bin",
+      "barrel, cask",
+      "rain barrel"
+    ],
+    "bars": [
+      "parallel bars, bars"
+    ],
+    "baseball": [
+      "baseball"
+    ],
+    "basin": [
+      "washbasin, handbasin, washbowl, lavabo, wash-hand basin"
+    ],
+    "basket": [
+      "shopping basket"
+    ],
+    "basketball": [
+      "basketball"
+    ],
+    "bath": [
+      "bathtub, bathing tub, bath, tub"
+    ],
+    "bathtub": [
+      "bathtub, bathing tub, bath, tub"
+    ],
+    "beacon": [
+      "beacon, lighthouse, beacon light, pharos"
+    ],
+    "beam": [
+      "balance beam, beam"
+    ],
+    "bear": [
+      "koala, koala bear, kangaroo bear, native bear, Phascolarctos cinereus",
+      "brown bear, bruin, Ursus arctos",
+      "American black bear, black bear, Ursus americanus, Euarctos americanus",
+      "ice bear, polar bear, Ursus Maritimus, Thalarctos maritimus",
+      "sloth bear, Melursus ursinus, Ursus ursinus",
+      "lesser panda, red panda, panda, bear cat, cat bear, Ailurus fulgens",
+      "giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca",
+      "teddy, teddy bear"
+    ],
+    "beasts": [
+      "lion, king of beasts, Panthera leo"
+    ],
+    "beauty": [
+      "rock beauty, Holocanthus tricolor"
+    ],
+    "bed": [
+      "studio couch, day bed"
+    ],
+    "bee": [
+      "bee"
+    ],
+    "beetle": [
+      "ladybug, ladybeetle, lady beetle, ladybird, ladybird beetle",
+      "ground beetle, carabid beetle",
+      "long-horned beetle, longicorn, longicorn beetle",
+      "leaf beetle, chrysomelid",
+      "dung beetle",
+      "rhinoceros beetle"
+    ],
+    "bell": [
+      "chime, bell, gong"
+    ],
+    "belt": [
+      "seat belt, seatbelt"
+    ],
+    "bench": [
+      "park bench"
+    ],
+    "bib": [
+      "bib"
+    ],
+    "bicycle": [
+      "bicycle-built-for-two, tandem bicycle, tandem"
+    ],
+    "bike": [
+      "mountain bike, all-terrain bike, off-roader"
+    ],
+    "bikini": [
+      "bikini, two-piece"
+    ],
+    "bin": [
+      "ashcan, trash can, garbage can, wastebin, ash bin, ash-bin, ashbin, dustbin, trash barrel, trash bin"
+    ],
+    "binder": [
+      "binder, ring-binder"
+    ],
+    "bird": [
+      "indigo bunting, indigo finch, indigo bird, Passerina cyanea"
+    ],
+    "blocker": [
+      "sunscreen, sunblock, sun blocker"
+    ],
+    "boa": [
+      "feather boa, boa"
+    ],
+    "board": [
+      "dining table, board"
+    ],
+    "boat": [
+      "submarine, pigboat, sub, U-boat"
+    ],
+    "bob": [
+      "bobsled, bobsleigh, bob"
+    ],
+    "bola": [
+      "bolo tie, bolo, bola tie, bola"
+    ],
+    "book": [
+      "comic book"
+    ],
+    "bookstore": [
+      "bookshop, bookstore, bookstall"
+    ],
+    "boot": [
+      "cowboy boot"
+    ],
+    "bottle": [
+      "beer bottle",
+      "pill bottle",
+      "pop bottle, soda bottle",
+      "water bottle",
+      "wine bottle"
+    ],
+    "bowl": [
+      "mixing bowl",
+      "soup bowl"
+    ],
+    "box": [
+      "accordion, piano accordion, squeeze box",
+      "mailbox, letter box",
+      "pencil box, pencil case"
+    ],
+    "boxer": [
+      "boxer"
+    ],
+    "bra": [
+      "brassiere, bra, bandeau"
+    ],
+    "brace": [
+      "neck brace"
+    ],
+    "brake": [
+      "disk brake, disc brake"
+    ],
+    "brass": [
+      "brass, memorial tablet, plaque"
+    ],
+    "bridge": [
+      "steel arch bridge",
+      "suspension bridge"
+    ],
+    "broccoli": [
+      "broccoli"
+    ],
+    "bubble": [
+      "bubble"
+    ],
+    "bucket": [
+      "bucket, pail"
+    ],
+    "buckle": [
+      "buckle"
+    ],
+    "buffalo": [
+      "water buffalo, water ox, Asiatic buffalo, Bubalus bubalis"
+    ],
+    "building": [
+      "church, church building"
+    ],
+    "bull": [
+      "Boston bull, Boston terrier"
+    ],
+    "bullet": [
+      "bullet train, bullet"
+    ],
+    "bus": [
+      "school bus"
+    ],
+    "butterfly": [
+      "ringlet, ringlet butterfly",
+      "monarch, monarch butterfly, milkweed butterfly, Danaus plexippus",
+      "cabbage butterfly",
+      "sulphur butterfly, sulfur butterfly",
+      "lycaenid, lycaenid butterfly"
+    ],
+    "cab": [
+      "cab, hack, taxi, taxicab"
+    ],
+    "cabbage": [
+      "head cabbage"
+    ],
+    "cabinet": [
+      "china cabinet, china closet",
+      "file, file cabinet, filing cabinet",
+      "medicine chest, medicine cabinet"
+    ],
+    "camel": [
+      "Arabian camel, dromedary, Camelus dromedarius"
+    ],
+    "camera": [
+      "Polaroid camera, Polaroid Land camera",
+      "reflex camera"
+    ],
+    "can": [
+      "ashcan, trash can, garbage can, wastebin, ash bin, ash-bin, ashbin, dustbin, trash barrel, trash bin",
+      "milk can"
+    ],
+    "candle": [
+      "candle, taper, wax light"
+    ],
+    "cannon": [
+      "cannon"
+    ],
+    "canoe": [
+      "canoe"
+    ],
+    "cap": [
+      "bathing cap, swimming cap",
+      "lens cap, lens cover",
+      "shower cap"
+    ],
+    "car": [
+      "beach wagon, station wagon, wagon, estate car, beach waggon, station waggon, waggon",
+      "freight car",
+      "passenger car, coach, carriage",
+      "racer, race car, racing car",
+      "sports car, sport car",
+      "streetcar, tram, tramcar, trolley, trolley car",
+      "tow truck, tow car, wrecker"
+    ],
+    "carousel": [
+      "carousel, carrousel, merry-go-round, roundabout, whirligig"
+    ],
+    "carriage": [
+      "passenger car, coach, carriage"
+    ],
+    "carrier": [
+      "aircraft carrier, carrier, flattop, attack aircraft carrier"
+    ],
+    "cart": [
+      "barrow, garden cart, lawn cart, wheelbarrow",
+      "golfcart, golf cart",
+      "horse cart, horse-cart",
+      "shopping cart"
+    ],
+    "case": [
+      "pencil box, pencil case"
+    ],
+    "cassette": [
+      "cassette"
+    ],
+    "castle": [
+      "castle"
+    ],
+    "cat": [
+      "tabby, tabby cat",
+      "Persian cat",
+      "Siamese cat, Siamese",
+      "Madagascar cat, ring-tailed lemur, Lemur catta",
+      "lesser panda, red panda, panda, bear cat, cat bear, Ailurus fulgens"
+    ],
+    "catcher": [
+      "oystercatcher, oyster catcher"
+    ],
+    "cauliflower": [
+      "cauliflower"
+    ],
+    "cell": [
+      "cellular telephone, cellular phone, cellphone, cell, mobile phone"
+    ],
+    "cellphone": [
+      "cellular telephone, cellular phone, cellphone, cell, mobile phone"
+    ],
+    "center": [
+      "entertainment center"
+    ],
+    "chain": [
+      "chain"
+    ],
+    "chair": [
+      "barber chair",
+      "folding chair",
+      "rocking chair, rocker"
+    ],
+    "chest": [
+      "chest",
+      "medicine chest, medicine cabinet"
+    ],
+    "church": [
+      "church, church building"
+    ],
+    "chute": [
+      "parachute, chute"
+    ],
+    "cinema": [
+      "cinema, movie theater, movie theatre, movie house, picture palace"
+    ],
+    "claw": [
+      "hook, claw"
+    ],
+    "cleaner": [
+      "vacuum, vacuum cleaner"
+    ],
+    "cliff": [
+      "cliff, drop, drop-off"
+    ],
+    "cloak": [
+      "cloak"
+    ],
+    "clock": [
+      "analog clock",
+      "digital clock",
+      "wall clock"
+    ],
+    "closet": [
+      "china cabinet, china closet",
+      "wardrobe, closet, press"
+    ],
+    "clothes": [
+      "suit, suit of clothes"
+    ],
+    "coach": [
+      "passenger car, coach, carriage",
+      "trolleybus, trolley coach, trackless trolley"
+    ],
+    "coast": [
+      "seashore, coast, seacoast, sea-coast"
+    ],
+    "coat": [
+      "fur coat",
+      "lab coat, laboratory coat",
+      "trench coat"
+    ],
+    "cock": [
+      "cock"
+    ],
+    "coil": [
+      "coil, spiral, volute, whorl, helix"
+    ],
+    "collector": [
+      "solar dish, solar collector, solar furnace"
+    ],
+    "comfort": [
+      "quilt, comforter, comfort, puff"
+    ],
+    "compass": [
+      "magnetic compass"
+    ],
+    "computer": [
+      "desktop computer",
+      "hand-held computer, hand-held microcomputer",
+      "laptop, laptop computer",
+      "notebook, notebook computer"
+    ],
+    "control": [
+      "remote control, remote"
+    ],
+    "convertible": [
+      "convertible"
+    ],
+    "coral": [
+      "brain coral"
+    ],
+    "corn": [
+      "corn"
+    ],
+    "cot": [
+      "bell cote, bell cot",
+      "crib, cot"
+    ],
+    "couch": [
+      "studio couch, day bed"
+    ],
+    "cougar": [
+      "cougar, puma, catamount, mountain lion, painter, panther, Felis concolor"
+    ],
+    "cover": [
+      "lens cap, lens cover",
+      "manhole cover",
+      "book jacket, dust cover, dust jacket, dust wrapper"
+    ],
+    "crab": [
+      "Dungeness crab, Cancer magister",
+      "rock crab, Cancer irroratus",
+      "fiddler crab",
+      "king crab, Alaska crab, Alaskan king crab, Alaska king crab, Paralithodes camtschatica",
+      "hermit crab"
+    ],
+    "crate": [
+      "crate"
+    ],
+    "cream": [
+      "ice cream, icecream"
+    ],
+    "crib": [
+      "crib, cot"
+    ],
+    "cricket": [
+      "cricket"
+    ],
+    "cro": [
+      "oscilloscope, scope, cathode-ray oscilloscope, CRO"
+    ],
+    "crossword": [
+      "crossword puzzle, crossword"
+    ],
+    "cucumber": [
+      "cucumber, cuke"
+    ],
+    "cup": [
+      "measuring cup",
+      "cup"
+    ],
+    "curtain": [
+      "shower curtain",
+      "theater curtain, theatre curtain"
+    ],
+    "dam": [
+      "dam, dike, dyke"
+    ],
+    "dane": [
+      "Great Dane"
+    ],
+    "denim": [
+      "jean, blue jean, denim"
+    ],
+    "desk": [
+      "desk"
+    ],
+    "diaper": [
+      "diaper, nappy, napkin"
+    ],
+    "disc": [
+      "hard disc, hard disk, fixed disk"
+    ],
+    "dish": [
+      "Petri dish",
+      "solar dish, solar collector, solar furnace"
+    ],
+    "dishwasher": [
+      "dishwasher, dish washer, dishwashing machine"
+    ],
+    "disk": [
+      "hard disc, hard disk, fixed disk"
+    ],
+    "dispenser": [
+      "cash machine, cash dispenser, automated teller machine, automatic teller machine, automated teller, automatic teller, ATM",
+      "gas pump, gasoline pump, petrol pump, island dispenser",
+      "soap dispenser"
+    ],
+    "diver": [
+      "scuba diver"
+    ],
+    "dock": [
+      "dock, dockage, docking facility"
+    ],
+    "doctor": [
+      "dragonfly, darning needle, devil's darning needle, sewing needle, snake feeder, snake doctor, mosquito hawk, skeeter hawk"
+    ],
+    "dog": [
+      "Maltese dog, Maltese terrier, Maltese",
+      "Tibetan terrier, chrysanthemum dog",
+      "Shetland sheepdog, Shetland sheep dog, Shetland",
+      "German shepherd, German shepherd dog, German police dog, alsatian",
+      "Greater Swiss Mountain dog",
+      "Bernese mountain dog",
+      "Eskimo dog, husky",
+      "dalmatian, coach dog, carriage dog",
+      "affenpinscher, monkey pinscher, monkey dog",
+      "pug, pug-dog",
+      "Newfoundland, Newfoundland dog",
+      "African hunting dog, hyena dog, Cape hunting dog, Lycaon pictus"
+    ],
+    "dome": [
+      "dome"
+    ],
+    "door": [
+      "sliding door"
+    ],
+    "dough": [
+      "dough"
+    ],
+    "dragon": [
+      "Komodo dragon, Komodo lizard, dragon lizard, giant lizard, Varanus komodoensis"
+    ],
+    "drill": [
+      "power drill"
+    ],
+    "drop": [
+      "cliff, drop, drop-off"
+    ],
+    "drum": [
+      "drum, membranophone, tympan",
+      "steel drum"
+    ],
+    "dryer": [
+      "hand blower, blow dryer, blow drier, hair dryer, hair drier"
+    ],
+    "dwelling": [
+      "cliff dwelling"
+    ],
+    "eagle": [
+      "bald eagle, American eagle, Haliaeetus leucocephalus"
+    ],
+    "ear": [
+      "ear, spike, capitulum"
+    ],
+    "eater": [
+      "great white shark, white shark, man-eater, man-eating shark, Carcharodon carcharias"
+    ],
+    "egret": [
+      "American egret, great white heron, Egretta albus"
+    ],
+    "elephant": [
+      "Indian elephant, Elephas maximus",
+      "African elephant, Loxodonta africana"
+    ],
+    "engine": [
+      "fire engine, fire truck"
+    ],
+    "envelope": [
+      "envelope"
+    ],
+    "espresso": [
+      "espresso"
+    ],
+    "essence": [
+      "perfume, essence"
+    ],
+    "facility": [
+      "dock, dockage, docking facility"
+    ],
+    "fan": [
+      "electric fan, blower"
+    ],
+    "feeder": [
+      "dragonfly, darning needle, devil's darning needle, sewing needle, snake feeder, snake doctor, mosquito hawk, skeeter hawk"
+    ],
+    "fence": [
+      "chainlink fence",
+      "picket fence, paling",
+      "worm fence, snake fence, snake-rail fence, Virginia fence"
+    ],
+    "fig": [
+      "fig"
+    ],
+    "file": [
+      "file, file cabinet, filing cabinet"
+    ],
+    "filter": [
+      "oil filter"
+    ],
+    "fish": [
+      "anemone fish"
+    ],
+    "flute": [
+      "flute, transverse flute"
+    ],
+    "fly": [
+      "fly",
+      "lacewing, lacewing fly"
+    ],
+    "fountain": [
+      "fountain"
+    ],
+    "fox": [
+      "red fox, Vulpes vulpes",
+      "kit fox, Vulpes macrotis",
+      "Arctic fox, white fox, Alopex lagopus",
+      "grey fox, gray fox, Urocyon cinereoargenteus"
+    ],
+    "frog": [
+      "tree frog, tree-frog",
+      "tailed frog, bell toad, ribbed toad, tailed toad, Ascaphus trui"
+    ],
+    "fungus": [
+      "coral fungus",
+      "stinkhorn, carrion fungus"
+    ],
+    "furnace": [
+      "solar dish, solar collector, solar furnace"
+    ],
+    "gar": [
+      "gar, garfish, garpike, billfish, Lepisosteus osseus"
+    ],
+    "glass": [
+      "beer glass"
+    ],
+    "glasses": [
+      "binoculars, field glasses, opera glasses",
+      "sunglasses, dark glasses, shades"
+    ],
+    "goose": [
+      "goose"
+    ],
+    "gown": [
+      "academic gown, academic robe, judge's robe",
+      "gown"
+    ],
+    "grand": [
+      "grand piano, grand"
+    ],
+    "gray": [
+      "African grey, African gray, Psittacus erithacus"
+    ],
+    "greenhouse": [
+      "greenhouse, nursery, glasshouse"
+    ],
+    "grey": [
+      "African grey, African gray, Psittacus erithacus"
+    ],
+    "grille": [
+      "grille, radiator grille"
+    ],
+    "grocery": [
+      "grocery store, grocery, food market, market"
+    ],
+    "groin": [
+      "breakwater, groin, groyne, mole, bulwark, seawall, jetty"
+    ],
+    "groom": [
+      "groom, bridegroom"
+    ],
+    "guitar": [
+      "acoustic guitar",
+      "electric guitar"
+    ],
+    "gun": [
+      "assault rifle, assault gun",
+      "revolver, six-gun, six-shooter"
+    ],
+    "hack": [
+      "cab, hack, taxi, taxicab"
+    ],
+    "hammer": [
+      "hammer"
+    ],
+    "hare": [
+      "hare"
+    ],
+    "hat": [
+      "cowboy hat, ten-gallon hat"
+    ],
+    "hawk": [
+      "dragonfly, darning needle, devil's darning needle, sewing needle, snake feeder, snake doctor, mosquito hawk, skeeter hawk"
+    ],
+    "hay": [
+      "hay"
+    ],
+    "head": [
+      "promontory, headland, head, foreland"
+    ],
+    "heater": [
+      "space heater"
+    ],
+    "helmet": [
+      "football helmet",
+      "gasmask, respirator, gas helmet"
+    ],
+    "helper": [
+      "plunger, plumber's helper"
+    ],
+    "hen": [
+      "hen",
+      "American coot, marsh hen, mud hen, water hen, Fulica americana"
+    ],
+    "hip": [
+      "hip, rose hip, rosehip"
+    ],
+    "holster": [
+      "holster"
+    ],
+    "home": [
+      "mobile home, manufactured home"
+    ],
+    "hook": [
+      "hook, claw"
+    ],
+    "horn": [
+      "cornet, horn, trumpet, trump",
+      "French horn, horn"
+    ],
+    "horse": [
+      "hippopotamus, hippo, river horse, Hippopotamus amphibius"
+    ],
+    "hot": [
+      "hotdog, hot dog, red hot"
+    ],
+    "house": [
+      "apiary, bee house",
+      "cinema, movie theater, movie theatre, movie house, picture palace",
+      "prison, prison house",
+      "restaurant, eating house, eating place, eatery"
+    ],
+    "insect": [
+      "walking stick, walkingstick, stick insect"
+    ],
+    "iron": [
+      "iron, smoothing iron",
+      "waffle iron"
+    ],
+    "jack": [
+      "coho, cohoe, coho salmon, blue jack, silver salmon, Oncorhynchus kisutch",
+      "jackfruit, jak, jack"
+    ],
+    "jacket": [
+      "book jacket, dust cover, dust jacket, dust wrapper"
+    ],
+    "jak": [
+      "jackfruit, jak, jack"
+    ],
+    "jean": [
+      "jean, blue jean, denim"
+    ],
+    "jeep": [
+      "jeep, landrover"
+    ],
+    "jersey": [
+      "jersey, T-shirt, tee shirt"
+    ],
+    "joystick": [
+      "joystick"
+    ],
+    "jug": [
+      "water jug",
+      "whiskey jug"
+    ],
+    "kart": [
+      "go-kart"
+    ],
+    "keyboard": [
+      "computer keyboard, keypad",
+      "typewriter keyboard"
+    ],
+    "keypad": [
+      "computer keyboard, keypad"
+    ],
+    "killer": [
+      "killer whale, killer, orca, grampus, sea wolf, Orcinus orca"
+    ],
+    "kit": [
+      "carpenter's kit, tool kit"
+    ],
+    "kite": [
+      "kite"
+    ],
+    "knife": [
+      "letter opener, paper knife, paperknife"
+    ],
+    "knot": [
+      "knot"
+    ],
+    "labyrinth": [
+      "maze, labyrinth"
+    ],
+    "lamp": [
+      "table lamp"
+    ],
+    "laptop": [
+      "laptop, laptop computer"
+    ],
+    "lar": [
+      "gibbon, Hylobates lar"
+    ],
+    "lemon": [
+      "lemon"
+    ],
+    "leo": [
+      "lion, king of beasts, Panthera leo"
+    ],
+    "leopard": [
+      "leopard, Panthera pardus",
+      "snow leopard, ounce, Panthera uncia"
+    ],
+    "library": [
+      "library"
+    ],
+    "light": [
+      "beacon, lighthouse, beacon light, pharos",
+      "candle, taper, wax light",
+      "lighter, light, igniter, ignitor",
+      "traffic light, traffic signal, stoplight"
+    ],
+    "lighter": [
+      "lighter, light, igniter, ignitor"
+    ],
+    "liner": [
+      "liner, ocean liner"
+    ],
+    "lion": [
+      "cougar, puma, catamount, mountain lion, painter, panther, Felis concolor",
+      "lion, king of beasts, Panthera leo"
+    ],
+    "lipstick": [
+      "lipstick, lip rouge"
+    ],
+    "lizard": [
+      "whiptail, whiptail lizard",
+      "frilled lizard, Chlamydosaurus kingi",
+      "alligator lizard",
+      "green lizard, Lacerta viridis",
+      "Komodo dragon, Komodo lizard, dragon lizard, giant lizard, Varanus komodoensis"
+    ],
+    "llama": [
+      "llama"
+    ],
+    "loaf": [
+      "French loaf",
+      "meat loaf, meatloaf"
+    ],
+    "lobster": [
+      "American lobster, Northern lobster, Maine lobster, Homarus americanus",
+      "spiny lobster, langouste, rock lobster, crawfish, crayfish, sea crawfish"
+    ],
+    "lock": [
+      "combination lock"
+    ],
+    "lotion": [
+      "lotion"
+    ],
+    "machine": [
+      "cash machine, cash dispenser, automated teller machine, automatic teller machine, automated teller, automatic teller, ATM",
+      "dishwasher, dish washer, dishwashing machine",
+      "scale, weighing machine",
+      "sewing machine",
+      "thresher, thrasher, threshing machine",
+      "vending machine",
+      "washer, automatic washer, washing machine"
+    ],
+    "mail": [
+      "chain mail, ring mail, mail, chain armor, chain armour, ring armor, ring armour"
+    ],
+    "mailbox": [
+      "mailbox, letter box"
+    ],
+    "maker": [
+      "espresso maker"
+    ],
+    "market": [
+      "butcher shop, meat market",
+      "grocery store, grocery, food market, market"
+    ],
+    "mask": [
+      "mask",
+      "oxygen mask",
+      "ski mask"
+    ],
+    "mat": [
+      "doormat, welcome mat",
+      "prayer rug, prayer mat"
+    ],
+    "maze": [
+      "maze, labyrinth"
+    ],
+    "menu": [
+      "menu"
+    ],
+    "meter": [
+      "parking meter"
+    ],
+    "microphone": [
+      "microphone, mike"
+    ],
+    "microwave": [
+      "microwave, microwave oven"
+    ],
+    "mike": [
+      "microphone, mike"
+    ],
+    "mini": [
+      "miniskirt, mini"
+    ],
+    "missile": [
+      "missile",
+      "projectile, missile"
+    ],
+    "modem": [
+      "modem"
+    ],
+    "mole": [
+      "breakwater, groin, groyne, mole, bulwark, seawall, jetty"
+    ],
+    "monarch": [
+      "monarch, monarch butterfly, milkweed butterfly, Danaus plexippus"
+    ],
+    "monastery": [
+      "monastery"
+    ],
+    "mongoose": [
+      "mongoose"
+    ],
+    "monitor": [
+      "monitor"
+    ],
+    "monkey": [
+      "guenon, guenon monkey",
+      "patas, hussar monkey, Erythrocebus patas",
+      "colobus, colobus monkey",
+      "proboscis monkey, Nasalis larvatus",
+      "howler monkey, howler",
+      "titi, titi monkey",
+      "spider monkey, Ateles geoffroyi",
+      "squirrel monkey, Saimiri sciureus"
+    ],
+    "monster": [
+      "Gila monster, Heloderma suspectum"
+    ],
+    "mop": [
+      "swab, swob, mop"
+    ],
+    "mortar": [
+      "mortar"
+    ],
+    "mosque": [
+      "mosque"
+    ],
+    "mower": [
+      "lawn mower, mower"
+    ],
+    "mug": [
+      "coffee mug"
+    ],
+    "mushroom": [
+      "mushroom"
+    ],
+    "muzzle": [
+      "muzzle"
+    ],
+    "nail": [
+      "nail"
+    ],
+    "necklace": [
+      "necklace"
+    ],
+    "needle": [
+      "dragonfly, darning needle, devil's darning needle, sewing needle, snake feeder, snake doctor, mosquito hawk, skeeter hawk"
+    ],
+    "net": [
+      "mosquito net"
+    ],
+    "nipple": [
+      "nipple"
+    ],
+    "notebook": [
+      "notebook, notebook computer"
+    ],
+    "nursery": [
+      "greenhouse, nursery, glasshouse"
+    ],
+    "off": [
+      "cliff, drop, drop-off"
+    ],
+    "opener": [
+      "can opener, tin opener",
+      "letter opener, paper knife, paperknife"
+    ],
+    "orang": [
+      "orangutan, orang, orangutang, Pongo pygmaeus"
+    ],
+    "orange": [
+      "orange"
+    ],
+    "organ": [
+      "harmonica, mouth organ, harp, mouth harp",
+      "organ, pipe organ"
+    ],
+    "ounce": [
+      "snow leopard, ounce, Panthera uncia"
+    ],
+    "oven": [
+      "Dutch oven",
+      "microwave, microwave oven"
+    ],
+    "owl": [
+      "great grey owl, great gray owl, Strix nebulosa"
+    ],
+    "pack": [
+      "backpack, back pack, knapsack, packsack, rucksack, haversack"
+    ],
+    "packet": [
+      "packet"
+    ],
+    "pad": [
+      "knee pad"
+    ],
+    "paddle": [
+      "paddle, boat paddle"
+    ],
+    "painter": [
+      "cougar, puma, catamount, mountain lion, painter, panther, Felis concolor"
+    ],
+    "palace": [
+      "cinema, movie theater, movie theatre, movie house, picture palace",
+      "palace"
+    ],
+    "pan": [
+      "frying pan, frypan, skillet"
+    ],
+    "panda": [
+      "lesser panda, red panda, panda, bear cat, cat bear, Ailurus fulgens",
+      "giant panda, panda, panda bear, coon bear, Ailuropoda melanoleuca"
+    ],
+    "paper": [
+      "toilet tissue, toilet paper, bathroom tissue"
+    ],
+    "parachute": [
+      "parachute, chute"
+    ],
+    "patio": [
+      "patio, terrace"
+    ],
+    "pedestal": [
+      "pedestal, plinth, footstall"
+    ],
+    "pen": [
+      "ballpoint, ballpoint pen, ballpen, Biro",
+      "fountain pen",
+      "quill, quill pen"
+    ],
+    "perfume": [
+      "perfume, essence"
+    ],
+    "phone": [
+      "cellular telephone, cellular phone, cellphone, cell, mobile phone",
+      "dial telephone, dial phone",
+      "pay-phone, pay-station"
+    ],
+    "piano": [
+      "grand piano, grand",
+      "upright, upright piano"
+    ],
+    "pick": [
+      "pick, plectrum, plectron"
+    ],
+    "pickup": [
+      "pickup, pickup truck"
+    ],
+    "pie": [
+      "pizza, pizza pie"
+    ],
+    "piece": [
+      "bikini, two-piece"
+    ],
+    "pier": [
+      "pier"
+    ],
+    "pig": [
+      "hog, pig, grunter, squealer, Sus scrofa"
+    ],
+    "pillow": [
+      "pillow"
+    ],
+    "pin": [
+      "safety pin"
+    ],
+    "pineapple": [
+      "pineapple, ananas"
+    ],
+    "pipe": [
+      "panpipe, pandean pipe, syrinx"
+    ],
+    "pirate": [
+      "pirate, pirate ship"
+    ],
+    "pitcher": [
+      "pitcher, ewer"
+    ],
+    "pizza": [
+      "pizza, pizza pie"
+    ],
+    "place": [
+      "restaurant, eating house, eating place, eatery"
+    ],
+    "plane": [
+      "plane, carpenter's plane, woodworking plane",
+      "warplane, military plane"
+    ],
+    "plaque": [
+      "brass, memorial tablet, plaque"
+    ],
+    "plate": [
+      "plate"
+    ],
+    "platform": [
+      "drilling platform, offshore rig"
+    ],
+    "player": [
+      "cassette player",
+      "CD player",
+      "tape player",
+      "ballplayer, baseball player"
+    ],
+    "pointer": [
+      "German short-haired pointer",
+      "vizsla, Hungarian pointer"
+    ],
+    "pole": [
+      "pole",
+      "totem pole"
+    ],
+    "poster": [
+      "four-poster"
+    ],
+    "pot": [
+      "Crock Pot",
+      "pot, flowerpot",
+      "hot pot, hotpot"
+    ],
+    "potato": [
+      "ocarina, sweet potato",
+      "mashed potato"
+    ],
+    "powder": [
+      "face powder"
+    ],
+    "press": [
+      "wardrobe, closet, press"
+    ],
+    "printer": [
+      "printer"
+    ],
+    "prison": [
+      "prison, prison house"
+    ],
+    "projectile": [
+      "projectile, missile"
+    ],
+    "projector": [
+      "projector"
+    ],
+    "puck": [
+      "puck, hockey puck"
+    ],
+    "puff": [
+      "quilt, comforter, comfort, puff"
+    ],
+    "pump": [
+      "gas pump, gasoline pump, petrol pump, island dispenser"
+    ],
+    "puppy": [
+      "axolotl, mud puppy, Ambystoma mexicanum"
+    ],
+    "purse": [
+      "purse"
+    ],
+    "pussy": [
+      "skunk, polecat, wood pussy"
+    ],
+    "puzzle": [
+      "jigsaw puzzle",
+      "crossword puzzle, crossword"
+    ],
+    "python": [
+      "rock python, rock snake, Python sebae"
+    ],
+    "quilt": [
+      "quilt, comforter, comfort, puff"
+    ],
+    "rabbit": [
+      "wood rabbit, cottontail, cottontail rabbit",
+      "Angora, Angora rabbit"
+    ],
+    "racer": [
+      "racer, race car, racing car"
+    ],
+    "rack": [
+      "plate rack"
+    ],
+    "racket": [
+      "racket, racquet"
+    ],
+    "radiator": [
+      "radiator"
+    ],
+    "radio": [
+      "radio, wireless"
+    ],
+    "ram": [
+      "ram, tup"
+    ],
+    "ray": [
+      "electric ray, crampfish, numbfish, torpedo"
+    ],
+    "reef": [
+      "coral reef"
+    ],
+    "reel": [
+      "reel"
+    ],
+    "refrigerator": [
+      "refrigerator, icebox"
+    ],
+    "remote": [
+      "remote control, remote"
+    ],
+    "restaurant": [
+      "restaurant, eating house, eating place, eatery"
+    ],
+    "revolver": [
+      "revolver, six-gun, six-shooter"
+    ],
+    "rifle": [
+      "assault rifle, assault gun",
+      "rifle"
+    ],
+    "rig": [
+      "drilling platform, offshore rig",
+      "trailer truck, tractor trailer, trucking rig, rig, articulated lorry, semi"
+    ],
+    "robe": [
+      "academic gown, academic robe, judge's robe"
+    ],
+    "robin": [
+      "robin, American robin, Turdus migratorius"
+    ],
+    "rocker": [
+      "rocking chair, rocker"
+    ],
+    "roof": [
+      "thatch, thatched roof",
+      "tile roof"
+    ],
+    "rouge": [
+      "lipstick, lip rouge"
+    ],
+    "round": [
+      "carousel, carrousel, merry-go-round, roundabout, whirligig"
+    ],
+    "rubber": [
+      "rubber eraser, rubber, pencil eraser"
+    ],
+    "rug": [
+      "prayer rug, prayer mat"
+    ],
+    "rule": [
+      "rule, ruler",
+      "slide rule, slipstick"
+    ],
+    "ruler": [
+      "rule, ruler"
+    ],
+    "sabot": [
+      "clog, geta, patten, sabot"
+    ],
+    "safe": [
+      "safe"
+    ],
+    "salmon": [
+      "coho, cohoe, coho salmon, blue jack, silver salmon, Oncorhynchus kisutch"
+    ],
+    "sauce": [
+      "chocolate sauce, chocolate syrup"
+    ],
+    "saw": [
+      "chain saw, chainsaw"
+    ],
+    "sax": [
+      "sax, saxophone"
+    ],
+    "scale": [
+      "scale, weighing machine"
+    ],
+    "scooter": [
+      "motor scooter, scooter"
+    ],
+    "scope": [
+      "oscilloscope, scope, cathode-ray oscilloscope, CRO"
+    ],
+    "scoreboard": [
+      "scoreboard"
+    ],
+    "screen": [
+      "screen, CRT screen",
+      "window screen"
+    ],
+    "screw": [
+      "corkscrew, bottle screw",
+      "screw"
+    ],
+    "semi": [
+      "trailer truck, tractor trailer, trucking rig, rig, articulated lorry, semi"
+    ],
+    "setter": [
+      "English setter",
+      "Irish setter, red setter",
+      "Gordon setter"
+    ],
+    "shade": [
+      "lampshade, lamp shade",
+      "window shade"
+    ],
+    "shades": [
+      "sunglasses, dark glasses, shades"
+    ],
+    "shark": [
+      "great white shark, white shark, man-eater, man-eating shark, Carcharodon carcharias",
+      "hammerhead, hammerhead shark"
+    ],
+    "sheep": [
+      "bighorn, bighorn sheep, cimarron, Rocky Mountain bighorn, Rocky Mountain sheep, Ovis canadensis"
+    ],
+    "shell": [
+      "chiton, coat-of-mail shell, sea cradle, polyplacophore"
+    ],
+    "shepherd": [
+      "German shepherd, German shepherd dog, German police dog, alsatian"
+    ],
+    "shield": [
+      "shield, buckler"
+    ],
+    "ship": [
+      "container ship, containership, container vessel",
+      "pirate, pirate ship"
+    ],
+    "shirt": [
+      "jersey, T-shirt, tee shirt"
+    ],
+    "shoe": [
+      "running shoe"
+    ],
+    "shooter": [
+      "revolver, six-gun, six-shooter"
+    ],
+    "shop": [
+      "butcher shop, meat market",
+      "shoe shop, shoe-shop, shoe store",
+      "tobacco shop, tobacconist shop, tobacconist"
+    ],
+    "shovel": [
+      "shovel"
+    ],
+    "shuttle": [
+      "space shuttle"
+    ],
+    "sign": [
+      "street sign"
+    ],
+    "signal": [
+      "traffic light, traffic signal, stoplight"
+    ],
+    "silky": [
+      "silky terrier, Sydney silky"
+    ],
+    "site": [
+      "web site, website, internet site, site"
+    ],
+    "ski": [
+      "ski"
+    ],
+    "skillet": [
+      "frying pan, frypan, skillet"
+    ],
+    "slide": [
+      "hair slide"
+    ],
+    "slot": [
+      "slot, one-armed bandit"
+    ],
+    "slug": [
+      "slug",
+      "sea slug, nudibranch"
+    ],
+    "smith": [
+      "Granny Smith"
+    ],
+    "snake": [
+      "thunder snake, worm snake, Carphophis amoenus",
+      "ringneck snake, ring-necked snake, ring snake",
+      "hognose snake, puff adder, sand viper",
+      "green snake, grass snake",
+      "king snake, kingsnake",
+      "garter snake, grass snake",
+      "water snake",
+      "vine snake",
+      "night snake, Hypsiglena torquata",
+      "rock python, rock snake, Python sebae"
+    ],
+    "sock": [
+      "sock"
+    ],
+    "speaker": [
+      "loudspeaker, speaker, speaker unit, loudspeaker system, speaker system"
+    ],
+    "spider": [
+      "black and gold garden spider, Argiope aurantia",
+      "barn spider, Araneus cavaticus",
+      "garden spider, Aranea diademata",
+      "wolf spider, hunting spider"
+    ],
+    "spike": [
+      "ear, spike, capitulum"
+    ],
+    "spindle": [
+      "spindle"
+    ],
+    "spiral": [
+      "coil, spiral, volute, whorl, helix"
+    ],
+    "spoon": [
+      "wooden spoon"
+    ],
+    "spot": [
+      "spotlight, spot"
+    ],
+    "spotlight": [
+      "spotlight, spot"
+    ],
+    "spray": [
+      "hair spray"
+    ],
+    "squash": [
+      "spaghetti squash",
+      "acorn squash",
+      "butternut squash"
+    ],
+    "squirrel": [
+      "fox squirrel, eastern fox squirrel, Sciurus niger"
+    ],
+    "stage": [
+      "stage"
+    ],
+    "star": [
+      "starfish, sea star"
+    ],
+    "station": [
+      "pay-phone, pay-station"
+    ],
+    "stick": [
+      "walking stick, walkingstick, stick insect"
+    ],
+    "stocking": [
+      "Christmas stocking"
+    ],
+    "stole": [
+      "stole"
+    ],
+    "stopwatch": [
+      "stopwatch, stop watch"
+    ],
+    "store": [
+      "confectionery, confectionary, candy store",
+      "grocery store, grocery, food market, market",
+      "shoe shop, shoe-shop, shoe store"
+    ],
+    "stove": [
+      "stove"
+    ],
+    "strawberry": [
+      "strawberry"
+    ],
+    "structure": [
+      "megalith, megalithic structure"
+    ],
+    "sub": [
+      "submarine, pigboat, sub, U-boat"
+    ],
+    "submarine": [
+      "submarine, pigboat, sub, U-boat"
+    ],
+    "suit": [
+      "maillot, tank suit",
+      "suit, suit of clothes"
+    ],
+    "sunglasses": [
+      "sunglasses, dark glasses, shades"
+    ],
+    "sunscreen": [
+      "sunscreen, sunblock, sun blocker"
+    ],
+    "swing": [
+      "swing"
+    ],
+    "switch": [
+      "switch, electric switch, electrical switch"
+    ],
+    "syrup": [
+      "chocolate sauce, chocolate syrup"
+    ],
+    "system": [
+      "loudspeaker, speaker, speaker unit, loudspeaker system, speaker system",
+      "television, television system"
+    ],
+    "table": [
+      "dining table, board",
+      "pool table, billiard table, snooker table"
+    ],
+    "tablet": [
+      "brass, memorial tablet, plaque"
+    ],
+    "tam": [
+      "gong, tam-tam"
+    ],
+    "tandem": [
+      "bicycle-built-for-two, tandem bicycle, tandem"
+    ],
+    "tank": [
+      "tank, army tank, armored combat vehicle, armoured combat vehicle"
+    ],
+    "taper": [
+      "candle, taper, wax light"
+    ],
+    "taxi": [
+      "cab, hack, taxi, taxicab"
+    ],
+    "telephone": [
+      "cellular telephone, cellular phone, cellphone, cell, mobile phone",
+      "dial telephone, dial phone"
+    ],
+    "telescope": [
+      "radio telescope, radio reflector"
+    ],
+    "television": [
+      "television, television system"
+    ],
+    "tent": [
+      "mountain tent"
+    ],
+    "terrace": [
+      "patio, terrace"
+    ],
+    "theater": [
+      "cinema, movie theater, movie theatre, movie house, picture palace",
+      "home theater, home theatre"
+    ],
+    "theatre": [
+      "cinema, movie theater, movie theatre, movie house, picture palace",
+      "home theater, home theatre"
+    ],
+    "throne": [
+      "throne"
+    ],
+    "tick": [
+      "tick"
+    ],
+    "tie": [
+      "bolo tie, bolo, bola tie, bola",
+      "bow tie, bow-tie, bowtie",
+      "Windsor tie"
+    ],
+    "tiger": [
+      "tiger, Panthera tigris"
+    ],
+    "tissue": [
+      "toilet tissue, toilet paper, bathroom tissue"
+    ],
+    "toaster": [
+      "toaster"
+    ],
+    "torch": [
+      "torch"
+    ],
+    "torpedo": [
+      "electric ray, crampfish, numbfish, torpedo"
+    ],
+    "towel": [
+      "bath towel",
+      "paper towel"
+    ],
+    "tower": [
+      "water tower"
+    ],
+    "track": [
+      "half track"
+    ],
+    "tractor": [
+      "tractor"
+    ],
+    "trailer": [
+      "trailer truck, tractor trailer, trucking rig, rig, articulated lorry, semi"
+    ],
+    "train": [
+      "bullet train, bullet"
+    ],
+    "tram": [
+      "streetcar, tram, tramcar, trolley, trolley car"
+    ],
+    "tray": [
+      "tray"
+    ],
+    "tripod": [
+      "tripod"
+    ],
+    "truck": [
+      "fire engine, fire truck",
+      "garbage truck, dustcart",
+      "pickup, pickup truck",
+      "tow truck, tow car, wrecker",
+      "trailer truck, tractor trailer, trucking rig, rig, articulated lorry, semi"
+    ],
+    "trump": [
+      "cornet, horn, trumpet, trump"
+    ],
+    "trumpet": [
+      "cornet, horn, trumpet, trump"
+    ],
+    "tub": [
+      "bathtub, bathing tub, bath, tub",
+      "tub, vat"
+    ],
+    "tup": [
+      "ram, tup"
+    ],
+    "turtle": [
+      "loggerhead, loggerhead turtle, Caretta caretta",
+      "leatherback turtle, leatherback, leathery turtle, Dermochelys coriacea",
+      "mud turtle",
+      "box turtle, box tortoise"
+    ],
+    "two": [
+      "bicycle-built-for-two, tandem bicycle, tandem"
+    ],
+    "umbrella": [
+      "umbrella"
+    ],
+    "uniform": [
+      "military uniform"
+    ],
+    "unit": [
+      "loudspeaker, speaker, speaker unit, loudspeaker system, speaker system"
+    ],
+    "upright": [
+      "upright, upright piano"
+    ],
+    "vacuum": [
+      "vacuum, vacuum cleaner"
+    ],
+    "vale": [
+      "valley, vale"
+    ],
+    "valley": [
+      "valley, vale"
+    ],
+    "van": [
+      "moving van",
+      "police van, police wagon, paddy wagon, patrol wagon, wagon, black Maria"
+    ],
+    "vase": [
+      "vase"
+    ],
+    "vat": [
+      "tub, vat"
+    ],
+    "vault": [
+      "vault"
+    ],
+    "vehicle": [
+      "amphibian, amphibious vehicle",
+      "recreational vehicle, RV, R.V.",
+      "tank, army tank, armored combat vehicle, armoured combat vehicle"
+    ],
+    "velvet": [
+      "velvet"
+    ],
+    "vessel": [
+      "container ship, containership, container vessel"
+    ],
+    "vest": [
+      "bulletproof vest"
+    ],
+    "violin": [
+      "violin, fiddle"
+    ],
+    "viper": [
+      "hognose snake, puff adder, sand viper",
+      "horned viper, cerastes, sand viper, horned asp, Cerastes cornutus"
+    ],
+    "volcano": [
+      "volcano"
+    ],
+    "volleyball": [
+      "volleyball"
+    ],
+    "wagon": [
+      "beach wagon, station wagon, wagon, estate car, beach waggon, station waggon, waggon",
+      "police van, police wagon, paddy wagon, patrol wagon, wagon, black Maria"
+    ],
+    "wall": [
+      "stone wall"
+    ],
+    "wallet": [
+      "wallet, billfold, notecase, pocketbook"
+    ],
+    "wardrobe": [
+      "wardrobe, closet, press"
+    ],
+    "washer": [
+      "dishwasher, dish washer, dishwashing machine",
+      "washer, automatic washer, washing machine"
+    ],
+    "watch": [
+      "digital watch",
+      "stopwatch, stop watch"
+    ],
+    "web": [
+      "spider web, spider's web"
+    ],
+    "website": [
+      "web site, website, internet site, site"
+    ],
+    "whale": [
+      "grey whale, gray whale, devilfish, Eschrichtius gibbosus, Eschrichtius robustus"
+    ],
+    "wheel": [
+      "paddlewheel, paddle wheel",
+      "potter's wheel"
+    ],
+    "whistle": [
+      "whistle"
+    ],
+    "widow": [
+      "black widow, Latrodectus mactans"
+    ],
+    "wig": [
+      "wig"
+    ],
+    "wine": [
+      "red wine"
+    ],
+    "wing": [
+      "wing"
+    ],
+    "wireless": [
+      "radio, wireless"
+    ],
+    "wolf": [
+      "killer whale, killer, orca, grampus, sea wolf, Orcinus orca",
+      "timber wolf, grey wolf, gray wolf, Canis lupus",
+      "white wolf, Arctic wolf, Canis lupus tundrarum",
+      "red wolf, maned wolf, Canis rufus, Canis niger",
+      "coyote, prairie wolf, brush wolf, Canis latrans"
+    ],
+    "woods": [
+      "hen-of-the-woods, hen of the woods, Polyporus frondosus, Grifola frondosa"
+    ],
+    "wool": [
+      "wool, woolen, woollen"
+    ],
+    "worm": [
+      "nematode, nematode worm, roundworm"
+    ],
+    "wrapper": [
+      "book jacket, dust cover, dust jacket, dust wrapper"
+    ],
+    "wreck": [
+      "wreck"
+    ]
+  },
+  "hearing": {
+    "accelerating": [
+      "Accelerating, revving, vroom"
+    ],
+    "accordion": [
+      "Accordion"
+    ],
+    "africa": [
+      "Music of Africa"
+    ],
+    "aircraft": [
+      "Aircraft",
+      "Fixed-wing aircraft, airplane"
+    ],
+    "airplane": [
+      "Aircraft",
+      "Jet engine",
+      "Propeller, airscrew",
+      "Fixed-wing aircraft, airplane"
+    ],
+    "alarm": [
+      "Car alarm",
+      "Alarm",
+      "Smoke detector, smoke alarm",
+      "Fire alarm"
+    ],
+    "america": [
+      "Music of Latin America"
+    ],
+    "animal": [
+      "Animal"
+    ],
+    "animals": [
+      "Domestic animals, pets",
+      "Livestock, farm animals, working animals",
+      "Wild animals"
+    ],
+    "applause": [
+      "Applause"
+    ],
+    "arrow": [
+      "Arrow"
+    ],
+    "asia": [
+      "Music of Asia"
+    ],
+    "bang": [
+      "Bang"
+    ],
+    "bark": [
+      "Bark"
+    ],
+    "bass": [
+      "Double bass",
+      "Drum and bass"
+    ],
+    "bee": [
+      "Insect",
+      "Bee, wasp, etc."
+    ],
+    "beep": [
+      "Beep, bleep"
+    ],
+    "bell": [
+      "Bell",
+      "Church bell",
+      "Jingle bell",
+      "Bicycle bell",
+      "Tuning fork",
+      "Chime",
+      "Change ringing (campanology)"
+    ],
+    "bells": [
+      "Tubular bells"
+    ],
+    "bicycle": [
+      "Bicycle"
+    ],
+    "bird": [
+      "Bird",
+      "Bird vocalization, bird call, bird song",
+      "Chirp, tweet"
+    ],
+    "biting": [
+      "Biting"
+    ],
+    "blender": [
+      "Blender"
+    ],
+    "block": [
+      "Wood block"
+    ],
+    "blues": [
+      "Rhythm and blues",
+      "Blues"
+    ],
+    "boat": [
+      "Boat, Water vehicle",
+      "Motorboat, speedboat"
+    ],
+    "boiling": [
+      "Boiling"
+    ],
+    "boom": [
+      "Boom"
+    ],
+    "bounce": [
+      "Basketball bounce"
+    ],
+    "bouncing": [
+      "Bouncing"
+    ],
+    "bowl": [
+      "Singing bowl"
+    ],
+    "brake": [
+      "Air brake"
+    ],
+    "breaking": [
+      "Breaking"
+    ],
+    "breathing": [
+      "Breathing"
+    ],
+    "burst": [
+      "Burst, pop"
+    ],
+    "bus": [
+      "Bus"
+    ],
+    "buzz": [
+      "Buzz"
+    ],
+    "call": [
+      "Bird vocalization, bird call, bird song"
+    ],
+    "camera": [
+      "Camera",
+      "Single-lens reflex camera"
+    ],
+    "canoe": [
+      "Rowboat, canoe, kayak"
+    ],
+    "car": [
+      "Car",
+      "Vehicle horn, car horn, honking",
+      "Car alarm",
+      "Car passing by",
+      "Race car, auto racing",
+      "Railroad car, train wagon"
+    ],
+    "cards": [
+      "Shuffling cards"
+    ],
+    "cat": [
+      "Cat",
+      "Purr",
+      "Meow",
+      "Caterwaul"
+    ],
+    "cattle": [
+      "Cattle, bovinae"
+    ],
+    "chant": [
+      "Chant"
+    ],
+    "chatter": [
+      "Chatter"
+    ],
+    "cheering": [
+      "Cheering"
+    ],
+    "chewing": [
+      "Chewing, mastication"
+    ],
+    "chicken": [
+      "Chicken, rooster",
+      "Cluck"
+    ],
+    "children": [
+      "Music for children"
+    ],
+    "choir": [
+      "Choir"
+    ],
+    "chop": [
+      "Chop"
+    ],
+    "clang": [
+      "Clang"
+    ],
+    "cleaner": [
+      "Vacuum cleaner"
+    ],
+    "clearing": [
+      "Throat clearing"
+    ],
+    "clicking": [
+      "Clicking"
+    ],
+    "clock": [
+      "Alarm clock",
+      "Clock",
+      "Tick",
+      "Tick-tock"
+    ],
+    "close": [
+      "Cupboard open or close",
+      "Drawer open or close"
+    ],
+    "clothing": [
+      "Zipper (clothing)"
+    ],
+    "conditioning": [
+      "Air conditioning"
+    ],
+    "conversation": [
+      "Conversation"
+    ],
+    "cough": [
+      "Cough"
+    ],
+    "country": [
+      "Country"
+    ],
+    "cow": [
+      "Cattle, bovinae",
+      "Moo"
+    ],
+    "crack": [
+      "Crack"
+    ],
+    "crash": [
+      "Smash, crash"
+    ],
+    "cricket": [
+      "Cricket"
+    ],
+    "crow": [
+      "Crow",
+      "Caw"
+    ],
+    "crowd": [
+      "Crowd"
+    ],
+    "crunch": [
+      "Crunch"
+    ],
+    "crushing": [
+      "Crushing"
+    ],
+    "cry": [
+      "Battle cry",
+      "Baby cry, infant cry"
+    ],
+    "crying": [
+      "Crying, sobbing"
+    ],
+    "detector": [
+      "Smoke detector, smoke alarm"
+    ],
+    "ding": [
+      "Ding"
+    ],
+    "disco": [
+      "Disco"
+    ],
+    "dishes": [
+      "Dishes, pots, and pans"
+    ],
+    "distortion": [
+      "Distortion"
+    ],
+    "dog": [
+      "Dog",
+      "Bark",
+      "Yip",
+      "Howl",
+      "Bow-wow",
+      "Growling",
+      "Whimper (dog)"
+    ],
+    "dogs": [
+      "Canidae, dogs, wolves"
+    ],
+    "dong": [
+      "Ding-dong"
+    ],
+    "door": [
+      "Door",
+      "Doorbell",
+      "Sliding door",
+      "Slam",
+      "Knock"
+    ],
+    "dove": [
+      "Pigeon, dove"
+    ],
+    "drill": [
+      "Dental drill, dentist's drill",
+      "Drill"
+    ],
+    "drip": [
+      "Drip"
+    ],
+    "dropping": [
+      "Coin (dropping)"
+    ],
+    "drum": [
+      "Drum",
+      "Snare drum",
+      "Bass drum"
+    ],
+    "dryer": [
+      "Hair dryer"
+    ],
+    "duck": [
+      "Duck",
+      "Quack"
+    ],
+    "echo": [
+      "Echo"
+    ],
+    "effect": [
+      "Chorus effect",
+      "Sound effect"
+    ],
+    "engine": [
+      "Fire engine, fire truck (siren)",
+      "Aircraft engine",
+      "Jet engine",
+      "Engine"
+    ],
+    "eruption": [
+      "Eruption"
+    ],
+    "etc": [
+      "Bee, wasp, etc."
+    ],
+    "explosion": [
+      "Explosion"
+    ],
+    "fan": [
+      "Mechanical fan"
+    ],
+    "fart": [
+      "Fart"
+    ],
+    "faucet": [
+      "Water tap, faucet"
+    ],
+    "fire": [
+      "Fire",
+      "Crackle",
+      "Artillery fire"
+    ],
+    "fireworks": [
+      "Fireworks"
+    ],
+    "flap": [
+      "Flap"
+    ],
+    "flight": [
+      "Bird flight, flapping wings"
+    ],
+    "flush": [
+      "Toilet flush"
+    ],
+    "flute": [
+      "Flute"
+    ],
+    "fly": [
+      "Fly, housefly"
+    ],
+    "food": [
+      "Chopping (food)",
+      "Frying (food)"
+    ],
+    "footsteps": [
+      "Walk, footsteps"
+    ],
+    "fork": [
+      "Tuning fork"
+    ],
+    "frequency": [
+      "Light engine (high frequency)",
+      "Medium engine (mid frequency)",
+      "Heavy engine (low frequency)"
+    ],
+    "frog": [
+      "Frog",
+      "Croak"
+    ],
+    "funk": [
+      "Funk"
+    ],
+    "gears": [
+      "Gears"
+    ],
+    "glass": [
+      "Glass"
+    ],
+    "goat": [
+      "Goat",
+      "Bleat"
+    ],
+    "goose": [
+      "Goose"
+    ],
+    "grunt": [
+      "Grunt"
+    ],
+    "guitar": [
+      "Guitar",
+      "Electric guitar",
+      "Bass guitar",
+      "Acoustic guitar",
+      "Steel guitar, slide guitar"
+    ],
+    "gun": [
+      "Machine gun",
+      "Cap gun"
+    ],
+    "gunfire": [
+      "Gunshot, gunfire"
+    ],
+    "gunshot": [
+      "Gunshot, gunfire"
+    ],
+    "hall": [
+      "Inside, large room or hall"
+    ],
+    "hammer": [
+      "Hammer"
+    ],
+    "hands": [
+      "Hands"
+    ],
+    "harmonic": [
+      "Harmonic"
+    ],
+    "hat": [
+      "Hi-hat"
+    ],
+    "heartbeat": [
+      "Heart sounds, heartbeat"
+    ],
+    "helicopter": [
+      "Helicopter"
+    ],
+    "horn": [
+      "French horn",
+      "Vehicle horn, car horn, honking",
+      "Air horn, truck horn",
+      "Train horn"
+    ],
+    "horse": [
+      "Horse",
+      "Clip-clop",
+      "Neigh, whinny"
+    ],
+    "hum": [
+      "Hum",
+      "Mains hum"
+    ],
+    "humming": [
+      "Humming"
+    ],
+    "insect": [
+      "Insect"
+    ],
+    "inside": [
+      "Inside, small room",
+      "Inside, large room or hall",
+      "Inside, public space"
+    ],
+    "instrument": [
+      "Musical instrument",
+      "Plucked string instrument",
+      "Rattle (instrument)",
+      "Brass instrument",
+      "Bowed string instrument",
+      "Wind instrument, woodwind instrument"
+    ],
+    "jazz": [
+      "Jazz"
+    ],
+    "kayak": [
+      "Rowboat, canoe, kayak"
+    ],
+    "keyboard": [
+      "Computer keyboard"
+    ],
+    "kit": [
+      "Drum kit"
+    ],
+    "knock": [
+      "Knock"
+    ],
+    "knocking": [
+      "Engine knocking"
+    ],
+    "laugh": [
+      "Belly laugh"
+    ],
+    "laughter": [
+      "Laughter",
+      "Baby laughter"
+    ],
+    "leaves": [
+      "Rustling leaves"
+    ],
+    "lion": [
+      "Roar"
+    ],
+    "lions": [
+      "Roaring cats (lions, tigers)"
+    ],
+    "liquid": [
+      "Liquid",
+      "Fill (with liquid)",
+      "Pump (liquid)"
+    ],
+    "livestock": [
+      "Livestock, farm animals, working animals"
+    ],
+    "machine": [
+      "Drum machine",
+      "Sewing machine"
+    ],
+    "mantra": [
+      "Mantra"
+    ],
+    "mechanisms": [
+      "Mechanisms"
+    ],
+    "metal": [
+      "Heavy metal"
+    ],
+    "metro": [
+      "Subway, metro, underground"
+    ],
+    "mice": [
+      "Rodents, rats, mice"
+    ],
+    "microphone": [
+      "Wind noise (microphone)"
+    ],
+    "moo": [
+      "Moo"
+    ],
+    "mosquito": [
+      "Mosquito"
+    ],
+    "motorcycle": [
+      "Motorcycle"
+    ],
+    "mower": [
+      "Lawn mower"
+    ],
+    "music": [
+      "Music",
+      "Pop music",
+      "Hip hop music",
+      "Rock music",
+      "Soul music",
+      "Swing music",
+      "Folk music",
+      "Middle Eastern music",
+      "Classical music",
+      "Electronic music",
+      "House music",
+      "Electronic dance music",
+      "Ambient music",
+      "Trance music",
+      "Salsa music",
+      "New-age music",
+      "Vocal music",
+      "Christian music",
+      "Gospel music",
+      "Carnatic music",
+      "Traditional music",
+      "Independent music",
+      "Background music",
+      "Theme music",
+      "Jingle (music)",
+      "Soundtrack music",
+      "Video game music",
+      "Christmas music",
+      "Dance music",
+      "Wedding music",
+      "Happy music",
+      "Funny music",
+      "Sad music",
+      "Tender music",
+      "Exciting music",
+      "Angry music",
+      "Scary music"
+    ],
+    "musical": [
+      "Keyboard (musical)"
+    ],
+    "narration": [
+      "Narration, monologue"
+    ],
+    "natural": [
+      "Outside, rural or natural"
+    ],
+    "neigh": [
+      "Neigh, whinny"
+    ],
+    "noise": [
+      "Hubbub, speech noise, speech babble",
+      "Traffic noise, roadway noise",
+      "Noise",
+      "Environmental noise",
+      "White noise",
+      "Pink noise"
+    ],
+    "ocean": [
+      "Ocean"
+    ],
+    "opera": [
+      "Opera"
+    ],
+    "orchestra": [
+      "Orchestra"
+    ],
+    "organ": [
+      "Organ",
+      "Electronic organ",
+      "Hammond organ"
+    ],
+    "outside": [
+      "Outside, urban or manmade",
+      "Outside, rural or natural"
+    ],
+    "oven": [
+      "Microwave oven"
+    ],
+    "owl": [
+      "Owl",
+      "Hoot"
+    ],
+    "pans": [
+      "Dishes, pots, and pans"
+    ],
+    "pant": [
+      "Pant"
+    ],
+    "patter": [
+      "Patter"
+    ],
+    "percussion": [
+      "Percussion",
+      "Mallet percussion"
+    ],
+    "pets": [
+      "Domestic animals, pets"
+    ],
+    "phone": [
+      "Telephone",
+      "Telephone bell ringing",
+      "Ringtone"
+    ],
+    "piano": [
+      "Piano",
+      "Electric piano"
+    ],
+    "pig": [
+      "Pig",
+      "Oink"
+    ],
+    "pigeon": [
+      "Pigeon, dove"
+    ],
+    "ping": [
+      "Ping"
+    ],
+    "playing": [
+      "Children playing"
+    ],
+    "pop": [
+      "Burst, pop"
+    ],
+    "pots": [
+      "Dishes, pots, and pans"
+    ],
+    "pour": [
+      "Pour"
+    ],
+    "printer": [
+      "Printer"
+    ],
+    "pulse": [
+      "Pulse"
+    ],
+    "racing": [
+      "Race car, auto racing"
+    ],
+    "radio": [
+      "Radio"
+    ],
+    "rain": [
+      "Rain"
+    ],
+    "rasp": [
+      "Filing (rasp)"
+    ],
+    "rats": [
+      "Rodents, rats, mice"
+    ],
+    "razor": [
+      "Electric shaver, electric razor"
+    ],
+    "recording": [
+      "Field recording"
+    ],
+    "register": [
+      "Cash register"
+    ],
+    "ringing": [
+      "Telephone bell ringing"
+    ],
+    "road": [
+      "Motor vehicle (road)"
+    ],
+    "roar": [
+      "Roar"
+    ],
+    "rock": [
+      "Punk rock",
+      "Progressive rock",
+      "Psychedelic rock"
+    ],
+    "rodents": [
+      "Rodents, rats, mice"
+    ],
+    "roll": [
+      "Drum roll",
+      "Rock and roll",
+      "Roll"
+    ],
+    "room": [
+      "Inside, small room"
+    ],
+    "rub": [
+      "Rub"
+    ],
+    "run": [
+      "Run"
+    ],
+    "sampler": [
+      "Sampler"
+    ],
+    "scissors": [
+      "Scissors"
+    ],
+    "scrape": [
+      "Scrape"
+    ],
+    "scratch": [
+      "Scratch"
+    ],
+    "screaming": [
+      "Screaming"
+    ],
+    "section": [
+      "String section"
+    ],
+    "sheep": [
+      "Bleat",
+      "Sheep"
+    ],
+    "ship": [
+      "Sailboat, sailing ship",
+      "Ship"
+    ],
+    "shout": [
+      "Shout"
+    ],
+    "shouting": [
+      "Children shouting"
+    ],
+    "shuffle": [
+      "Shuffle"
+    ],
+    "sigh": [
+      "Sigh"
+    ],
+    "signal": [
+      "Busy signal"
+    ],
+    "silence": [
+      "Silence"
+    ],
+    "singing": [
+      "Singing",
+      "Male singing",
+      "Female singing",
+      "Child singing",
+      "Synthetic singing"
+    ],
+    "ska": [
+      "Ska"
+    ],
+    "skateboard": [
+      "Skateboard"
+    ],
+    "slam": [
+      "Slam"
+    ],
+    "slap": [
+      "Slap, smack"
+    ],
+    "smack": [
+      "Slap, smack"
+    ],
+    "smash": [
+      "Smash, crash"
+    ],
+    "snake": [
+      "Snake"
+    ],
+    "snapping": [
+      "Finger snapping"
+    ],
+    "sniff": [
+      "Sniff"
+    ],
+    "song": [
+      "Bird vocalization, bird call, bird song",
+      "Song"
+    ],
+    "sounds": [
+      "Heart sounds, heartbeat"
+    ],
+    "space": [
+      "Inside, public space"
+    ],
+    "speaking": [
+      "Male speech, man speaking",
+      "Female speech, woman speaking",
+      "Child speech, kid speaking"
+    ],
+    "speech": [
+      "Speech",
+      "Male speech, man speaking",
+      "Female speech, woman speaking",
+      "Child speech, kid speaking"
+    ],
+    "splash": [
+      "Splash, splatter"
+    ],
+    "spray": [
+      "Spray"
+    ],
+    "starting": [
+      "Engine starting"
+    ],
+    "static": [
+      "Static"
+    ],
+    "steam": [
+      "Steam"
+    ],
+    "stir": [
+      "Stir"
+    ],
+    "stream": [
+      "Stream"
+    ],
+    "subway": [
+      "Subway, metro, underground"
+    ],
+    "surf": [
+      "Waves, surf"
+    ],
+    "surface": [
+      "Rain on surface"
+    ],
+    "tabla": [
+      "Tabla"
+    ],
+    "tap": [
+      "Tap",
+      "Water tap, faucet"
+    ],
+    "tearing": [
+      "Tearing"
+    ],
+    "technique": [
+      "Tapping (guitar technique)",
+      "Scratching (performance technique)"
+    ],
+    "techno": [
+      "Techno"
+    ],
+    "telephone": [
+      "Telephone"
+    ],
+    "television": [
+      "Television"
+    ],
+    "thunder": [
+      "Thunder"
+    ],
+    "thunk": [
+      "Thunk"
+    ],
+    "tick": [
+      "Tick"
+    ],
+    "tone": [
+      "Dial tone",
+      "Chirp tone"
+    ],
+    "tool": [
+      "Power tool"
+    ],
+    "tools": [
+      "Tools"
+    ],
+    "train": [
+      "Rail transport",
+      "Train",
+      "Train whistle",
+      "Train horn",
+      "Railroad car, train wagon"
+    ],
+    "transport": [
+      "Rail transport"
+    ],
+    "trickle": [
+      "Trickle, dribble"
+    ],
+    "truck": [
+      "Truck",
+      "Ice cream truck, ice cream van"
+    ],
+    "trumpet": [
+      "Trumpet"
+    ],
+    "tuner": [
+      "Electronic tuner"
+    ],
+    "turkey": [
+      "Turkey"
+    ],
+    "tweet": [
+      "Chirp, tweet"
+    ],
+    "typing": [
+      "Typing"
+    ],
+    "underground": [
+      "Subway, metro, underground"
+    ],
+    "unit": [
+      "Effects unit"
+    ],
+    "van": [
+      "Ice cream truck, ice cream van"
+    ],
+    "vehicle": [
+      "Vehicle",
+      "Boat, Water vehicle",
+      "Emergency vehicle"
+    ],
+    "vibration": [
+      "Vibration"
+    ],
+    "violin": [
+      "Violin, fiddle"
+    ],
+    "wagon": [
+      "Railroad car, train wagon"
+    ],
+    "walk": [
+      "Walk, footsteps"
+    ],
+    "washing": [
+      "Sink (filling or washing)",
+      "Bathtub (filling or washing)"
+    ],
+    "water": [
+      "Water",
+      "Stream",
+      "Drip",
+      "Pour",
+      "Trickle, dribble"
+    ],
+    "waterfall": [
+      "Waterfall"
+    ],
+    "wave": [
+      "Sine wave"
+    ],
+    "waves": [
+      "Waves, surf"
+    ],
+    "whip": [
+      "Whip"
+    ],
+    "whistle": [
+      "Train whistle",
+      "Whistle",
+      "Steam whistle"
+    ],
+    "wind": [
+      "Wind"
+    ],
+    "windows": [
+      "Power windows, electric windows"
+    ],
+    "wings": [
+      "Bird flight, flapping wings"
+    ],
+    "wolves": [
+      "Canidae, dogs, wolves"
+    ],
+    "wood": [
+      "Wood"
+    ],
+    "wow": [
+      "Bow-wow"
+    ],
+    "writing": [
+      "Writing"
+    ],
+    "yell": [
+      "Yell"
+    ]
+  },
+  "vision_ids": {
+    "eater": [
+      2
+    ],
+    "shark": [
+      2,
+      4
+    ],
+    "torpedo": [
+      5
+    ],
+    "ray": [
+      5
+    ],
+    "cock": [
+      7
+    ],
+    "hen": [
+      8,
+      137
+    ],
+    "bird": [
+      14
+    ],
+    "robin": [
+      15
+    ],
+    "kite": [
+      21
+    ],
+    "eagle": [
+      22
+    ],
+    "owl": [
+      24
+    ],
+    "puppy": [
+      29
+    ],
+    "frog": [
+      31,
+      32
+    ],
+    "turtle": [
+      33,
+      34,
+      35,
+      37
+    ],
+    "lizard": [
+      41,
+      43,
+      44,
+      46,
+      48
+    ],
+    "monster": [
+      45
+    ],
+    "dragon": [
+      48
+    ],
+    "snake": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      62
+    ],
+    "viper": [
+      54,
+      66
+    ],
+    "python": [
+      62
+    ],
+    "spider": [
+      72,
+      73,
+      74,
+      77
+    ],
+    "widow": [
+      75
+    ],
+    "tick": [
+      78
+    ],
+    "grey": [
+      87
+    ],
+    "gray": [
+      87
+    ],
+    "goose": [
+      99
+    ],
+    "bear": [
+      105,
+      294,
+      295,
+      296,
+      297,
+      387,
+      388,
+      850
+    ],
+    "coral": [
+      109
+    ],
+    "worm": [
+      111
+    ],
+    "slug": [
+      114,
+      115
+    ],
+    "shell": [
+      116
+    ],
+    "crab": [
+      118,
+      119,
+      120,
+      121,
+      125
+    ],
+    "lobster": [
+      122,
+      123
+    ],
+    "egret": [
+      132
+    ],
+    "catcher": [
+      143
+    ],
+    "whale": [
+      147
+    ],
+    "wolf": [
+      148,
+      269,
+      270,
+      271,
+      272
+    ],
+    "killer": [
+      148
+    ],
+    "dog": [
+      153,
+      200,
+      230,
+      235,
+      238,
+      239,
+      248,
+      251,
+      252,
+      254,
+      256,
+      275
+    ],
+    "bull": [
+      195
+    ],
+    "silky": [
+      201
+    ],
+    "pointer": [
+      210,
+      211
+    ],
+    "setter": [
+      212,
+      213,
+      214
+    ],
+    "shepherd": [
+      235
+    ],
+    "boxer": [
+      242
+    ],
+    "dane": [
+      246
+    ],
+    "fox": [
+      277,
+      278,
+      279,
+      280
+    ],
+    "cat": [
+      281,
+      283,
+      284,
+      383,
+      387
+    ],
+    "lion": [
+      286,
+      291
+    ],
+    "cougar": [
+      286
+    ],
+    "painter": [
+      286
+    ],
+    "leopard": [
+      288,
+      289
+    ],
+    "ounce": [
+      289
+    ],
+    "beasts": [
+      291
+    ],
+    "leo": [
+      291
+    ],
+    "tiger": [
+      292
+    ],
+    "mongoose": [
+      298
+    ],
+    "beetle": [
+      301,
+      302,
+      303,
+      304,
+      305,
+      306
+    ],
+    "fly": [
+      308,
+      318
+    ],
+    "bee": [
+      309
+    ],
+    "ant": [
+      310
+    ],
+    "cricket": [
+      312
+    ],
+    "stick": [
+      313
+    ],
+    "insect": [
+      313
+    ],
+    "hawk": [
+      319
+    ],
+    "feeder": [
+      319
+    ],
+    "needle": [
+      319
+    ],
+    "doctor": [
+      319
+    ],
+    "butterfly": [
+      322,
+      323,
+      324,
+      325,
+      326
+    ],
+    "monarch": [
+      323
+    ],
+    "star": [
+      327
+    ],
+    "rabbit": [
+      330,
+      332
+    ],
+    "hare": [
+      331
+    ],
+    "squirrel": [
+      335
+    ],
+    "pig": [
+      341
+    ],
+    "horse": [
+      344
+    ],
+    "buffalo": [
+      346
+    ],
+    "ram": [
+      348
+    ],
+    "tup": [
+      348
+    ],
+    "sheep": [
+      349
+    ],
+    "camel": [
+      354
+    ],
+    "llama": [
+      355
+    ],
+    "pussy": [
+      361
+    ],
+    "orang": [
+      365
+    ],
+    "lar": [
+      368
+    ],
+    "monkey": [
+      370,
+      371,
+      375,
+      376,
+      379,
+      380,
+      381,
+      382
+    ],
+    "elephant": [
+      385,
+      386
+    ],
+    "panda": [
+      387,
+      388
+    ],
+    "salmon": [
+      391
+    ],
+    "jack": [
+      391,
+      955
+    ],
+    "beauty": [
+      392
+    ],
+    "fish": [
+      393
+    ],
+    "gar": [
+      395
+    ],
+    "robe": [
+      400
+    ],
+    "gown": [
+      400,
+      578
+    ],
+    "box": [
+      401,
+      637,
+      709
+    ],
+    "accordion": [
+      401
+    ],
+    "guitar": [
+      402,
+      546
+    ],
+    "carrier": [
+      403
+    ],
+    "altar": [
+      406
+    ],
+    "ambulance": [
+      407
+    ],
+    "vehicle": [
+      408,
+      757,
+      847
+    ],
+    "clock": [
+      409,
+      530,
+      892
+    ],
+    "house": [
+      410,
+      498,
+      743,
+      762
+    ],
+    "can": [
+      412,
+      653
+    ],
+    "barrel": [
+      412,
+      427,
+      756
+    ],
+    "bin": [
+      412
+    ],
+    "rifle": [
+      413,
+      764
+    ],
+    "gun": [
+      413,
+      763
+    ],
+    "backpack": [
+      414
+    ],
+    "pack": [
+      414
+    ],
+    "bakery": [
+      415
+    ],
+    "beam": [
+      416
+    ],
+    "balloon": [
+      417
+    ],
+    "pen": [
+      418,
+      563,
+      749
+    ],
+    "aid": [
+      419
+    ],
+    "chair": [
+      423,
+      559,
+      765
+    ],
+    "barn": [
+      425
+    ],
+    "cart": [
+      428,
+      575,
+      603,
+      791
+    ],
+    "baseball": [
+      429
+    ],
+    "basketball": [
+      430
+    ],
+    "cap": [
+      433,
+      622,
+      793
+    ],
+    "towel": [
+      434,
+      700
+    ],
+    "bathtub": [
+      435
+    ],
+    "tub": [
+      435,
+      876
+    ],
+    "bath": [
+      435
+    ],
+    "wagon": [
+      436,
+      734
+    ],
+    "car": [
+      436,
+      565,
+      705,
+      751,
+      817,
+      829,
+      864
+    ],
+    "light": [
+      437,
+      470,
+      626,
+      920
+    ],
+    "beacon": [
+      437
+    ],
+    "bottle": [
+      440,
+      720,
+      737,
+      898,
+      907
+    ],
+    "glass": [
+      441
+    ],
+    "cot": [
+      442,
+      520
+    ],
+    "bib": [
+      443
+    ],
+    "tandem": [
+      444
+    ],
+    "two": [
+      444
+    ],
+    "bicycle": [
+      444
+    ],
+    "bikini": [
+      445
+    ],
+    "piece": [
+      445
+    ],
+    "binder": [
+      446
+    ],
+    "glasses": [
+      447,
+      837
+    ],
+    "bob": [
+      450
+    ],
+    "bola": [
+      451
+    ],
+    "tie": [
+      451,
+      457,
+      906
+    ],
+    "bookstore": [
+      454
+    ],
+    "brass": [
+      458
+    ],
+    "plaque": [
+      458
+    ],
+    "tablet": [
+      458
+    ],
+    "bra": [
+      459
+    ],
+    "groin": [
+      460
+    ],
+    "mole": [
+      460
+    ],
+    "bucket": [
+      463
+    ],
+    "buckle": [
+      464
+    ],
+    "vest": [
+      465
+    ],
+    "bullet": [
+      466
+    ],
+    "train": [
+      466
+    ],
+    "market": [
+      467,
+      582
+    ],
+    "shop": [
+      467,
+      788,
+      860
+    ],
+    "taxi": [
+      468
+    ],
+    "hack": [
+      468
+    ],
+    "cab": [
+      468
+    ],
+    "taper": [
+      470
+    ],
+    "candle": [
+      470
+    ],
+    "cannon": [
+      471
+    ],
+    "canoe": [
+      472
+    ],
+    "opener": [
+      473,
+      623
+    ],
+    "carousel": [
+      476
+    ],
+    "round": [
+      476
+    ],
+    "kit": [
+      477
+    ],
+    "machine": [
+      480,
+      534,
+      778,
+      786,
+      856,
+      886,
+      897
+    ],
+    "dispenser": [
+      480,
+      571,
+      804
+    ],
+    "atm": [
+      480
+    ],
+    "cassette": [
+      481
+    ],
+    "player": [
+      482,
+      485,
+      848,
+      981
+    ],
+    "castle": [
+      483
+    ],
+    "telephone": [
+      487,
+      528
+    ],
+    "phone": [
+      487,
+      528,
+      707
+    ],
+    "cellphone": [
+      487
+    ],
+    "cell": [
+      487
+    ],
+    "chain": [
+      488
+    ],
+    "fence": [
+      489,
+      716,
+      912
+    ],
+    "mail": [
+      490
+    ],
+    "armour": [
+      490
+    ],
+    "armor": [
+      490
+    ],
+    "saw": [
+      491
+    ],
+    "chest": [
+      492,
+      648
+    ],
+    "bell": [
+      494
+    ],
+    "closet": [
+      495,
+      894
+    ],
+    "cabinet": [
+      495,
+      553,
+      648
+    ],
+    "stocking": [
+      496
+    ],
+    "church": [
+      497
+    ],
+    "building": [
+      497
+    ],
+    "theater": [
+      498,
+      598
+    ],
+    "theatre": [
+      498,
+      598
+    ],
+    "palace": [
+      498,
+      698
+    ],
+    "cinema": [
+      498
+    ],
+    "dwelling": [
+      500
+    ],
+    "cloak": [
+      501
+    ],
+    "sabot": [
+      502
+    ],
+    "mug": [
+      504
+    ],
+    "coil": [
+      506
+    ],
+    "spiral": [
+      506
+    ],
+    "lock": [
+      507
+    ],
+    "keyboard": [
+      508,
+      878
+    ],
+    "keypad": [
+      508
+    ],
+    "store": [
+      509,
+      582,
+      788
+    ],
+    "vessel": [
+      510
+    ],
+    "ship": [
+      510,
+      724
+    ],
+    "convertible": [
+      511
+    ],
+    "screw": [
+      512,
+      783
+    ],
+    "trumpet": [
+      513
+    ],
+    "trump": [
+      513
+    ],
+    "horn": [
+      513,
+      566
+    ],
+    "boot": [
+      514
+    ],
+    "hat": [
+      515
+    ],
+    "crate": [
+      519
+    ],
+    "crib": [
+      520
+    ],
+    "pot": [
+      521,
+      738,
+      926
+    ],
+    "ball": [
+      522,
+      574,
+      722,
+      747,
+      768,
+      805,
+      852
+    ],
+    "dam": [
+      525
+    ],
+    "desk": [
+      526
+    ],
+    "computer": [
+      527,
+      590,
+      620,
+      681
+    ],
+    "diaper": [
+      529
+    ],
+    "watch": [
+      531,
+      826
+    ],
+    "table": [
+      532,
+      736
+    ],
+    "board": [
+      532
+    ],
+    "dishwasher": [
+      534
+    ],
+    "washer": [
+      534,
+      897
+    ],
+    "brake": [
+      535
+    ],
+    "dock": [
+      536
+    ],
+    "facility": [
+      536
+    ],
+    "dome": [
+      538
+    ],
+    "mat": [
+      539,
+      741
+    ],
+    "rig": [
+      540,
+      867
+    ],
+    "platform": [
+      540
+    ],
+    "drum": [
+      541,
+      822
+    ],
+    "oven": [
+      544,
+      651
+    ],
+    "fan": [
+      545
+    ],
+    "center": [
+      548
+    ],
+    "envelope": [
+      549
+    ],
+    "maker": [
+      550
+    ],
+    "powder": [
+      551
+    ],
+    "boa": [
+      552
+    ],
+    "file": [
+      553
+    ],
+    "engine": [
+      555
+    ],
+    "truck": [
+      555,
+      569,
+      717,
+      864,
+      867
+    ],
+    "flute": [
+      558
+    ],
+    "helmet": [
+      560,
+      570
+    ],
+    "fountain": [
+      562
+    ],
+    "poster": [
+      564
+    ],
+    "pan": [
+      567
+    ],
+    "skillet": [
+      567
+    ],
+    "coat": [
+      568,
+      617,
+      869
+    ],
+    "pump": [
+      571
+    ],
+    "kart": [
+      573
+    ],
+    "tam": [
+      577
+    ],
+    "piano": [
+      579,
+      881
+    ],
+    "grand": [
+      579
+    ],
+    "greenhouse": [
+      580
+    ],
+    "nursery": [
+      580
+    ],
+    "grille": [
+      581
+    ],
+    "grocery": [
+      582
+    ],
+    "slide": [
+      584
+    ],
+    "spray": [
+      585
+    ],
+    "track": [
+      586
+    ],
+    "hammer": [
+      587
+    ],
+    "dryer": [
+      589
+    ],
+    "disk": [
+      592
+    ],
+    "disc": [
+      592
+    ],
+    "organ": [
+      593,
+      687
+    ],
+    "holster": [
+      597
+    ],
+    "claw": [
+      600
+    ],
+    "hook": [
+      600
+    ],
+    "bar": [
+      602,
+      977
+    ],
+    "iron": [
+      606,
+      891
+    ],
+    "denim": [
+      608
+    ],
+    "jean": [
+      608
+    ],
+    "jeep": [
+      609
+    ],
+    "jersey": [
+      610
+    ],
+    "shirt": [
+      610
+    ],
+    "puzzle": [
+      611,
+      918
+    ],
+    "joystick": [
+      613
+    ],
+    "pad": [
+      615
+    ],
+    "knot": [
+      616
+    ],
+    "shade": [
+      619,
+      905
+    ],
+    "laptop": [
+      620
+    ],
+    "mower": [
+      621
+    ],
+    "cover": [
+      622,
+      640,
+      921
+    ],
+    "knife": [
+      623
+    ],
+    "library": [
+      624
+    ],
+    "lighter": [
+      626
+    ],
+    "liner": [
+      628
+    ],
+    "rouge": [
+      629
+    ],
+    "lipstick": [
+      629
+    ],
+    "lotion": [
+      631
+    ],
+    "unit": [
+      632
+    ],
+    "system": [
+      632,
+      851
+    ],
+    "speaker": [
+      632
+    ],
+    "compass": [
+      635
+    ],
+    "mailbox": [
+      637
+    ],
+    "suit": [
+      639,
+      834
+    ],
+    "mask": [
+      643,
+      691,
+      796
+    ],
+    "maze": [
+      646
+    ],
+    "labyrinth": [
+      646
+    ],
+    "cup": [
+      647,
+      968
+    ],
+    "structure": [
+      649
+    ],
+    "mike": [
+      650
+    ],
+    "microphone": [
+      650
+    ],
+    "microwave": [
+      651
+    ],
+    "uniform": [
+      652
+    ],
+    "mini": [
+      655
+    ],
+    "missile": [
+      657,
+      744
+    ],
+    "bowl": [
+      659,
+      809
+    ],
+    "home": [
+      660
+    ],
+    "modem": [
+      662
+    ],
+    "monastery": [
+      663
+    ],
+    "monitor": [
+      664
+    ],
+    "mortar": [
+      666
+    ],
+    "mosque": [
+      668
+    ],
+    "net": [
+      669
+    ],
+    "scooter": [
+      670
+    ],
+    "bike": [
+      671
+    ],
+    "tent": [
+      672
+    ],
+    "van": [
+      675,
+      734
+    ],
+    "muzzle": [
+      676
+    ],
+    "nail": [
+      677
+    ],
+    "brace": [
+      678
+    ],
+    "necklace": [
+      679
+    ],
+    "nipple": [
+      680
+    ],
+    "notebook": [
+      681
+    ],
+    "potato": [
+      684,
+      935
+    ],
+    "filter": [
+      686
+    ],
+    "scope": [
+      688
+    ],
+    "cro": [
+      688
+    ],
+    "packet": [
+      692
+    ],
+    "paddle": [
+      693
+    ],
+    "wheel": [
+      694,
+      739
+    ],
+    "pipe": [
+      699
+    ],
+    "parachute": [
+      701
+    ],
+    "chute": [
+      701
+    ],
+    "bars": [
+      702
+    ],
+    "bench": [
+      703
+    ],
+    "meter": [
+      704
+    ],
+    "coach": [
+      705,
+      874
+    ],
+    "carriage": [
+      705
+    ],
+    "terrace": [
+      706
+    ],
+    "patio": [
+      706
+    ],
+    "station": [
+      707
+    ],
+    "pedestal": [
+      708
+    ],
+    "case": [
+      709
+    ],
+    "essence": [
+      711
+    ],
+    "perfume": [
+      711
+    ],
+    "dish": [
+      712,
+      807
+    ],
+    "pick": [
+      714
+    ],
+    "pickup": [
+      717
+    ],
+    "pier": [
+      718
+    ],
+    "bank": [
+      719
+    ],
+    "pillow": [
+      721
+    ],
+    "pirate": [
+      724
+    ],
+    "pitcher": [
+      725
+    ],
+    "plane": [
+      726,
+      895
+    ],
+    "bag": [
+      728,
+      747,
+      797
+    ],
+    "rack": [
+      729
+    ],
+    "helper": [
+      731
+    ],
+    "camera": [
+      732,
+      759
+    ],
+    "pole": [
+      733,
+      863
+    ],
+    "drill": [
+      740
+    ],
+    "rug": [
+      741
+    ],
+    "printer": [
+      742
+    ],
+    "prison": [
+      743
+    ],
+    "projectile": [
+      744
+    ],
+    "projector": [
+      745
+    ],
+    "puck": [
+      746
+    ],
+    "purse": [
+      748
+    ],
+    "comfort": [
+      750
+    ],
+    "puff": [
+      750
+    ],
+    "quilt": [
+      750
+    ],
+    "racer": [
+      751
+    ],
+    "racket": [
+      752
+    ],
+    "radiator": [
+      753
+    ],
+    "wireless": [
+      754
+    ],
+    "radio": [
+      754
+    ],
+    "telescope": [
+      755
+    ],
+    "reel": [
+      758
+    ],
+    "refrigerator": [
+      760
+    ],
+    "remote": [
+      761
+    ],
+    "control": [
+      761
+    ],
+    "restaurant": [
+      762
+    ],
+    "place": [
+      762
+    ],
+    "shooter": [
+      763
+    ],
+    "revolver": [
+      763
+    ],
+    "rocker": [
+      765
+    ],
+    "rubber": [
+      767
+    ],
+    "rule": [
+      769,
+      798
+    ],
+    "ruler": [
+      769
+    ],
+    "shoe": [
+      770
+    ],
+    "safe": [
+      771
+    ],
+    "pin": [
+      772
+    ],
+    "sax": [
+      776
+    ],
+    "scale": [
+      778
+    ],
+    "bus": [
+      779
+    ],
+    "scoreboard": [
+      781
+    ],
+    "screen": [
+      782,
+      904
+    ],
+    "belt": [
+      785
+    ],
+    "shield": [
+      787
+    ],
+    "basket": [
+      790
+    ],
+    "shovel": [
+      792
+    ],
+    "curtain": [
+      794,
+      854
+    ],
+    "ski": [
+      795
+    ],
+    "door": [
+      799
+    ],
+    "slot": [
+      800
+    ],
+    "sock": [
+      806
+    ],
+    "furnace": [
+      807
+    ],
+    "collector": [
+      807
+    ],
+    "heater": [
+      811
+    ],
+    "shuttle": [
+      812
+    ],
+    "web": [
+      815
+    ],
+    "spindle": [
+      816
+    ],
+    "spot": [
+      818
+    ],
+    "spotlight": [
+      818
+    ],
+    "stage": [
+      819
+    ],
+    "bridge": [
+      821,
+      839
+    ],
+    "stole": [
+      824
+    ],
+    "wall": [
+      825
+    ],
+    "stopwatch": [
+      826
+    ],
+    "stove": [
+      827
+    ],
+    "tram": [
+      829
+    ],
+    "bed": [
+      831
+    ],
+    "couch": [
+      831
+    ],
+    "sub": [
+      833
+    ],
+    "submarine": [
+      833
+    ],
+    "boat": [
+      833
+    ],
+    "clothes": [
+      834
+    ],
+    "sunglasses": [
+      837
+    ],
+    "shades": [
+      837
+    ],
+    "blocker": [
+      838
+    ],
+    "sunscreen": [
+      838
+    ],
+    "mop": [
+      840
+    ],
+    "swing": [
+      843
+    ],
+    "switch": [
+      844
+    ],
+    "lamp": [
+      846
+    ],
+    "tank": [
+      847
+    ],
+    "television": [
+      851
+    ],
+    "roof": [
+      853,
+      858
+    ],
+    "throne": [
+      857
+    ],
+    "toaster": [
+      859
+    ],
+    "torch": [
+      862
+    ],
+    "tractor": [
+      866
+    ],
+    "trailer": [
+      867
+    ],
+    "semi": [
+      867
+    ],
+    "tray": [
+      868
+    ],
+    "tripod": [
+      872
+    ],
+    "arch": [
+      873
+    ],
+    "vat": [
+      876
+    ],
+    "umbrella": [
+      879
+    ],
+    "upright": [
+      881
+    ],
+    "cleaner": [
+      882
+    ],
+    "vacuum": [
+      882
+    ],
+    "vase": [
+      883
+    ],
+    "vault": [
+      884
+    ],
+    "velvet": [
+      885
+    ],
+    "violin": [
+      889
+    ],
+    "volleyball": [
+      890
+    ],
+    "wallet": [
+      893
+    ],
+    "press": [
+      894
+    ],
+    "wardrobe": [
+      894
+    ],
+    "basin": [
+      896
+    ],
+    "jug": [
+      899,
+      901
+    ],
+    "tower": [
+      900
+    ],
+    "whistle": [
+      902
+    ],
+    "wig": [
+      903
+    ],
+    "wing": [
+      908
+    ],
+    "spoon": [
+      910
+    ],
+    "wool": [
+      911
+    ],
+    "wreck": [
+      913
+    ],
+    "website": [
+      916
+    ],
+    "site": [
+      916
+    ],
+    "book": [
+      917
+    ],
+    "crossword": [
+      918
+    ],
+    "sign": [
+      919
+    ],
+    "signal": [
+      920
+    ],
+    "wrapper": [
+      921
+    ],
+    "jacket": [
+      921
+    ],
+    "menu": [
+      922
+    ],
+    "plate": [
+      923
+    ],
+    "cream": [
+      928
+    ],
+    "loaf": [
+      930,
+      962
+    ],
+    "hot": [
+      934
+    ],
+    "cabbage": [
+      936
+    ],
+    "broccoli": [
+      937
+    ],
+    "cauliflower": [
+      938
+    ],
+    "squash": [
+      940,
+      941,
+      942
+    ],
+    "cucumber": [
+      943
+    ],
+    "mushroom": [
+      947
+    ],
+    "smith": [
+      948
+    ],
+    "strawberry": [
+      949
+    ],
+    "orange": [
+      950
+    ],
+    "lemon": [
+      951
+    ],
+    "fig": [
+      952
+    ],
+    "pineapple": [
+      953
+    ],
+    "banana": [
+      954
+    ],
+    "jak": [
+      955
+    ],
+    "apple": [
+      956
+    ],
+    "hay": [
+      958
+    ],
+    "sauce": [
+      960
+    ],
+    "syrup": [
+      960
+    ],
+    "dough": [
+      961
+    ],
+    "pie": [
+      963
+    ],
+    "pizza": [
+      963
+    ],
+    "wine": [
+      966
+    ],
+    "espresso": [
+      967
+    ],
+    "bubble": [
+      971
+    ],
+    "off": [
+      972
+    ],
+    "cliff": [
+      972
+    ],
+    "drop": [
+      972
+    ],
+    "reef": [
+      973
+    ],
+    "head": [
+      976
+    ],
+    "coast": [
+      978
+    ],
+    "valley": [
+      979
+    ],
+    "vale": [
+      979
+    ],
+    "volcano": [
+      980
+    ],
+    "groom": [
+      982
+    ],
+    "diver": [
+      983
+    ],
+    "corn": [
+      987
+    ],
+    "hip": [
+      989
+    ],
+    "fungus": [
+      991,
+      994
+    ],
+    "woods": [
+      996
+    ],
+    "ear": [
+      998
+    ],
+    "spike": [
+      998
+    ],
+    "paper": [
+      999
+    ],
+    "tissue": [
+      999
+    ]
+  },
+  "hearing_ids": {
+    "speech": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "speaking": [
+      1,
+      2,
+      3
+    ],
+    "conversation": [
+      4
+    ],
+    "narration": [
+      5
+    ],
+    "shout": [
+      8
+    ],
+    "yell": [
+      11
+    ],
+    "cry": [
+      12,
+      23
+    ],
+    "shouting": [
+      13
+    ],
+    "screaming": [
+      14
+    ],
+    "laughter": [
+      16,
+      17
+    ],
+    "laugh": [
+      20
+    ],
+    "crying": [
+      22
+    ],
+    "sigh": [
+      26
+    ],
+    "singing": [
+      27,
+      32,
+      33,
+      34,
+      35
+    ],
+    "choir": [
+      28
+    ],
+    "chant": [
+      30
+    ],
+    "mantra": [
+      31
+    ],
+    "humming": [
+      37
+    ],
+    "grunt": [
+      39
+    ],
+    "breathing": [
+      41
+    ],
+    "pant": [
+      45
+    ],
+    "cough": [
+      47
+    ],
+    "clearing": [
+      48
+    ],
+    "sniff": [
+      50
+    ],
+    "run": [
+      51
+    ],
+    "shuffle": [
+      52
+    ],
+    "footsteps": [
+      53
+    ],
+    "walk": [
+      53
+    ],
+    "chewing": [
+      54
+    ],
+    "biting": [
+      55
+    ],
+    "fart": [
+      60
+    ],
+    "hands": [
+      61
+    ],
+    "snapping": [
+      62
+    ],
+    "sounds": [
+      64
+    ],
+    "heartbeat": [
+      64
+    ],
+    "cheering": [
+      66
+    ],
+    "applause": [
+      67
+    ],
+    "chatter": [
+      68
+    ],
+    "crowd": [
+      69
+    ],
+    "noise": [
+      70,
+      327,
+      513,
+      514,
+      520,
+      521
+    ],
+    "playing": [
+      71
+    ],
+    "animal": [
+      72
+    ],
+    "animals": [
+      73,
+      86,
+      108
+    ],
+    "pets": [
+      73
+    ],
+    "dog": [
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "bark": [
+      75
+    ],
+    "wow": [
+      78
+    ],
+    "cat": [
+      81,
+      82,
+      83,
+      85
+    ],
+    "livestock": [
+      86
+    ],
+    "horse": [
+      87,
+      88,
+      89
+    ],
+    "neigh": [
+      89
+    ],
+    "cattle": [
+      90
+    ],
+    "cow": [
+      90,
+      91
+    ],
+    "moo": [
+      91
+    ],
+    "pig": [
+      93,
+      94
+    ],
+    "goat": [
+      95,
+      96
+    ],
+    "sheep": [
+      96,
+      97
+    ],
+    "chicken": [
+      99,
+      100
+    ],
+    "turkey": [
+      102
+    ],
+    "duck": [
+      104,
+      105
+    ],
+    "goose": [
+      106
+    ],
+    "lions": [
+      109
+    ],
+    "roar": [
+      110
+    ],
+    "lion": [
+      110
+    ],
+    "bird": [
+      111,
+      112,
+      113
+    ],
+    "song": [
+      112,
+      266
+    ],
+    "call": [
+      112
+    ],
+    "tweet": [
+      113
+    ],
+    "dove": [
+      115
+    ],
+    "pigeon": [
+      115
+    ],
+    "crow": [
+      117,
+      118
+    ],
+    "owl": [
+      119,
+      120
+    ],
+    "wings": [
+      121
+    ],
+    "flight": [
+      121
+    ],
+    "dogs": [
+      122
+    ],
+    "wolves": [
+      122
+    ],
+    "rats": [
+      123
+    ],
+    "rodents": [
+      123
+    ],
+    "mice": [
+      123
+    ],
+    "patter": [
+      125
+    ],
+    "insect": [
+      126
+    ],
+    "bee": [
+      126,
+      131
+    ],
+    "cricket": [
+      127
+    ],
+    "mosquito": [
+      128
+    ],
+    "fly": [
+      129
+    ],
+    "buzz": [
+      130
+    ],
+    "etc": [
+      131
+    ],
+    "frog": [
+      132,
+      133
+    ],
+    "snake": [
+      134
+    ],
+    "music": [
+      137,
+      216,
+      217,
+      219,
+      227,
+      230,
+      233,
+      234,
+      237,
+      239,
+      240,
+      245,
+      246,
+      247,
+      249,
+      253,
+      254,
+      258,
+      259,
+      261,
+      264,
+      265,
+      267,
+      268,
+      269,
+      270,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282
+    ],
+    "instrument": [
+      138,
+      139,
+      175,
+      185,
+      189,
+      195
+    ],
+    "guitar": [
+      140,
+      141,
+      142,
+      143,
+      144
+    ],
+    "technique": [
+      145,
+      215
+    ],
+    "musical": [
+      152
+    ],
+    "piano": [
+      153,
+      154
+    ],
+    "organ": [
+      155,
+      156,
+      157
+    ],
+    "sampler": [
+      159
+    ],
+    "percussion": [
+      161,
+      179
+    ],
+    "kit": [
+      162
+    ],
+    "machine": [
+      163,
+      411
+    ],
+    "drum": [
+      164,
+      165,
+      168
+    ],
+    "roll": [
+      167,
+      224,
+      477
+    ],
+    "tabla": [
+      170
+    ],
+    "hat": [
+      172
+    ],
+    "block": [
+      173
+    ],
+    "bells": [
+      178
+    ],
+    "orchestra": [
+      184
+    ],
+    "horn": [
+      186,
+      308,
+      318,
+      331
+    ],
+    "trumpet": [
+      187
+    ],
+    "section": [
+      190
+    ],
+    "violin": [
+      191
+    ],
+    "bass": [
+      194,
+      243
+    ],
+    "flute": [
+      196
+    ],
+    "bell": [
+      200,
+      201,
+      202,
+      203,
+      204,
+      205,
+      207
+    ],
+    "fork": [
+      204
+    ],
+    "accordion": [
+      209
+    ],
+    "bowl": [
+      214
+    ],
+    "metal": [
+      220
+    ],
+    "rock": [
+      221,
+      223,
+      225
+    ],
+    "blues": [
+      226,
+      251
+    ],
+    "country": [
+      229
+    ],
+    "funk": [
+      232
+    ],
+    "jazz": [
+      235
+    ],
+    "disco": [
+      236
+    ],
+    "opera": [
+      238
+    ],
+    "techno": [
+      241
+    ],
+    "america": [
+      248
+    ],
+    "children": [
+      252
+    ],
+    "africa": [
+      256
+    ],
+    "asia": [
+      260
+    ],
+    "ska": [
+      263
+    ],
+    "wind": [
+      283
+    ],
+    "leaves": [
+      284
+    ],
+    "microphone": [
+      285
+    ],
+    "thunder": [
+      287
+    ],
+    "water": [
+      288,
+      292,
+      448,
+      449,
+      450
+    ],
+    "rain": [
+      289
+    ],
+    "surface": [
+      291
+    ],
+    "stream": [
+      292
+    ],
+    "waterfall": [
+      293
+    ],
+    "ocean": [
+      294
+    ],
+    "waves": [
+      295
+    ],
+    "surf": [
+      295
+    ],
+    "steam": [
+      296
+    ],
+    "fire": [
+      298,
+      299,
+      430
+    ],
+    "vehicle": [
+      300,
+      301,
+      322
+    ],
+    "boat": [
+      301,
+      304
+    ],
+    "ship": [
+      302,
+      305
+    ],
+    "kayak": [
+      303
+    ],
+    "canoe": [
+      303
+    ],
+    "road": [
+      306
+    ],
+    "car": [
+      307,
+      308,
+      310,
+      314,
+      315,
+      332
+    ],
+    "alarm": [
+      310,
+      388,
+      399,
+      400
+    ],
+    "windows": [
+      311
+    ],
+    "racing": [
+      315
+    ],
+    "truck": [
+      316,
+      320
+    ],
+    "brake": [
+      317
+    ],
+    "van": [
+      320
+    ],
+    "bus": [
+      321
+    ],
+    "engine": [
+      325,
+      336,
+      337,
+      343
+    ],
+    "motorcycle": [
+      326
+    ],
+    "transport": [
+      328
+    ],
+    "train": [
+      328,
+      329,
+      330,
+      331,
+      332
+    ],
+    "whistle": [
+      330,
+      402,
+      403
+    ],
+    "wagon": [
+      332
+    ],
+    "underground": [
+      334
+    ],
+    "metro": [
+      334
+    ],
+    "subway": [
+      334
+    ],
+    "aircraft": [
+      335,
+      340
+    ],
+    "airplane": [
+      335,
+      337,
+      338,
+      340
+    ],
+    "helicopter": [
+      339
+    ],
+    "bicycle": [
+      341
+    ],
+    "skateboard": [
+      342
+    ],
+    "frequency": [
+      344,
+      348,
+      349
+    ],
+    "drill": [
+      345,
+      425
+    ],
+    "mower": [
+      346
+    ],
+    "knocking": [
+      350
+    ],
+    "starting": [
+      351
+    ],
+    "accelerating": [
+      353
+    ],
+    "door": [
+      354,
+      355,
+      357,
+      358,
+      359
+    ],
+    "dong": [
+      356
+    ],
+    "slam": [
+      358
+    ],
+    "knock": [
+      359
+    ],
+    "tap": [
+      360,
+      370
+    ],
+    "close": [
+      362,
+      363
+    ],
+    "pots": [
+      364
+    ],
+    "pans": [
+      364
+    ],
+    "dishes": [
+      364
+    ],
+    "food": [
+      366,
+      367
+    ],
+    "oven": [
+      368
+    ],
+    "blender": [
+      369
+    ],
+    "faucet": [
+      370
+    ],
+    "washing": [
+      371,
+      372
+    ],
+    "dryer": [
+      373
+    ],
+    "flush": [
+      374
+    ],
+    "cleaner": [
+      377
+    ],
+    "clothing": [
+      378
+    ],
+    "dropping": [
+      380
+    ],
+    "scissors": [
+      381
+    ],
+    "razor": [
+      382
+    ],
+    "cards": [
+      383
+    ],
+    "typing": [
+      384
+    ],
+    "keyboard": [
+      386
+    ],
+    "writing": [
+      387
+    ],
+    "telephone": [
+      389
+    ],
+    "phone": [
+      389,
+      390,
+      391
+    ],
+    "ringing": [
+      390
+    ],
+    "tone": [
+      393,
+      503
+    ],
+    "signal": [
+      394
+    ],
+    "clock": [
+      395,
+      406,
+      407,
+      408
+    ],
+    "detector": [
+      399
+    ],
+    "mechanisms": [
+      404
+    ],
+    "tick": [
+      407
+    ],
+    "gears": [
+      409
+    ],
+    "fan": [
+      412
+    ],
+    "conditioning": [
+      413
+    ],
+    "register": [
+      414
+    ],
+    "printer": [
+      415
+    ],
+    "camera": [
+      416,
+      417
+    ],
+    "tools": [
+      418
+    ],
+    "hammer": [
+      419
+    ],
+    "rasp": [
+      422
+    ],
+    "tool": [
+      424
+    ],
+    "explosion": [
+      426
+    ],
+    "gunfire": [
+      427
+    ],
+    "gunshot": [
+      427
+    ],
+    "gun": [
+      428,
+      431
+    ],
+    "fireworks": [
+      432
+    ],
+    "burst": [
+      434
+    ],
+    "pop": [
+      434
+    ],
+    "eruption": [
+      435
+    ],
+    "boom": [
+      436
+    ],
+    "wood": [
+      437
+    ],
+    "chop": [
+      438
+    ],
+    "crack": [
+      440
+    ],
+    "glass": [
+      441
+    ],
+    "liquid": [
+      444,
+      452,
+      454
+    ],
+    "splash": [
+      445
+    ],
+    "drip": [
+      448
+    ],
+    "pour": [
+      449
+    ],
+    "trickle": [
+      450
+    ],
+    "spray": [
+      453
+    ],
+    "stir": [
+      455
+    ],
+    "boiling": [
+      456
+    ],
+    "arrow": [
+      458
+    ],
+    "thunk": [
+      461
+    ],
+    "tuner": [
+      462
+    ],
+    "unit": [
+      463
+    ],
+    "effect": [
+      464,
+      504
+    ],
+    "bounce": [
+      465
+    ],
+    "bang": [
+      466
+    ],
+    "smack": [
+      467
+    ],
+    "slap": [
+      467
+    ],
+    "crash": [
+      469
+    ],
+    "smash": [
+      469
+    ],
+    "breaking": [
+      470
+    ],
+    "bouncing": [
+      471
+    ],
+    "whip": [
+      472
+    ],
+    "flap": [
+      473
+    ],
+    "scratch": [
+      474
+    ],
+    "scrape": [
+      475
+    ],
+    "rub": [
+      476
+    ],
+    "crushing": [
+      478
+    ],
+    "tearing": [
+      480
+    ],
+    "beep": [
+      481
+    ],
+    "ping": [
+      482
+    ],
+    "ding": [
+      483
+    ],
+    "clang": [
+      484
+    ],
+    "clicking": [
+      491
+    ],
+    "hum": [
+      496,
+      516
+    ],
+    "crunch": [
+      499
+    ],
+    "silence": [
+      500
+    ],
+    "wave": [
+      501
+    ],
+    "harmonic": [
+      502
+    ],
+    "pulse": [
+      505
+    ],
+    "room": [
+      506
+    ],
+    "inside": [
+      506,
+      507,
+      508
+    ],
+    "hall": [
+      507
+    ],
+    "space": [
+      508
+    ],
+    "outside": [
+      509,
+      510
+    ],
+    "natural": [
+      510
+    ],
+    "echo": [
+      512
+    ],
+    "static": [
+      515
+    ],
+    "distortion": [
+      517
+    ],
+    "vibration": [
+      523
+    ],
+    "television": [
+      524
+    ],
+    "radio": [
+      525
+    ],
+    "recording": [
+      526
+    ]
+  }
+}

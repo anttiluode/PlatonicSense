@@ -1,0 +1,20 @@
+{
+  "language": {
+    "model": "Qwen/Qwen3-1.7B",
+    "layer": 23
+  },
+  "vision": {
+    "model": "google/vit-base-patch16-224",
+    "block": 7,
+    "patch_norm": 68.77215576171875
+  },
+  "hearing": {
+    "model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "block": 7,
+    "patch_norm": 23.6324520111084
+  },
+  "depth": 0.73,
+  "n_inputs": 64,
+  "images": "frgfm/imagenette",
+  "audio": "ashraq/esc50"
+}
