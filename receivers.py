@@ -227,9 +227,38 @@ class QwenReceiver:
         h = out[0] if is_tuple else out
         if self._add is not None:
             h = h.clone()
-            h[:, self.add_from:, :] += self._add.to(h.dtype)
+            start = self.add_from if h.shape[1] > 1 else 0     # cached generation: one new position
+            h[:, start:, :] += self._add.to(h.dtype)
         self.h = h
         return (h,) + tuple(out[1:]) if is_tuple else h
+
+    @torch.no_grad()
+    def mean_logits(self, ctx, add=None):
+        """Next-token logits over the whole vocabulary, averaged over positions >= add_from."""
+        self._add = None if add is None else torch.as_tensor(add, dtype=torch.float32, device=self.device)
+        try:
+            tot = None
+            for i in range(len(ctx)):
+                lg = self.model(input_ids=ctx[i:i + 1].to(self.device), use_cache=False).logits
+                s = lg[0, self.add_from:, :].float().mean(0)
+                tot = s if tot is None else tot + s
+        finally:
+            self._add = None
+        return (tot / len(ctx)).cpu().numpy()
+
+    @torch.no_grad()
+    def generate(self, tok, prompt, add=None, max_new_tokens=40, seed=0):
+        """Sampled continuation with the push added at every position after the first."""
+        ids = tok(prompt, return_tensors="pt").input_ids.to(self.device)
+        self._add = None if add is None else torch.as_tensor(add, dtype=torch.float32, device=self.device)
+        old, self.add_from = self.add_from, 1
+        torch.manual_seed(seed)
+        try:
+            out = self.model.generate(ids, max_new_tokens=max_new_tokens, do_sample=True, temperature=0.7,
+                                      top_p=0.9, pad_token_id=tok.eos_token_id)
+        finally:
+            self._add, self.add_from = None, old
+        return tok.decode(out[0, ids.shape[1]:], skip_special_tokens=True)
 
     @torch.no_grad()
     def state_norm(self, ctx):

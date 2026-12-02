@@ -186,6 +186,42 @@ def triangle(S, kinds, k=5, seed=0):
     return rep
 
 
+HOMONYMS = {"kit", "hat", "unit", "signal", "microphone", "tick", "spray", "bowl", "cricket", "glass"}
+# found in the first real run: the same string names different things in ImageNet, AudioSet
+# and/or Qwen (tool kit / drum kit, cowboy hat / hi-hat, traffic signal / busy signal, ...)
+
+
+def same_words(S, rng):
+    """All three pairs on the SAME words (the triangle words), with and without homonyms:
+    the per-pair numbers above use different word sets and are not comparable."""
+    tri = [w for w in S["L"]["words"] if w in set(S["V"]["words"]) and w in set(S["A"]["words"])]
+    out = {}
+    for tag, ws in (("all", tri), ("no_homonyms", [w for w in tri if w not in HOMONYMS])):
+        if len(ws) < 12:
+            continue
+        sub = lambda s: S[s]["V"][[S[s]["words"].index(w) for w in ws]]  # noqa: E731
+        out[tag] = dict(n=len(ws), **{f"{SENSES[a]}-{SENSES[b]}": gram_test(sub(a), sub(b), rng)
+                                      for a, b in (("L", "V"), ("L", "A"), ("V", "A"))})
+    return out
+
+
+def commutes(S, k=5, seed=0):
+    """Does language -> vision -> hearing land where language -> hearing lands? (held out)"""
+    tri = [w for w in S["L"]["words"] if w in set(S["V"]["words"]) and w in set(S["A"]["words"])]
+    iL = {w: i for i, w in enumerate(S["L"]["words"])}
+    real, null = [], []
+    for fi, H in enumerate(folds(len(tri), k, seed)):
+        hold = {tri[i] for i in H}
+        LV, VA, LA = Hop(S, "L", "V", hold), Hop(S, "V", "A", hold), Hop(S, "L", "A", hold)
+        sVA = Hop(S, "V", "A", hold, np.random.default_rng(seed + fi))
+        for i in H:
+            x = S["L"]["V"][iL[tri[i]]]
+            b = LA(x) - LA.my
+            real.append(cos(VA(LV(x)) - VA.my, b))
+            null.append(cos(sVA(LV(x)) - sVA.my, b))
+    return dict(cos=float(np.mean(real)), cos_shuffled_VA=float(np.mean(null)), n=len(tri))
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--senses", default="runs/senses.npz")
@@ -216,6 +252,17 @@ def main():
             if g:
                 print(f"   grain ({g['n']} words with a kind): kind {g['kind_cos']:.3f} (null {g['kind_cos_null']:.3f})"
                       f" | residue {g['residue_cos']:.3f} (null {g['residue_cos_null']:.3f})")
+    sw = same_words(S, rng)
+    rep["same_words"] = sw
+    for tag, r in sw.items():
+        print(f"\n== same {r['n']} words in every pair ({tag.replace('_', ' ')}): map-free Gram correlation")
+        for k2, v in r.items():
+            if k2 != "n":
+                print(f"   {k2:16s} {v['gram']:+.3f}  (shuffled 99th pct {v['null99']:+.3f})")
+    cm = commutes(S)
+    rep["commutes"] = cm
+    print(f"\n== does the triangle commute? cos(L->V->A, L->A) on held-out words {cm['cos']:+.3f}"
+          f"  (with a shuffled V->A map {cm['cos_shuffled_VA']:+.3f})")
     tri = triangle(S, kinds)
     rep["triangle"] = tri
     print(f"\n== triangle language -> vision -> hearing -> language: {len(tri['words'])} words in all three")

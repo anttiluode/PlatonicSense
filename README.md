@@ -81,6 +81,143 @@ clips of rain and engines?
 Any of these failing is a result. The low-rank caveat applies throughout: a map fitted on F words acts on at most
 F − 1 dimensions, and vision–hearing will have the fewest shared words, so every printout gives F.
 
+## Results: first run (2 December 2026, RTX 3060)
+
+The numbers come from `results/analysis.json` and `results/steer.json`. The run used Imagenette (`johnowhitaker/imagenette2-320`) and ESC-50, with 64 inputs per sense.
+
+**One fix after the run.** Procrustes on F words is determined on at most F − 1 dimensions. The original code still
+returned a full 768-dimensional rotation, and its undetermined part was an arbitrary, LAPACK-dependent completion:
+re-running `analyze.py` on Linux moved *kit* in the triangle from rank 553 to 93. `common.procrustes` now keeps only
+the determined part. `analysis.json` and the analysis numbers below are re-run with the fix (same `senses.npz`,
+CPU, seconds). The steering table is still the first run, with the old map; rerun `steer.py` to update it. The old
+map put part of every push in a random direction, so it should rise, not fall.
+
+There are 753 single-token words: 531 seen, 288 heard, 66 in all three senses.
+
+### The three senses share one geometry
+
+All three pairs agree far above their shuffled nulls, before any map is fitted:
+
+| pair | shared words | map-free Gram (null 99th pct) | held-out top-1, ridge (chance) |
+|---|---|---|---|
+| language–vision | 531 | **+0.279** (+0.006) | 0.40 (0.01) |
+| language–hearing | 288 | **+0.343** (+0.011) | 0.45 (0.02) |
+| vision–hearing | 66 | **+0.440** (+0.053) | 0.52 (0.09) |
+
+Language–vision lands near the paper's text-free ViT↔LM figure (0.24).
+
+Those three rows use different word sets, so they cannot be ranked against each other. On the **same 66 words**:
+
+- **language–vision +0.535**, language–hearing +0.470, vision–hearing +0.440.
+- With the ten homonyms below removed (56 words), all three are about equal: **+0.593, +0.555, +0.567**.
+
+Two models that never saw a word, one trained on photos and one on spectrograms, agree with each other about as well as either agrees with a language model.
+
+### Pushing language into hearing makes the AST hear it
+
+Held-out words, pushed at the receiver's median state norm. The table gives Δrel in nats, with top-1 in brackets:
+
+| direction | rotation | own vector (ceiling) | rotation / own | shuffled | random |
+|---|---|---|---|---|---|
+| **language → hearing** | **+2.90** (0.05) | +12.77 (0.85) | **23%** | −0.00 | +0.09 |
+| vision → hearing | +2.09 (0.03) | +12.12 (0.97) | 17% | −0.25 | −0.02 |
+| language → vision | +3.20 (0.06) | +14.49 (0.82) | 22% | +0.15 | +0.01 |
+| hearing → vision | +2.26 (0.00) | +13.53 (0.97) | 17% | −0.29 | +0.10 |
+| hearing → language | +6.43 (0.00) | +34.48 (0.93) | 19% | −0.17 | +0.07 |
+| vision → language | +5.82 (0.00) | +37.38 (0.91) | 16% | +0.41 | +0.02 |
+
+- Across the six directions, 88–96% of held-out words rise.
+- Language → vision gives 22%, the paper's ViT figure (20–23%).
+- Language → hearing works best for *rodents, gunfire, cattle, dogs, tools, laugh, insect, smash*.
+- Hearing → language works best for *gunfire* (+24.7 nats), *laugh, bounce, animals, dishes, screaming*.
+- Top-1 stays low. The target word rises, but its neighbours rise with it (see the grain result below).
+
+### The kind crosses; the residue mostly doesn't
+
+In every pair:
+
+- The **kind** (animal, instrument, vehicle, …) crosses at cosine 0.95–0.98, above a random-group null of 0.91–0.94.
+- The **residue** crosses at 0.20–0.27, below its null of 0.36–0.38. Remove the true kind and less is left to cross than when an arbitrary group is removed, so a good share of what crosses is the kind.
+
+This is the same pattern MustDoCombos found between Qwen and SDXL. It now holds between hearing and sight.
+
+### The triangle closes
+
+66 words, each held out of all three maps, were sent language → vision → hearing → language. Each return was ranked among all 753 language words:
+
+| route | median rank | top-5 | right kind (chance 0.12) |
+|---|---|---|---|
+| **cycle L→V→A→L** | **6** | 0.35 | **0.83** |
+| cycle through shuffled maps | 342 | 0.00 | 0.04 |
+| hearing's own vector → L | 27 | 0.20 | 0.58 |
+| vision's own vector → L | 13 | 0.26 | 0.94 |
+
+Why the cycle beats the single hops:
+
+- The cycle starts from Qwen's own vector and never uses the word's true vision or hearing vectors.
+- So it measures something different from the single hops: whether three maps, fitted independently, compose back to where they started.
+- They do, even through the vision–hearing map, which is fitted on only 53 words.
+- The composed L→V→A lands where L→A lands: held-out cosine **+0.44**, against −0.01 with a shuffled V→A map.
+  Going round through sight reaches roughly the same place in hearing as going straight there.
+
+What each sense actually holds about a word is in the single hops. There, vision carries the kind better than hearing (0.94 vs 0.58).
+
+### The geometry found our labelling errors
+
+The words that fail the triangle, and the worst steering words, are mostly cases where one string names different things in the label lists:
+
+| word | ImageNet | AudioSet |
+|---|---|---|
+| kit (cycle rank 123 of 753) | carpenter's kit | Drum kit |
+| glass (rank 145) | beer glass | Glass (the sound) |
+| hat (rank 47) | cowboy hat | Hi-hat |
+| signal | traffic signal | Busy signal |
+| microphone | microphone | Wind noise (microphone) |
+| unit | speaker unit | Effects unit |
+| bowl | mixing / soup bowl | Singing bowl |
+| cricket | the insect | the insect, but Qwen's *cricket* is the sport |
+
+- *kit* and *glass* are the two worst triangle words, and *hat*, *cricket* and *unit* are among the next.
+- *Microphone* is the single worst steering word in four of the six directions, and *signal*, *kit* and *hat* are among the worst into vision.
+- Nobody told the analysis these were homonyms; the shared geometry flagged them.
+- `analyze.py` now reports the same-word comparison with and without them.
+
+### Predictions, checked
+
+1. **Holds, on a fair comparison.** Language–hearing is above its null (+0.343 vs +0.011). It looks stronger than language–vision on the raw numbers, but those are different word sets. On the same 66 words it is lower: +0.470 vs +0.535.
+2. **Half holds.** Retrieval is far above chance: top-1 0.45 vs 0.02. But event words do *not* align better: events 0.50, vehicles 0.57, household 0.73, animals 0.33 (small groups).
+3. **Holds** in all three pairs.
+4. **Above the null, holds. Weakest, a tie.** On the same 66 words vision–hearing is lowest by a little (+0.440 vs +0.470). Without the homonyms it is in the middle (+0.567).
+5. **Right kind far above chance: holds (0.83). Rarely the exact word: holds (top-1 0.00, top-5 0.35). "The cycle loses more than any single hop": fails.** The cycle returns closer than either single hop, for the reason given above.
+6. **Holds.** Language → hearing reaches 23% of the own-vector ceiling, with shuffled and random at zero.
+
+## Stage 4: send something through and look, listen, read — `perceive.py`
+
+```
+python3.13 perceive.py --word dog --dream               Qwen thinks "dog": vision sees, hearing hears, Qwen speaks
+python3.13 perceive.py --word bell --path LAL --dream    language -> hearing -> language
+python3.13 perceive.py --sound D:\clips\bark.wav        the AST hears a clip -> Qwen says what it heard
+python3.13 perceive.py --image D:\THINGS\cat.jpg        the ViT sees a photo -> the AST hears -> Qwen speaks
+```
+
+The path is a **relay through the models' own forward passes**, not a chain of matrix products. At each stop:
+
+1. What arrives (rotated by a map fitted without the start word) is pushed into the receiver while it processes ordinary inputs.
+2. The receiver's reaction is read over **all** its outputs: 527 AudioSet labels, 1000 ImageNet labels, or Qwen's whole vocabulary.
+3. The average reaction to four random pushes of the same size is subtracted.
+4. That percept travels on as the weighted mean J-vector of its top words, which are then held out of every later map.
+
+The last stop in Qwen also samples text with the push on, next to the same seed unpushed and pushed in a random direction.
+
+With `--dream`, vision and hearing stops also paint or sing what they received:
+
+- An input is optimised so the model's own state moves along the arriving vector. No text model and no generator are involved: the ViT paints, the AST sings.
+- The dream is then fed back to the same model with no push, to see whether it recognises its own dream.
+- Hearing dreams are inverted to a wave by Griffin-Lim and run back through the real feature extractor. (Round-trip fbank correlation is 0.97 on a test sweep.)
+- Expect textures, not photographs or recordings.
+
+Everything goes to `perceive/<name>/`: `report.txt`, `report.html` (images and audio players inline), `dream_V_*.png`, `dream_A_*.wav`.
+
 ## Run (Windows, RTX 3060)
 
 Clone this repo next to `PlatonicDreamProjector`, whose `runs\qwen17\jspace.npz` holds Qwen's J. Then:
@@ -89,7 +226,7 @@ Clone this repo next to `PlatonicDreamProjector`, whose `runs\qwen17\jspace.npz`
 pip install -r requirements.txt
 python3.13 extract.py      REM downloads the ViT (~350 MB), the AST (~350 MB), Imagenette and ESC-50 parts
 python3.13 analyze.py
-python3.13 steer.py        REM or --dirs L>A,A>L for just language <-> hearing
+python3.13 steer.py        REM or --dirs LA,AL for just language <-> hearing
 ```
 
 or `run_all.bat`. Your own photos or sounds can replace the datasets: `--images D:\THINGS`, `--audio D:\sounds`
@@ -102,8 +239,9 @@ or `run_all.bat`. Your own photos or sounds can replace the datasets: `--images 
 - On a planted world (three senses as different linear embeddings of one latent with private noise), the analysis finds the shared geometry, beats every shuffled control, and sends words round the triangle. Shuffled maps do not.
 - Steering on linear stand-in receivers: the rotation reaches the own-vector ceiling; shuffled and random stay near zero.
 
-Not run here: real models and datasets. This machine cannot reach Hugging Face, so the dataset loaders (Imagenette,
-ESC-50 decoding) are untested.
+`python tests/test_perceive.py`: on tiny random models, dreams raise the state cosine they optimise, the mel
+inversion round-trips (0.97), and the relay runs end to end from a word, a sound file and an image through vision and
+hearing stops. Language stops need Qwen and run only on the real machine.
 
 ## Lineage
 

@@ -4,3 +4,5 @@ REM (..\PlatonicDreamProjector\runs\qwen17 must hold jspace.npz with Qwen's J).
 python3.13 extract.py
 python3.13 analyze.py
 python3.13 steer.py
+python3.13 perceive.py --word dog --dream
+python3.13 perceive.py --word bell --path LAL --dream

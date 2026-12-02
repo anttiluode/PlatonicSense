@@ -147,9 +147,15 @@ def concept_vectors(V_classes, word2ids):
 
 # ---------------------------------------------------------------- maps
 def procrustes(X, Y):
-    """Centred X [F,dA], Y [F,dB] -> R [dB,dA]; acts on a span of rank <= F-1."""
-    U, _, Vt = np.linalg.svd(Y.T @ X, full_matrices=False)
-    return U @ Vt
+    """Centred X [F,dA], Y [F,dB] -> R [dB,dA], a partial isometry on the fitted span (rank <= F-1).
+
+    Only singular directions that the data determine are kept. With full_matrices=False the
+    other min(dA,dB) - rank pairs have zero singular value and are an arbitrary, platform-
+    dependent completion (LAPACK build), which rotated held-out vectors' unfitted parts at
+    random; the first real run (2 Dec 2026) used that version."""
+    U, s, Vt = np.linalg.svd(Y.T @ X, full_matrices=False)
+    r = int((s > s[0] * 1e-8).sum()) if s.size and s[0] > 0 else 0
+    return U[:, :r] @ Vt[:r]
 
 
 def ridge(X, Y, lam0=1.0):

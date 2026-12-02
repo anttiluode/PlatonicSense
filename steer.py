@@ -18,7 +18,7 @@ like the rotated one; the ceiling), a rotation fitted on shuffled pairs, and a r
 direction. Same push size for all four.
 
     python steer.py                       (all six directions)
-    python steer.py --dirs L>A,A>L        (just language <-> hearing)
+    python steer.py --dirs LA,AL          (just language <-> hearing)
 """
 
 import argparse
@@ -108,7 +108,7 @@ def main():
     tokL = {w: int(t) for w, t in zip(S["L"]["words"], d["tok_L"])}
     meta = json.load(open(a.meta))
     con = json.load(open(a.concepts))
-    dirs = [tuple(x.split(">")) for x in a.dirs.split(",")]
+    dirs = [tuple(c for c in x.upper() if c in "LVA") for x in a.dirs.split(",")]   # "LA" or "L>A" (quote > in a shell)
     report = {}
 
     def sense_fn(sense, batches, ids_of):
