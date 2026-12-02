@@ -9,6 +9,9 @@ is whether the receiver itself then recognises its dream (checked after every dr
 
   dream_image(sense, d, mu)  -> PIL image (Fourier-parameterised pixels, jitter and scale)
   dream_sound(sense, d, mu)  -> AST input features [1024, 128] (normalised fbank)
+  dream_wave(sense, d, mu)   -> a 16 kHz waveform optimised THROUGH a differentiable copy of the
+                                AST's feature extractor (ast_fbank_torch): what the AST hears in
+                                the dream is exactly what plays. Used by perceive.py.
   fbank_to_wave(feats)       -> 16 kHz waveform (mel -> linear power by non-negative least
                                 squares, Griffin-Lim phase, de-emphasis), so the dream can
                                 be played and fed back through the real feature extractor
@@ -148,3 +151,53 @@ def fbank_to_wave(feats, sr=16000, n_iter=96, seed=0):
     y = lfilter([1.0], [1.0, -0.97], y)                           # undo the extractor's pre-emphasis
     y = y - y.mean()
     return (0.9 * y / (np.abs(y).max() + 1e-9)).astype(np.float32)
+
+
+# ------------------------------------------------------------------ hearing, as a real sound
+def ast_fbank_torch(wave, max_length=1024):
+    """Differentiable copy of ASTFeatureExtractor (numpy/Kaldi path): 25 ms Hann frames, 10 ms hop,
+    DC removal, pre-emphasis 0.97, 512-point power spectrum, 128 Kaldi mel bins, log, pad/trim to
+    1024 frames, normalise. wave: [T] float tensor at 16 kHz -> [max_length, 128]."""
+    fb = torch.as_tensor(_mel_filters(), dtype=torch.float32, device=wave.device)       # [257, 128]
+    n = torch.arange(400, device=wave.device, dtype=torch.float32)
+    win = 0.5 - 0.5 * torch.cos(2 * np.pi * n / 399)                                     # hann, periodic=False
+    fr = wave.unfold(0, 400, 160)                                                        # [F, 400]
+    fr = fr - fr.mean(1, keepdim=True)
+    fr = torch.cat([fr[:, :1] * (1 - 0.97), fr[:, 1:] - 0.97 * fr[:, :-1]], 1)
+    spec = torch.fft.rfft(fr * win, n=512).abs() ** 2                                    # [F, 257]
+    mel = torch.log(torch.clamp(spec @ fb, min=1.192092955078125e-07))
+    if mel.shape[0] < max_length:
+        mel = torch.cat([mel, mel.new_zeros(max_length - mel.shape[0], mel.shape[1])], 0)
+    mel = mel[:max_length]
+    return (mel - AST_MEAN) / (2 * AST_STD)
+
+
+def dream_wave(sense, d, mu, steps=300, seconds=10.24, lr=0.01, seed=0, start=None):
+    """Optimise the waveform itself, through a differentiable copy of the AST's front end, so
+    what the AST hears in the dream is exactly what you hear (no spectrogram inversion)."""
+    dev = sense.device
+    d = torch.as_tensor(d, dtype=torch.float32, device=dev)
+    d = d / d.norm()
+    mu = torch.as_tensor(mu, dtype=torch.float32, device=dev)
+    T = int(seconds * 16000)
+    g = torch.Generator().manual_seed(seed)
+    if start is None:
+        w0 = 0.01 * torch.randn(T, generator=g)
+    else:
+        w0 = torch.as_tensor(start, dtype=torch.float32)[:T]
+        w0 = torch.cat([w0, torch.zeros(T - len(w0))]) if len(w0) < T else w0
+    p = torch.atanh(torch.clamp(w0 / 0.9, -0.99, 0.99)).to(dev).requires_grad_(True)
+    opt = torch.optim.Adam([p], lr=lr)
+    rng = np.random.default_rng(seed)
+    for _ in range(steps):
+        w = 0.9 * torch.tanh(p)
+        w = torch.roll(w, int(rng.integers(-640, 641)))                                  # up to 4 frames
+        c, _ = _state_cos(sense, {"input_values": ast_fbank_torch(w)[None]}, d, mu)
+        opt.zero_grad()
+        (-c).backward()
+        opt.step()
+    with torch.no_grad():
+        w = 0.9 * torch.tanh(p)
+        c, z = _state_cos(sense, {"input_values": ast_fbank_torch(w)[None]}, d, mu)
+    # kept at the level it was optimised at: the AST's log-mel input depends on loudness
+    return w.cpu().numpy().astype(np.float32), float(c), z[0].detach().cpu().numpy()

@@ -103,9 +103,9 @@ def main():
     a = ap.parse_args()
     add_projector_to_path(a.projector)
     device = "cuda" if torch.cuda.is_available() else "cpu"
-    d = np.load(a.senses)
-    S = {s: dict(words=[str(w) for w in d[f"words_{s}"]], V=d[f"V_{s}"]) for s in "LVA"}
-    tokL = {w: int(t) for w, t in zip(S["L"]["words"], d["tok_L"])}
+    from common import load_senses
+    S = load_senses(a.senses)
+    tokL = {w: int(t) for w, t in zip(S["L"]["words"], S["L"]["tok"])}
     meta = json.load(open(a.meta))
     con = json.load(open(a.concepts))
     dirs = [tuple(c for c in x.upper() if c in "LVA") for x in a.dirs.split(",")]   # "LA" or "L>A" (quote > in a shell)

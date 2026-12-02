@@ -92,6 +92,24 @@ the determined part. `analysis.json` and the analysis numbers below are re-run w
 CPU, seconds). The steering table is still the first run, with the old map; rerun `steer.py` to update it. The old
 map put part of every push in a random direction, so it should rise, not fall.
 
+**Second fix: label errors out.** The first relays (below) showed Qwen's *dog* arriving in the ViT as an
+**axolotl**. ImageNet's only "puppy" is "axolotl, mud puppy", so the map had been fitted with Qwen's *puppy* paired
+with the ViT's axolotl. ImageNet's only "horse" is "hippopotamus, river horse". There were about 40 such head-noun
+errors in vision and 17 in hearing (`common.EXCLUDE`, with the homonyms), and they are now dropped when the vectors
+load. Everything gets cleaner. Current `analysis.json`:
+
+| | language–vision | language–hearing | vision–hearing |
+|---|---|---|---|
+| shared words | 488 | 271 | 56 |
+| map-free Gram (null 99th pct) | +0.295 (+0.007) | +0.367 (+0.013) | **+0.559** (+0.064) |
+| held-out top-1, Procrustes (chance) | 0.49 (0.01) | 0.49 (0.02) | **0.70** (0.11) |
+| same 56 words, Gram | +0.566 | +0.532 | +0.559 |
+
+Triangle (56 words): cycle median rank 7.5, right kind 0.84 (shuffled: 303, 0.00). Composition commutes at +0.43.
+Hearing → language returns the right kind 0.64, vision → language 0.95. The sections below were written on the
+uncleaned word lists; their conclusions stand and the numbers move by a few hundredths. `--no-exclude` reproduces
+them.
+
 There are 753 single-token words: 531 seen, 288 heard, 66 in all three senses.
 
 ### The three senses share one geometry
@@ -191,6 +209,83 @@ The words that fail the triangle, and the worst steering words, are mostly cases
 5. **Right kind far above chance: holds (0.83). Rarely the exact word: holds (top-1 0.00, top-5 0.35). "The cycle loses more than any single hop": fails.** The cycle returns closer than either single hop, for the reason given above.
 6. **Holds.** Language → hearing reaches 23% of the own-vector ceiling, with shuffled and random at zero.
 
+## First relays (2 December 2026, `perceive/`)
+
+Run with the first version of `perceive.py`, before the label-error fix.
+
+- **Qwen's *dog* → vision → hearing → language.**
+  - Vision saw *axolotl* (+11.6), newts, salamanders, a Komodo dragon, a hippo, then two dog breeds (Mexican
+    hairless, Leonberg). That was the "mud puppy" label error, not geometry.
+  - Hearing, given that amphibian-heavy percept, heard *Roaring cats, Wild animals, Frog, Caterwaul, Cat, Croak*.
+  - Back in Qwen: *grunt, pets, animals, wolves, livestock, 宠物 (pets), 野生动物 (wild animals), dogs*. *dog* came
+    back at #26 of 753.
+  - The **kind** survived three crossings through two models that never read a word. The species did not.
+- **Qwen's *bell* → hearing → language.**
+  - The AST heard *Telephone bell ringing, Telephone, Ringtone, Alarm clock, Buzzer, Doorbell, Clang, Bell*.
+  - Back in Qwen: *tone, dong, 钟 (Chinese for bell), signal, fork (tuning fork), 门 (door)*.
+  - Qwen, pushed: "a signal from the alarm clock. It's either a beep or a tone… 2000 Hz".
+- **Antti's vocoded "why worry" (FL Studio).**
+  - The AST itself said *Boing, Grunt, **Speech synthesizer**, Speech*: right.
+  - The label route then lost it, because neither *synthesizer* nor *boing* is a single Qwen token. What crossed was
+    *grunt, children, narration, clicking, yell, ringing*.
+  - Qwen still received a voice: *sigh, speaking, shout, screaming, chant, 说话 (speaking), crying*. Pushed, it wrote
+    "…I felt I needed to speak out. I didn't know what I was going to say."
+- **A photo of a cat → hearing → language.**
+  - The ViT: *tabby, Egyptian cat, tiger cat* (right).
+  - Hearing: *Wild animals, Roar, Roaring cats, Growling, Dog, Bark*.
+  - Qwen: *grunt, pets, wolves, animals, livestock*. The animal kind was kept, the cat was not.
+
+What the first version got wrong, now fixed:
+
+- **"Everything is a bit like a child's toy."** That line was the *unpushed control*, with the same seed in every
+  run, so it is always the same: it is Qwen's default continuation of the prompt.
+- **The pushed lines collapsed into "grunt grunt grunt" and "sigh sigh sigh".** The push was added at every
+  generated token, so one word took over. Now the push is on the prompt only (Qwen hears, then writes freely), with a
+  repetition penalty, at scales 0.5, 1 and 2.
+- **"grunt" topped every hearing → language arrival.** It is a hub of that map. Each stop now subtracts what *any*
+  word arriving through the same map does, not only what a random push does.
+- **Sound dreams.** The AST recognised its own dream spectrograms (*Roaring cats, Cat, Meow*; *Telephone bell ringing,
+  Glockenspiel*). After Griffin-Lim inversion they became *Whale vocalization, Sonar*. The dream is now a waveform
+  optimised through a differentiable copy of the AST's feature extractor, matching it to 5·10⁻⁴. What the AST hears
+  in the dream is exactly what plays, with no inversion step.
+
+## Stage 5: Sol's test — can Qwen hear a sound from the hearing model's *activations*? — `listen.py`
+
+Sol pointed out, correctly, that every route above passes through the hearing model's class decisions. Its logits
+name words, and the words' J-vectors cross. The "why worry" clip shows the cost: the AST knew it was a speech
+synthesizer, and that never reached Qwen.
+
+`listen.py` sends the AST's **internal state** for real ESC-50 clips instead: the mean patch state at the lens block,
+minus the average clip. No label, no word list and no classifier output are in the way. Three routes, with the
+class's own words (*dog/bark*, *bell/bells/church*, …) held out of every map:
+
+| route | what crosses | map |
+|---|---|---|
+| label | logits → top words → their J-vectors | J-space map |
+| **state-J** | the state | the same J-space map, never fitted on states |
+| **state-fit** | the state | fitted on the state centroids of the *other* ESC-50 classes → Qwen's J-vectors of their names |
+
+Readouts, with no candidate list given to Qwen:
+
+- **Geometric:** the rank of the class's word among all of Qwen's concept words.
+- **Causal:** Qwen is steered, and the rank of the class's word is taken among about 40,000 English word tokens of its
+  whole vocabulary, against the average rise over all clips.
+- **Speech** (`--gen`): Qwen continues "The sound I just heard was".
+
+A further check inside the AST alone: do its states live in its own J-geometry? This is the Gram correlation of
+class state centroids against the AST's J-vectors for those classes' words.
+
+Sol's warning (citing "Are All Models Multimodal?", arXiv 2611.36942, which we have not read): a bridge fitted on one
+kind of representation may not carry another. **state-J is exactly that test**, because J-vectors say how to change an
+output and states say what is being processed. state-fit is the fallback that learns the state geometry from about 40
+other classes. The CPU test plants both cases: state-J works when states share the J-geometry and fails when they do
+not, and state-fit works either way.
+
+```
+python3.13 listen.py                     REM ~10 min, 4 clips per class
+python3.13 listen.py --per-class 8 --gen REM and Qwen speaks for one clip per class
+```
+
 ## Stage 4: send something through and look, listen, read — `perceive.py`
 
 ```
@@ -204,16 +299,16 @@ The path is a **relay through the models' own forward passes**, not a chain of m
 
 1. What arrives (rotated by a map fitted without the start word) is pushed into the receiver while it processes ordinary inputs.
 2. The receiver's reaction is read over **all** its outputs: 527 AudioSet labels, 1000 ImageNet labels, or Qwen's whole vocabulary.
-3. The average reaction to four random pushes of the same size is subtracted.
+3. The average reaction to other words arriving through the same map is subtracted (this removes hubs).
 4. That percept travels on as the weighted mean J-vector of its top words, which are then held out of every later map.
 
-The last stop in Qwen also samples text with the push on, next to the same seed unpushed and pushed in a random direction.
+The last stop in Qwen also samples text with the push on the prompt, next to the same seed unpushed and pushed in a random direction.
 
 With `--dream`, vision and hearing stops also paint or sing what they received:
 
 - An input is optimised so the model's own state moves along the arriving vector. No text model and no generator are involved: the ViT paints, the AST sings.
 - The dream is then fed back to the same model with no push, to see whether it recognises its own dream.
-- Hearing dreams are inverted to a wave by Griffin-Lim and run back through the real feature extractor. (Round-trip fbank correlation is 0.97 on a test sweep.)
+- Hearing dreams are waveforms optimised through a differentiable copy of the AST's feature extractor, then played back through the real one.
 - Expect textures, not photographs or recordings.
 
 Everything goes to `perceive/<name>/`: `report.txt`, `report.html` (images and audio players inline), `dream_V_*.png`, `dream_A_*.wav`.
@@ -239,9 +334,10 @@ or `run_all.bat`. Your own photos or sounds can replace the datasets: `--images 
 - On a planted world (three senses as different linear embeddings of one latent with private noise), the analysis finds the shared geometry, beats every shuffled control, and sends words round the triangle. Shuffled maps do not.
 - Steering on linear stand-in receivers: the rotation reaches the own-vector ceiling; shuffled and random stay near zero.
 
-`python tests/test_perceive.py`: on tiny random models, dreams raise the state cosine they optimise, the mel
-inversion round-trips (0.97), and the relay runs end to end from a word, a sound file and an image through vision and
+`python tests/test_perceive.py`: on tiny random models, dreams raise the state cosine they optimise, the
+differentiable front end matches the real extractor, and the relay runs end to end from a word, a sound file and an image through vision and
 hearing stops. Language stops need Qwen and run only on the real machine.
+`python tests/test_listen.py`: the state routes on a planted world (above).
 
 ## Lineage
 

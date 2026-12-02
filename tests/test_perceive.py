@@ -1,7 +1,8 @@
 """CPU smoke test of perceive.py and dreams.py on tiny random models (no downloads).
 
 1. Dreams raise the state cosine they optimise, for a tiny ViT and a tiny AST.
-2. Mel inversion: a synthetic sweep survives fbank -> wave -> fbank (correlation > 0.9).
+2. Mel inversion: a synthetic sweep survives fbank -> wave -> fbank (correlation > 0.9), and the
+   differentiable front end (ast_fbank_torch) matches ASTFeatureExtractor.
 3. The relay runs end to end through vision and hearing stops, from a word, a sound file
    and an image file, with dreams, and writes report.txt / report.html.
    (Language stops need Qwen and are only exercised on the real run.)
@@ -52,9 +53,11 @@ def fake_audio(n, folder=None, seed=0, **kw):
 
 
 def test_dreams():
-    from dreams import dream_image, dream_sound, mean_patch_state
+    from dreams import dream_image, dream_sound, dream_wave, mean_patch_state
     for name, (s, proc), make in (("vit", tiny_vit(), lambda s, d, mu, k: dream_image(s, d, mu, steps=k)),
-                                  ("ast", tiny_ast(), lambda s, d, mu, k: dream_sound(s, d, mu, steps=k))):
+                                  ("ast", tiny_ast(), lambda s, d, mu, k: dream_sound(s, d, mu, steps=k)),
+                                  ("ast-wave", tiny_ast(), lambda s, d, mu, k: dream_wave(s, d, mu, steps=k,
+                                                                                         seconds=3))):
         bt = (receivers.image_batches(proc, fake_images(2)) if name == "vit"
               else receivers.audio_batches(proc, fake_audio(2)))
         mu = mean_patch_state(s, bt)
@@ -76,6 +79,11 @@ def test_inversion():
     r = np.corrcoef(f.ravel(), (f2 + (f - f2).mean()).ravel())[0, 1]
     print(f"mel inversion round trip: correlation {r:.3f}")
     assert r > 0.9
+    from dreams import ast_fbank_torch
+    err = np.abs(fe(x, sampling_rate=16000, return_tensors="np")["input_values"][0]
+                 - ast_fbank_torch(torch.tensor(x)).numpy()).max()
+    print(f"differentiable AST front end vs ASTFeatureExtractor: max abs difference {err:.1e}")
+    assert err < 1e-3
 
 
 def planted_files(tmp):

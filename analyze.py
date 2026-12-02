@@ -31,9 +31,9 @@ from common import cos, folds, gram_corr, kind_of, procrustes, ridge, save_json
 SENSES = {"L": "language", "V": "vision", "A": "hearing"}
 
 
-def load(path):
-    d = np.load(path)
-    return {s: dict(words=[str(w) for w in d[f"words_{s}"]], V=d[f"V_{s}"]) for s in "LVA"}
+def load(path, exclude=True):
+    from common import load_senses
+    return load_senses(path, exclude)
 
 
 def shared(S, a, b):
@@ -226,8 +226,9 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--senses", default="runs/senses.npz")
     ap.add_argument("--out", default="results/analysis.json")
+    ap.add_argument("--no-exclude", action="store_true", help="keep the homonyms / wrong head nouns (common.EXCLUDE)")
     a = ap.parse_args()
-    S = load(a.senses)
+    S = load(a.senses, not a.no_exclude)
     kinds = kind_of()
     rng = np.random.default_rng(0)
     rep = dict(n_words={SENSES[s]: len(S[s]["words"]) for s in "LVA"}, pairs={})

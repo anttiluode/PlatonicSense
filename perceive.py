@@ -19,13 +19,15 @@ forward pass, not just a matrix product:
   each stop  the receiver is steered on ordinary inputs (ESC-50 clips, Imagenette photos,
              WikiText windows). What it now perceives = rise of every output (all 527 AudioSet
              labels, all 1000 ImageNet labels, Qwen's whole vocabulary) MINUS the average rise
-             under 4 random pushes of the same size, so "any push raises Static" is removed.
+             when other source words arrive through the same map at the same size, so hubs
+             ("anything from hearing raises grunt") are removed.
              That percept, as the weighted mean J-vector of its top words, crosses on.
-  last stop  in Qwen: the most-raised tokens, and sampled text with the push on, next to the
-             same seed unpushed and pushed with a random direction.
-  --dream    at vision and hearing stops: an image / a sound optimised so the model's own
-             state moves along what it received (dreams.py), then fed back to the same
-             model unpushed: does it recognise its dream?
+  last stop  in Qwen: the most-raised tokens, and sampled text with the push on the prompt
+             (Qwen then writes freely), next to the same seed unpushed and pushed randomly.
+  --dream    at vision and hearing stops: an image / a waveform optimised so the model's own
+             state moves along what it received (dreams.py; the waveform through a differentiable
+             copy of the AST's feature extractor, so no inversion), then fed back to the same
+             model unpushed through its real preprocessing: does it recognise its dream?
 
 Everything goes to perceive/<name>/: report.txt, report.html (open it: pictures, players,
 text), dream_V.png, dream_A.wav.
@@ -167,7 +169,8 @@ def main():
     ap.add_argument("--dream-steps", type=int, default=256)
     ap.add_argument("--dream-jitter", type=int, default=8, help="pixels of random shift per step (0 = sharper "
                     "for the model, noisier for you)")
-    ap.add_argument("--gen-scales", default="0.25,0.5,1.0", help="push sizes for Qwen's sampled text")
+    ap.add_argument("--gen-scales", default="0.5,1,2", help="push sizes for Qwen's sampled text (prompt only)")
+    ap.add_argument("--hub", type=int, default=6, help="source words whose crossing is averaged as the baseline")
     ap.add_argument("--prompt", default=None)
     ap.add_argument("--projector", default=DEFAULT_PROJECTOR)
     ap.add_argument("--senses", default="runs/senses.npz")
@@ -181,9 +184,8 @@ def main():
     add_projector_to_path(a.projector)
     dev = "cuda" if torch.cuda.is_available() else "cpu"
 
-    d = np.load(a.senses)
-    S = {s: dict(words=[str(w) for w in d[f"words_{s}"]], V=d[f"V_{s}"]) for s in "LVA"}
-    S["L"]["tok"] = d["tok_L"]
+    from common import load_senses
+    S = load_senses(a.senses)
     con = json.load(open(a.concepts, encoding="utf-8"))
     meta = json.load(open(a.meta, encoding="utf-8"))
     kinds = kind_of()
@@ -255,12 +257,21 @@ def main():
         R = senses.get(s1)
         push = R["r"] * a.scale * dvec / (np.linalg.norm(dvec) + 1e-12)
         dz = senses.react(R, push) - R["base"]
-        spec = dz - R["rand"]
+        # baseline: what ANY word arriving through this same map does (hubs such as 'grunt')
+        rngh = np.random.default_rng(11 + hop)
+        pool = [w for w in S[s0]["words"] if w in set(S[s1]["words"]) and w not in hold]
+        hub = []
+        for w in rngh.choice(pool, min(a.hub, len(pool)), replace=False):
+            v = (S[s0]["V"][S[s0]["words"].index(w)] - H.mx) @ H.R.T
+            hub.append(senses.react(R, R["r"] * a.scale * v / (np.linalg.norm(v) + 1e-12)) - R["base"])
+        hub = np.mean(hub, 0)
+        spec = dz - hub
         log(f"\n[stop {hop}] {NAMES[s0]} -> {NAMES[s1]}  (map fitted on {H.n} shared words)")
-        log(f"   what {NAMES[s1]} now perceives, beyond what any push of this size does:")
+        log(f"   what {NAMES[s1]} now perceives, beyond what any word arriving from {NAMES[s0]} does:")
         for l, v in top_outputs(R, spec, 12):
             log(f"      {v:+7.2f}  {l}")
-        log("   any random push raises: " + ", ".join(l for l, _ in top_outputs(R, R["rand"], 5)))
+        log("   any random push raises:          " + ", ".join(l for l, _ in top_outputs(R, R["rand"], 5)))
+        log(f"   any word from {NAMES[s0]} raises: " + ", ".join(l for l, _ in top_outputs(R, hub, 5)))
         sc = word_scores(R, S, spec)
         if target and target in sc:
             rank = 1 + sum(v > sc[target] for v in sc.values())
@@ -273,7 +284,7 @@ def main():
             log(f"   of its 10 top words, {len(same)} are {kk}s: {', '.join(same) or '-'}")
 
         if a.dream and s1 in "AV":
-            from dreams import AST_STD, dream_image, dream_sound, fbank_to_wave
+            from dreams import dream_image, dream_wave
             m = R["model"]
             if s1 == "V":
                 img, c, z = dream_image(m, dvec, R["mu"], steps=a.dream_steps, jitter=a.dream_jitter)
@@ -287,20 +298,15 @@ def main():
                 log.raw(f'<p>vision dream, stop {hop}</p><img src="data:image/png;base64,'
                         f'{base64.b64encode(buf.getvalue()).decode()}">')
             else:
-                feats, c, z = dream_sound(m, dvec, R["mu"], steps=a.dream_steps)
-                wav = fbank_to_wave(feats)
+                wav, c, z = dream_wave(m, dvec, R["mu"], steps=a.dream_steps)
                 p = os.path.join(out, f"dream_A_stop{hop}.wav")
                 import soundfile as sf
                 sf.write(p, wav, 16000)
-                # back through the real feature extractor, level-matched to the dream
                 from receivers import audio_batches
-                b = audio_batches(R["proc"], [wav])
-                shift = float(feats.mean() - b[0]["input_values"].numpy().mean())
-                b = audio_batches(R["proc"], [wav * np.exp(shift * AST_STD)])  # fbank is log power
-                z2 = m.logits(b).mean(0) - R["base"]
+                z2 = m.logits(audio_batches(R["proc"], [wav])).mean(0) - R["base"]   # the real extractor
                 log(f"   [dream] {p}: state cos with what arrived {c:+.2f}")
-                log("      the AST hears its dream as:       " + ", ".join(f"{l} {v:+.1f}" for l, v in top_outputs(R, z - R['base'], 5)))
-                log("      ...and after it became a wave:     " + ", ".join(f"{l} {v:+.1f}" for l, v in top_outputs(R, z2, 5)))
+                log("      the AST, unpushed, hears the wave as: "
+                    + ", ".join(f"{l} {v:+.1f}" for l, v in top_outputs(R, z2, 6)))
                 buf = io.BytesIO()
                 sf.write(buf, wav, 16000, format="WAV")
                 log.raw(f'<p>hearing dream, stop {hop}</p><audio controls src="data:audio/wav;base64,'
@@ -311,7 +317,7 @@ def main():
             prompt = a.prompt or PROMPTS[s0]
             rng = np.random.default_rng(7)
             rv = rng.normal(size=dvec.shape[0])
-            log(f"\n   Qwen, sampled (same seed in every line), prompt: \"{prompt}\"")
+            log(f"\n   Qwen, sampled (same seed in every line; the push is on the prompt only), prompt: \"{prompt}\"")
             log(f"      unpushed      : {q.generate(tok, prompt).strip()}")
             for g in [float(t) for t in a.gen_scales.split(",")]:
                 gp = R["r"] * g * dvec / np.linalg.norm(dvec)

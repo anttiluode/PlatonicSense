@@ -26,7 +26,44 @@ TRAPS = {
     "mouse", "computer mouse", "crash helmet", "car mirror", "car wheel", "horse cart", "horse chestnut",
     "bell pepper", "bell cote", "fire screen", "fireboat", "dog sled", "dogsled", "egyptian cat", "bee eater",
     "ice bear", "bear cub", "frog leg", "ox", "toilet tissue", "toilet seat", "jack-o'-lantern",
+    # found after the first real run: a head noun that names something else entirely
+    "mud puppy", "river horse", "killer", "sea wolf", "cat bear", "bear cat", "darning needle",
+    "devil's darning needle", "mosquito hawk", "snake doctor", "snake feeder", "wood pussy", "man-eater",
+    "man eater", "king of beasts", "sweet potato", "squeeze box", "memorial tablet", "pigboat", "drop-off",
+    "merry-go-round", "coat-of-mail shell", "bicycle-built-for-two", "red hot", "african grey", "african gray",
+    "granny smith", "silky terrier", "boston bull", "rock beauty", "band aid", "sun blocker", "sunblocker",
+    "etc.", "large room or hall", "small room", "public space", "urban or manmade", "rural or natural",
+    "heart sounds", "music for children", "ding-dong", "wind noise (microphone)", "hi-hat",
+    "singing bowl", "busy signal", "effects unit", "drum kit", "carpenter's kit", "tool kit",
+    "traffic signal", "speaker unit",
 }
+
+# Words dropped from a sense's word list when vectors are loaded (runs/senses.npz made before
+# the traps above existed). Each is a homonym across the label lists or a head noun that names
+# something else; see README "The geometry found our labelling errors" and the dog -> axolotl
+# relay (ImageNet's only "puppy" is "axolotl, mud puppy").
+EXCLUDE = {
+    "V": {"puppy", "horse", "doctor", "feeder", "hawk", "needle", "pussy", "eater", "leo", "lar", "beasts",
+          "potato", "box", "tablet", "boat", "off", "round", "shell", "two", "hot", "gray", "grey", "smith",
+          "silky", "bull", "beauty", "aid", "blocker", "kit", "signal", "unit", "tick", "star", "piece", "pie",
+          "helper", "rouge", "station", "system", "place", "structure", "track", "dane"},
+    "A": {"etc", "hall", "room", "space", "natural", "sounds", "children", "dong", "wow", "microphone", "hat",
+          "bowl", "signal", "unit", "kit", "tick", "lion"},
+}
+
+
+def load_senses(path, exclude=True):
+    """runs/senses.npz -> {sense: dict(words, V)} (+ 'tok' for L), with EXCLUDE applied."""
+    import numpy as np
+    d = np.load(path)
+    S = {}
+    for s in "LVA":
+        words = [str(w) for w in d[f"words_{s}"]]
+        keep = [i for i, w in enumerate(words) if not (exclude and w in EXCLUDE.get(s, ()))]
+        S[s] = dict(words=[words[i] for i in keep], V=d[f"V_{s}"][keep])
+        if s == "L":
+            S[s]["tok"] = d["tok_L"][keep]
+    return S
 
 # Sound labels that name an animal or thing by its sound (AudioSet). Only exact
 # label synonyms match, so a wrong guess here simply matches nothing.
