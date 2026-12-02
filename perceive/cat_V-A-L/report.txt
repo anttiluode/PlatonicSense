@@ -1,0 +1,51 @@
+PlatonicSense relay: cat  path vision -> hearing -> language  push 1.0 x median norm
+
+[start] what vision itself makes of the input (rise over its ordinary inputs):
+   tabby, tabby cat +10.6, Egyptian cat +10.4, tiger cat +9.0, Persian cat +7.6, lynx, catamount +6.0, Siamese cat, Siamese +4.4, Angora, Angora rabbit +4.1, Cardigan, Cardigan Welsh corgi +3.6
+   carried on as its words: cat (+4.8), tiger (+3.3), rabbit (+2.7), ounce (+2.7), pussy (+2.6), basin (+2.6)  (all held out of the maps below)
+
+[stop 1] vision -> hearing  (map fitted on 65 shared words)
+   what hearing now perceives, beyond what any push of this size does:
+        +7.26  Wild animals
+        +7.23  Roar
+        +7.16  Roaring cats (lions, tigers)
+        +6.30  Growling
+        +4.56  Animal
+        +4.02  Whimper (dog)
+        +3.94  Dog
+        +3.81  Pig
+        +3.63  Canidae, dogs, wolves
+        +3.62  Bark
+        +3.42  Bow-wow
+        +3.40  Neigh, whinny
+   any random push raises: Cowbell, Foghorn, Clarinet, Sidetone, Saxophone
+   'cat' is #19 of 288 hearing words
+   of its 10 top words, 2 are animals: lion, dog
+   carried on: lion (+7.2), roar (+7.2), lions (+7.2), animal (+4.6), animals (+4.4), dog (+3.8)  (now held out too)
+
+[stop 2] hearing -> language  (map fitted on 280 shared words)
+   what language now perceives, beyond what any push of this size does:
+       +18.65  grunt
+       +15.09  pets
+       +12.84  wolves
+       +12.33  animals
+       +11.79  livestock
+       +10.22  pets
+        +9.93  牲
+        +9.46  wolf
+        +9.43  cattle
+        +9.39  animal
+        +9.22  cows
+        +9.04  pant
+   any random push raises: 族, 导致, 曰, FRAME, 具
+   'cat' is #87 of 753 language words
+   of its 10 top words, 1 are animals: wolf
+
+   Qwen, sampled (same seed in every line), prompt: "The sound I just heard was"
+      unpushed      : a bit like the sound of a child's toy, but it was also a bit like the sound of a very large, heavy, and loud noise. It was a sound that made me think of
+      push 0.25     : not from the house, but from the neighboring house, so I went to check it out. I knocked on the door and asked the neighbor if they were home. They said yes, and I went
+      push 0.5      : not from the horse, but from the wolf. It was so close that I could have snuffed it out with a grunt. I had been in the wilds of the north, where the wolves
+      push 1.0      : grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt
+      random 1.0    : a 10176591111111111111111111111111111111
+
+[summary] hearing: 'cat' #19/288 | language: 'cat' #87/753

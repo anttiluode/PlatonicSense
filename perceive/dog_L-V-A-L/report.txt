@@ -1,0 +1,75 @@
+PlatonicSense relay: dog  path language -> vision -> hearing -> language  push 1.0 x median norm
+
+[start] language's J-vector for 'dog' (kind: animal); every map below is fitted without ['dog', 'dogs']
+
+[stop 1] language -> vision  (map fitted on 530 shared words)
+   what vision now perceives, beyond what any push of this size does:
+       +11.60  axolotl, mud puppy, Ambystoma mexicanum
+        +5.29  common newt, Triturus vulgaris
+        +4.25  spotted salamander, Ambystoma maculatum
+        +4.11  Komodo dragon, Komodo lizard, dragon lizard, giant lizard, Varanus komodoensis
+        +3.84  hippopotamus, hippo, river horse, Hippopotamus amphibius
+        +3.83  Mexican hairless
+        +3.79  dugong, Dugong dugon
+        +3.70  lynx, catamount
+        +3.65  gazelle
+        +3.34  European fire salamander, Salamandra salamandra
+        +3.32  Leonberg
+        +3.32  patas, hussar monkey, Erythrocebus patas
+   any random push raises: chime, bell, gong, panpipe, pandean pipe, syrinx, bow, chain saw, chainsaw, submarine, pigboat, sub, U-boat
+   'dog' is #34 of 531 vision words
+   of its 10 top words, 6 are animals: horse, pig, lizard, elephant, fox, monkey
+   [dream] perceive\dog_L-V-A-L\dream_V_stop1.png: state cos with what arrived +0.24; the ViT, unpushed, sees: axolotl, mud puppy, Ambystoma mexicanum +12.3, starfish, sea star +7.5, hermit crab +7.3, sea urchin +6.9, sea cucumber, holothurian +6.6
+   carried on: puppy (+11.6), dragon (+4.1), horse (+3.8), pig (+3.0), dane (+2.7), lizard (+2.6)  (now held out too)
+
+[stop 2] vision -> hearing  (map fitted on 63 shared words)
+   what hearing now perceives, beyond what any push of this size does:
+        +6.78  Roaring cats (lions, tigers)
+        +6.23  Wild animals
+        +5.33  Frog
+        +4.64  Caterwaul
+        +4.30  Cat
+        +4.19  Owl
+        +4.15  Croak
+        +4.11  Roar
+        +4.07  Animal
+        +3.98  Purr
+        +3.29  Growling
+        +3.25  Hoot
+   any random push raises: Cowbell, Foghorn, Clarinet, Sidetone, Saxophone
+   'dog' is #33 of 288 hearing words
+   of its 10 top words, 5 are animals: frog, lion, cat, owl, bird
+   [dream] perceive\dog_L-V-A-L\dream_A_stop2.wav: state cos with what arrived +0.70
+      the AST hears its dream as:       Roaring cats (lions, tigers) +7.4, Cat +6.6, Caterwaul +6.6, Wild animals +6.6, Meow +6.0
+      ...and after it became a wave:     Whale vocalization +10.7, Sonar +6.4, Goat +5.6, Theremin +5.2, Caterwaul +4.9
+   carried on: lions (+6.8), frog (+4.7), lion (+4.1), roar (+4.1), animal (+4.1), cat (+3.8)  (now held out too)
+
+[stop 3] hearing -> language  (map fitted on 277 shared words)
+   what language now perceives, beyond what any push of this size does:
+       +20.84  grunt
+       +16.62  pets
+       +12.50  animals
+       +11.38  wolves
+       +10.46  pets
+        +9.50  livestock
+        +9.42  civ
+        +8.91  宠物
+        +8.68  animal
+        +8.64  carniv
+        +8.61  dogs
+        +8.52  野生动物
+   any random push raises: 族, 导致, 曰, FRAME, 具
+   'dog' is #26 of 753 language words
+   of its 10 top words, 0 are animals: -
+
+   Qwen, sampled (same seed in every line), prompt: "The sound I just heard was"
+      unpushed      : a bit like the sound of a child's toy, but it was also a bit like the sound of a very large, heavy, and loud noise. It was a sound that made me think of
+      push 0.25     : not from the house, but from the neighboring house, so I concluded that the sound was made by a cat. This is an example of what kind of reasoning?
+
+A) inductive
+B)
+      push 0.5      : not from the house, but from the grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt
+      push 1.0      : grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt grunt
+      random 1.0    : a 10176591111111111111111111111111111111
+
+[summary] vision: 'dog' #34/531 | hearing: 'dog' #33/288 | language: 'dog' #26/753
