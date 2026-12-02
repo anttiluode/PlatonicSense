@@ -1,0 +1,1316 @@
+{
+  "input": "church_bells",
+  "route": "state-fit",
+  "scales": [
+    0.3,
+    0.5,
+    1.0
+  ],
+  "hop": 0.1,
+  "rows": [
+    {
+      "t": 0.3,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cock"
+        ],
+        "0.5": [
+          "horn",
+          "cock",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "saw",
+          "cock"
+        ]
+      },
+      "context": [
+        "horn",
+        "cock",
+        "cow"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 0.4,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cock"
+        ],
+        "0.5": [
+          "horn",
+          "cock",
+          "helicopter"
+        ],
+        "1.0": [
+          "horn",
+          "saw",
+          "cock"
+        ]
+      },
+      "context": [
+        "horn",
+        "cock",
+        "cow"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 0.5,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "0.5": [
+          "glass",
+          "horn",
+          "glasses"
+        ],
+        "1.0": [
+          "horn",
+          "fireworks",
+          "glass"
+        ]
+      },
+      "context": [
+        "horn",
+        "cock",
+        "cow"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 0.6000000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "0.5": [
+          "glass",
+          "horn",
+          "glasses"
+        ],
+        "1.0": [
+          "horn",
+          "fireworks",
+          "glass"
+        ]
+      },
+      "context": [
+        "horn",
+        "glass",
+        "cock"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 0.7000000000000002,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cock"
+        ],
+        "0.5": [
+          "glass",
+          "horn",
+          "glasses"
+        ],
+        "1.0": [
+          "horn",
+          "fireworks",
+          "glass"
+        ]
+      },
+      "context": [
+        "horn",
+        "glass",
+        "cock"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 0.8000000000000003,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "0.5": [
+          "glass",
+          "horn",
+          "glasses"
+        ],
+        "1.0": [
+          "horn",
+          "fireworks",
+          "glass"
+        ]
+      },
+      "context": [
+        "horn",
+        "glass",
+        "cow"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 0.9000000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "saw"
+        ],
+        "0.5": [
+          "horn",
+          "glass",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "fireworks",
+          "glass"
+        ]
+      },
+      "context": [
+        "horn",
+        "glass",
+        "cow"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 1.0000000000000002,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "pig"
+        ],
+        "0.5": [
+          "horn",
+          "glass",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "glass",
+          "pig"
+        ]
+      },
+      "context": [
+        "horn",
+        "glass",
+        "cow"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 1.1000000000000003,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "0.5": [
+          "horn",
+          "glass",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "glass",
+          "pig"
+        ]
+      },
+      "context": [
+        "horn",
+        "glass",
+        "cow"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 1.2000000000000004,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "0.5": [
+          "horn",
+          "glass",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "glass",
+          "pig"
+        ]
+      },
+      "context": [
+        "horn",
+        "glass",
+        "cow"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 1.3000000000000005,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cock"
+        ],
+        "0.5": [
+          "glass",
+          "horn",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "glass",
+          "pour"
+        ]
+      },
+      "context": [
+        "horn",
+        "glass",
+        "cow"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 1.4000000000000004,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "goat"
+        ],
+        "0.5": [
+          "horn",
+          "glass",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "pour",
+          "cat"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 1.5000000000000004,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cat"
+        ],
+        "0.5": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "1.0": [
+          "horn",
+          "pour",
+          "cat"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 1.6000000000000005,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cat"
+        ],
+        "0.5": [
+          "horn",
+          "cow",
+          "sheep"
+        ],
+        "1.0": [
+          "horn",
+          "pour",
+          "cow"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 1.7000000000000004,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cat",
+          "cow"
+        ],
+        "0.5": [
+          "glass",
+          "cow",
+          "horn"
+        ],
+        "1.0": [
+          "horn",
+          "pour",
+          "cat"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 1.8000000000000005,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cat",
+          "saw"
+        ],
+        "0.5": [
+          "glass",
+          "horn",
+          "cat"
+        ],
+        "1.0": [
+          "horn",
+          "pour",
+          "glass"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Bell"
+    },
+    {
+      "t": 1.9000000000000006,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cock",
+          "cow"
+        ],
+        "0.5": [
+          "glass",
+          "horn",
+          "pig"
+        ],
+        "1.0": [
+          "horn",
+          "pour",
+          "glass"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Bell"
+    },
+    {
+      "t": 2.0000000000000004,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "pig"
+        ],
+        "0.5": [
+          "glass",
+          "pig",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "pour",
+          "glass"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Change ringing (campanology)"
+    },
+    {
+      "t": 2.1000000000000005,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cat"
+        ],
+        "0.5": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "1.0": [
+          "horn",
+          "pour",
+          "glass"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Change ringing (campanology)"
+    },
+    {
+      "t": 2.2000000000000006,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "trumpet"
+        ],
+        "0.5": [
+          "horn",
+          "cow",
+          "pig"
+        ],
+        "1.0": [
+          "horn",
+          "pour",
+          "cat"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Change ringing (campanology)"
+    },
+    {
+      "t": 2.3000000000000007,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cat"
+        ],
+        "0.5": [
+          "cow",
+          "horn",
+          "glass"
+        ],
+        "1.0": [
+          "horn",
+          "cat",
+          "glass"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "cat"
+      ],
+      "ast": "Change ringing (campanology)"
+    },
+    {
+      "t": 2.4000000000000004,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cat"
+        ],
+        "0.5": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "1.0": [
+          "horn",
+          "glass",
+          "cat"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "cat"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 2.5000000000000004,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cock"
+        ],
+        "0.5": [
+          "horn",
+          "glass",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "glass",
+          "cat"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 2.6000000000000005,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cock"
+        ],
+        "0.5": [
+          "glass",
+          "horn",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "glass",
+          "cat"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 2.7000000000000006,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cat"
+        ],
+        "0.5": [
+          "glass",
+          "horn",
+          "pig"
+        ],
+        "1.0": [
+          "horn",
+          "glass",
+          "train"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Change ringing (campanology)"
+    },
+    {
+      "t": 2.8000000000000007,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "0.5": [
+          "glass",
+          "horn",
+          "pig"
+        ],
+        "1.0": [
+          "horn",
+          "glass",
+          "train"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 2.900000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "glass",
+          "cow"
+        ],
+        "0.5": [
+          "glass",
+          "horn",
+          "pig"
+        ],
+        "1.0": [
+          "horn",
+          "glass",
+          "pig"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 3.000000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "0.5": [
+          "glass",
+          "horn",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "glass",
+          "pig"
+        ]
+      },
+      "context": [
+        "horn",
+        "glass",
+        "cow"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 3.1000000000000005,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "saw"
+        ],
+        "0.5": [
+          "horn",
+          "glass",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "glass",
+          "pig"
+        ]
+      },
+      "context": [
+        "horn",
+        "glass",
+        "cow"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 3.2000000000000006,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "pig"
+        ],
+        "0.5": [
+          "horn",
+          "pig",
+          "glass"
+        ],
+        "1.0": [
+          "horn",
+          "pig",
+          "cow"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 3.3000000000000007,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "goat"
+        ],
+        "0.5": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "1.0": [
+          "horn",
+          "pig",
+          "cow"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 3.400000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cock"
+        ],
+        "0.5": [
+          "horn",
+          "cow",
+          "pig"
+        ],
+        "1.0": [
+          "horn",
+          "pig",
+          "cow"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 3.500000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cock"
+        ],
+        "0.5": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "1.0": [
+          "horn",
+          "pig",
+          "cow"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 3.600000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "pig"
+        ],
+        "0.5": [
+          "horn",
+          "glass",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "pig",
+          "cow"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 3.700000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cat"
+        ],
+        "0.5": [
+          "horn",
+          "glass",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "pig",
+          "cow"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Change ringing (campanology)"
+    },
+    {
+      "t": 3.800000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cock",
+          "pig"
+        ],
+        "0.5": [
+          "horn",
+          "glass",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "pig",
+          "cow"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Change ringing (campanology)"
+    },
+    {
+      "t": 3.9000000000000012,
+      "scales": {
+        "0.3": [
+          "horn",
+          "pig",
+          "cow"
+        ],
+        "0.5": [
+          "glass",
+          "horn",
+          "pig"
+        ],
+        "1.0": [
+          "horn",
+          "pig",
+          "cow"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "pig"
+      ],
+      "ast": "Change ringing (campanology)"
+    },
+    {
+      "t": 4.000000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cock"
+        ],
+        "0.5": [
+          "horn",
+          "pig",
+          "glass"
+        ],
+        "1.0": [
+          "horn",
+          "pig",
+          "cow"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "pig"
+      ],
+      "ast": "Change ringing (campanology)"
+    },
+    {
+      "t": 4.100000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cock"
+        ],
+        "0.5": [
+          "horn",
+          "pig",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "glass",
+          "pig"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "pig"
+      ],
+      "ast": "Change ringing (campanology)"
+    },
+    {
+      "t": 4.200000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cock"
+        ],
+        "0.5": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "1.0": [
+          "horn",
+          "glass",
+          "pig"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 4.300000000000002,
+      "scales": {
+        "0.3": [
+          "cow",
+          "horn",
+          "cock"
+        ],
+        "0.5": [
+          "cow",
+          "cock",
+          "glass"
+        ],
+        "1.0": [
+          "horn",
+          "glass",
+          "cow"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 4.400000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cock"
+        ],
+        "0.5": [
+          "cow",
+          "horn",
+          "glass"
+        ],
+        "1.0": [
+          "horn",
+          "glass",
+          "pig"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 4.500000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cock",
+          "trumpet"
+        ],
+        "0.5": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "1.0": [
+          "horn",
+          "pig",
+          "glass"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 4.600000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cock"
+        ],
+        "0.5": [
+          "horn",
+          "glass",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "pig",
+          "glass"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 4.700000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cock"
+        ],
+        "0.5": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "1.0": [
+          "horn",
+          "cow",
+          "pig"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "cock"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 4.800000000000002,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "cat"
+        ],
+        "0.5": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "1.0": [
+          "horn",
+          "cow",
+          "pig"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 4.900000000000001,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "0.5": [
+          "glass",
+          "horn",
+          "cow"
+        ],
+        "1.0": [
+          "horn",
+          "cow",
+          "pig"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    },
+    {
+      "t": 5.000000000000002,
+      "scales": {
+        "0.3": [
+          "horn",
+          "cow",
+          "glass"
+        ],
+        "0.5": [
+          "cow",
+          "glass",
+          "horn"
+        ],
+        "1.0": [
+          "horn",
+          "cow",
+          "fireworks"
+        ]
+      },
+      "context": [
+        "horn",
+        "cow",
+        "glass"
+      ],
+      "ast": "Church bell"
+    }
+  ],
+  "emergence": [
+    23,
+    23,
+    19,
+    18,
+    19,
+    19,
+    20,
+    18,
+    17,
+    16,
+    16,
+    19,
+    22,
+    26,
+    30,
+    30,
+    29,
+    36,
+    41,
+    43,
+    47,
+    51,
+    46,
+    45,
+    48,
+    47,
+    45,
+    37,
+    37,
+    35,
+    32,
+    29,
+    25,
+    25,
+    25,
+    26,
+    25,
+    27,
+    27,
+    28,
+    35,
+    35,
+    32,
+    30,
+    29,
+    28,
+    28,
+    27
+  ],
+  "speech": {
+    "in order": "a 10,569 Hz tone. It's like the same frequency as an octatonic scale... but in different keys and modes. I can't hear it clearly anymore.  Can",
+    "shuffled order": "a 10,569 Hz tone. It's like the same frequency as an octatonic scale... but in base-2 (binary) instead of base-a.  Wait...  Let",
+    "whole-clip mean": "a 10,569 Hz tone. It's like the same frequency as an octatonic scale... but in different keys and modes. I can't hear it clearly anymore.  Can",
+    "nothing": "a deep, low rumble. It started at the bottom of my feet and seemed to travel up through the ground in waves that were slow but powerful. I turned around from where I sat on the"
+  }
+}

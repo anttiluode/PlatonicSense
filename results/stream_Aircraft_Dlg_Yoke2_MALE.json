@@ -1,0 +1,1917 @@
+{
+  "input": "Aircraft_Dlg_Yoke2_MALE",
+  "route": "state-fit",
+  "scales": [
+    0.3,
+    0.5,
+    1.0
+  ],
+  "hop": 0.1,
+  "rows": [
+    {
+      "t": 0.3,
+      "scales": {
+        "0.3": [
+          "cough",
+          "cow",
+          "tick"
+        ],
+        "0.5": [
+          "pig",
+          "laugh",
+          "cow"
+        ],
+        "1.0": [
+          "cow",
+          "saw",
+          "baby"
+        ]
+      },
+      "context": [
+        "cow",
+        "pig",
+        "cough"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 0.4,
+      "scales": {
+        "0.3": [
+          "cow",
+          "sheep",
+          "cough"
+        ],
+        "0.5": [
+          "pig",
+          "cow",
+          "laugh"
+        ],
+        "1.0": [
+          "cow",
+          "baby",
+          "sheep"
+        ]
+      },
+      "context": [
+        "cow",
+        "pig",
+        "cough"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 0.5,
+      "scales": {
+        "0.3": [
+          "sheep",
+          "laugh",
+          "baby"
+        ],
+        "0.5": [
+          "pig",
+          "laugh",
+          "cough"
+        ],
+        "1.0": [
+          "cow",
+          "sheep",
+          "cough"
+        ]
+      },
+      "context": [
+        "cow",
+        "sheep",
+        "cough"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 0.6000000000000001,
+      "scales": {
+        "0.3": [
+          "baby",
+          "laugh",
+          "cough"
+        ],
+        "0.5": [
+          "pig",
+          "laugh",
+          "sheep"
+        ],
+        "1.0": [
+          "cow",
+          "baby",
+          "cough"
+        ]
+      },
+      "context": [
+        "cow",
+        "sheep",
+        "cough"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 0.7000000000000002,
+      "scales": {
+        "0.3": [
+          "can",
+          "tick",
+          "cough"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "baby"
+        ],
+        "1.0": [
+          "cough",
+          "cow",
+          "baby"
+        ]
+      },
+      "context": [
+        "cough",
+        "cow",
+        "laugh"
+      ],
+      "ast": "Silence"
+    },
+    {
+      "t": 0.8000000000000003,
+      "scales": {
+        "0.3": [
+          "tick",
+          "cough",
+          "laugh"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "laughing"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "cow"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 0.9000000000000001,
+      "scales": {
+        "0.3": [
+          "tick",
+          "cough",
+          "laugh"
+        ],
+        "0.5": [
+          "cough",
+          "laugh",
+          "tick"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 1.0000000000000002,
+      "scales": {
+        "0.3": [
+          "cough",
+          "tick",
+          "laugh"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "laughing"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 1.1000000000000003,
+      "scales": {
+        "0.3": [
+          "cough",
+          "laugh",
+          "teeth"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "laughing"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 1.2000000000000004,
+      "scales": {
+        "0.3": [
+          "cough",
+          "laugh",
+          "tick"
+        ],
+        "0.5": [
+          "cough",
+          "laugh",
+          "pig"
+        ],
+        "1.0": [
+          "cough",
+          "hen",
+          "laugh"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 1.3000000000000005,
+      "scales": {
+        "0.3": [
+          "cow",
+          "cough",
+          "laugh"
+        ],
+        "0.5": [
+          "cough",
+          "pig",
+          "laugh"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 1.4000000000000004,
+      "scales": {
+        "0.3": [
+          "cow",
+          "sheep",
+          "cattle"
+        ],
+        "0.5": [
+          "pig",
+          "cough",
+          "laugh"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "can"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "cow"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 1.5000000000000004,
+      "scales": {
+        "0.3": [
+          "cow",
+          "cough",
+          "dog"
+        ],
+        "0.5": [
+          "pig",
+          "laugh",
+          "cow"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "cow"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 1.6000000000000005,
+      "scales": {
+        "0.3": [
+          "cough",
+          "cow",
+          "saw"
+        ],
+        "0.5": [
+          "pig",
+          "cow",
+          "laugh"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "can"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "cow"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 1.7000000000000004,
+      "scales": {
+        "0.3": [
+          "cough",
+          "pig",
+          "cow"
+        ],
+        "0.5": [
+          "cough",
+          "pig",
+          "laugh"
+        ],
+        "1.0": [
+          "cough",
+          "drinking",
+          "cow"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "cow"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 1.8000000000000005,
+      "scales": {
+        "0.3": [
+          "pig",
+          "dog",
+          "cough"
+        ],
+        "0.5": [
+          "cough",
+          "pig",
+          "laugh"
+        ],
+        "1.0": [
+          "cough",
+          "cow",
+          "drinking"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "cow"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 1.9000000000000006,
+      "scales": {
+        "0.3": [
+          "knock",
+          "glass",
+          "cough"
+        ],
+        "0.5": [
+          "cough",
+          "pig",
+          "tick"
+        ],
+        "1.0": [
+          "cough",
+          "cow",
+          "laugh"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "pig"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 2.0000000000000004,
+      "scales": {
+        "0.3": [
+          "knock",
+          "glass",
+          "breathing"
+        ],
+        "0.5": [
+          "cough",
+          "pig",
+          "tick"
+        ],
+        "1.0": [
+          "cough",
+          "cow",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "pig",
+        "cow"
+      ],
+      "ast": "Silence"
+    },
+    {
+      "t": 2.1000000000000005,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "cough",
+          "tick",
+          "knock"
+        ],
+        "1.0": [
+          "cough",
+          "cow",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "pig"
+      ],
+      "ast": "Silence"
+    },
+    {
+      "t": 2.2000000000000006,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "tick"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "knock"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "knock"
+      ],
+      "ast": "Silence"
+    },
+    {
+      "t": 2.3000000000000007,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "knock"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "knock"
+      ],
+      "ast": "Silence"
+    },
+    {
+      "t": 2.4000000000000004,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "knock"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "knock"
+      ],
+      "ast": "Silence"
+    },
+    {
+      "t": 2.5000000000000004,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "knock"
+        ]
+      },
+      "context": [
+        "cough",
+        "knock",
+        "tick"
+      ],
+      "ast": "Silence"
+    },
+    {
+      "t": 2.6000000000000005,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "cough",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "knock",
+        "breathing"
+      ],
+      "ast": "Silence"
+    },
+    {
+      "t": 2.7000000000000006,
+      "scales": {
+        "0.3": [
+          "tick",
+          "cough",
+          "knock"
+        ],
+        "0.5": [
+          "cough",
+          "breathing",
+          "tick"
+        ],
+        "1.0": [
+          "tick",
+          "knock",
+          "cough"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "breathing"
+      ],
+      "ast": "Silence"
+    },
+    {
+      "t": 2.8000000000000007,
+      "scales": {
+        "0.3": [
+          "cough",
+          "tick",
+          "laugh"
+        ],
+        "0.5": [
+          "cough",
+          "tick",
+          "laugh"
+        ],
+        "1.0": [
+          "tick",
+          "cough",
+          "knock"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "knock"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 2.900000000000001,
+      "scales": {
+        "0.3": [
+          "cough",
+          "laugh",
+          "tick"
+        ],
+        "0.5": [
+          "cough",
+          "laugh",
+          "tick"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "knock"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "knock"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 3.000000000000001,
+      "scales": {
+        "0.3": [
+          "cough",
+          "laugh",
+          "teeth"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "laughing"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "knock"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "knock"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 3.1000000000000005,
+      "scales": {
+        "0.3": [
+          "cough",
+          "cow",
+          "laugh"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "laughing"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "knock"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "laugh"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 3.2000000000000006,
+      "scales": {
+        "0.3": [
+          "cow",
+          "laugh",
+          "cough"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "pig"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "can"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "laugh"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 3.3000000000000007,
+      "scales": {
+        "0.3": [
+          "cough",
+          "cow",
+          "sheep"
+        ],
+        "0.5": [
+          "laugh",
+          "pig",
+          "cough"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 3.400000000000001,
+      "scales": {
+        "0.3": [
+          "cough",
+          "pour",
+          "cow"
+        ],
+        "0.5": [
+          "pig",
+          "laugh",
+          "cough"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "drinking"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 3.500000000000001,
+      "scales": {
+        "0.3": [
+          "cough",
+          "cow",
+          "pig"
+        ],
+        "0.5": [
+          "pig",
+          "cough",
+          "laugh"
+        ],
+        "1.0": [
+          "cough",
+          "drinking",
+          "laugh"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 3.600000000000001,
+      "scales": {
+        "0.3": [
+          "cough",
+          "tick",
+          "cow"
+        ],
+        "0.5": [
+          "cough",
+          "pig",
+          "laugh"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "drinking"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 3.700000000000001,
+      "scales": {
+        "0.3": [
+          "cough",
+          "cow",
+          "sheep"
+        ],
+        "0.5": [
+          "cough",
+          "laugh",
+          "pig"
+        ],
+        "1.0": [
+          "cough",
+          "drinking",
+          "cow"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "cow"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 3.800000000000001,
+      "scales": {
+        "0.3": [
+          "cough",
+          "laugh",
+          "sheep"
+        ],
+        "0.5": [
+          "cough",
+          "laugh",
+          "pig"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "cow"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "cow"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 3.9000000000000012,
+      "scales": {
+        "0.3": [
+          "cough",
+          "teeth",
+          "saw"
+        ],
+        "0.5": [
+          "cough",
+          "laugh",
+          "pig"
+        ],
+        "1.0": [
+          "cough",
+          "cow",
+          "laugh"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "cow"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 4.000000000000001,
+      "scales": {
+        "0.3": [
+          "cough",
+          "tick",
+          "teeth"
+        ],
+        "0.5": [
+          "laugh",
+          "pig",
+          "cough"
+        ],
+        "1.0": [
+          "cough",
+          "cow",
+          "laugh"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "pig"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 4.100000000000001,
+      "scales": {
+        "0.3": [
+          "cough",
+          "tick",
+          "teeth"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "pig"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "drinking"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "pig"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 4.200000000000001,
+      "scales": {
+        "0.3": [
+          "cough",
+          "tick",
+          "saw"
+        ],
+        "0.5": [
+          "cough",
+          "pig",
+          "laugh"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "laughing"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 4.300000000000002,
+      "scales": {
+        "0.3": [
+          "cough",
+          "tick",
+          "teeth"
+        ],
+        "0.5": [
+          "laugh",
+          "pig",
+          "cough"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 4.400000000000001,
+      "scales": {
+        "0.3": [
+          "tick",
+          "cough",
+          "teeth"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "pig"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 4.500000000000001,
+      "scales": {
+        "0.3": [
+          "tick",
+          "teeth",
+          "cough"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "tick"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 4.600000000000001,
+      "scales": {
+        "0.3": [
+          "tick",
+          "cough",
+          "click"
+        ],
+        "0.5": [
+          "tick",
+          "laugh",
+          "cough"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "laugh"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 4.700000000000001,
+      "scales": {
+        "0.3": [
+          "tick",
+          "cough",
+          "teeth"
+        ],
+        "0.5": [
+          "tick",
+          "laugh",
+          "cough"
+        ],
+        "1.0": [
+          "tick",
+          "cough",
+          "laugh"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "laugh"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 4.800000000000002,
+      "scales": {
+        "0.3": [
+          "cough",
+          "teeth",
+          "saw"
+        ],
+        "0.5": [
+          "pig",
+          "cough",
+          "laugh"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "laugh"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "laugh"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 4.900000000000001,
+      "scales": {
+        "0.3": [
+          "teeth",
+          "sheep",
+          "insect"
+        ],
+        "0.5": [
+          "pig",
+          "cough",
+          "insect"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "laugh"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 5.000000000000002,
+      "scales": {
+        "0.3": [
+          "teeth",
+          "sheep",
+          "cough"
+        ],
+        "0.5": [
+          "pig",
+          "laugh",
+          "insect"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 5.100000000000001,
+      "scales": {
+        "0.3": [
+          "teeth",
+          "cough",
+          "cow"
+        ],
+        "0.5": [
+          "insect",
+          "laugh",
+          "pig"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 5.200000000000001,
+      "scales": {
+        "0.3": [
+          "cough",
+          "teeth",
+          "cow"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "insect"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 5.300000000000002,
+      "scales": {
+        "0.3": [
+          "cough",
+          "laugh",
+          "teeth"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "laughing"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "can"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 5.400000000000001,
+      "scales": {
+        "0.3": [
+          "cough",
+          "sheep",
+          "laugh"
+        ],
+        "0.5": [
+          "cough",
+          "laugh",
+          "pig"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "can"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "laughing"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 5.500000000000002,
+      "scales": {
+        "0.3": [
+          "cough",
+          "cow",
+          "pig"
+        ],
+        "0.5": [
+          "cough",
+          "laugh",
+          "pig"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "can"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "pig"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 5.600000000000001,
+      "scales": {
+        "0.3": [
+          "cough",
+          "teeth",
+          "tick"
+        ],
+        "0.5": [
+          "cough",
+          "pig",
+          "laugh"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "laughing"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "pig"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 5.700000000000002,
+      "scales": {
+        "0.3": [
+          "pig",
+          "tick",
+          "dog"
+        ],
+        "0.5": [
+          "cough",
+          "pig",
+          "laugh"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "laughing"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "pig"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 5.800000000000002,
+      "scales": {
+        "0.3": [
+          "tick",
+          "glass",
+          "cough"
+        ],
+        "0.5": [
+          "cough",
+          "pig",
+          "tick"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 5.900000000000001,
+      "scales": {
+        "0.3": [
+          "tick",
+          "cough",
+          "knock"
+        ],
+        "0.5": [
+          "tick",
+          "cough",
+          "pig"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "laugh"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "laugh"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 6.000000000000002,
+      "scales": {
+        "0.3": [
+          "tick",
+          "cough",
+          "cow"
+        ],
+        "0.5": [
+          "tick",
+          "pig",
+          "cough"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "laugh"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "laugh"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 6.100000000000001,
+      "scales": {
+        "0.3": [
+          "tick",
+          "saw",
+          "laugh"
+        ],
+        "0.5": [
+          "pig",
+          "tick",
+          "laugh"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "can"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "laugh"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 6.200000000000002,
+      "scales": {
+        "0.3": [
+          "cough",
+          "tick",
+          "saw"
+        ],
+        "0.5": [
+          "cough",
+          "pig",
+          "tick"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "can"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "laugh"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 6.300000000000002,
+      "scales": {
+        "0.3": [
+          "cough",
+          "tick",
+          "laugh"
+        ],
+        "0.5": [
+          "laugh",
+          "pig",
+          "cough"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "can"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "laugh"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 6.400000000000002,
+      "scales": {
+        "0.3": [
+          "cough",
+          "laugh",
+          "teeth"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "pig"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "can"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "laugh"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 6.500000000000002,
+      "scales": {
+        "0.3": [
+          "cough",
+          "tick",
+          "cow"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "pig"
+        ],
+        "1.0": [
+          "tick",
+          "cough",
+          "can"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "laugh"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 6.600000000000002,
+      "scales": {
+        "0.3": [
+          "tick",
+          "cough",
+          "saw"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "laughing"
+        ],
+        "1.0": [
+          "tick",
+          "cough",
+          "can"
+        ]
+      },
+      "context": [
+        "cough",
+        "tick",
+        "laugh"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 6.700000000000002,
+      "scales": {
+        "0.3": [
+          "cough",
+          "tick",
+          "laugh"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "laughing"
+        ],
+        "1.0": [
+          "laugh",
+          "cough",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 6.800000000000002,
+      "scales": {
+        "0.3": [
+          "cough",
+          "cow",
+          "teeth"
+        ],
+        "0.5": [
+          "laugh",
+          "cough",
+          "pig"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 6.900000000000002,
+      "scales": {
+        "0.3": [
+          "cough",
+          "cow",
+          "can"
+        ],
+        "0.5": [
+          "cough",
+          "laugh",
+          "pig"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 7.000000000000002,
+      "scales": {
+        "0.3": [
+          "cough",
+          "can",
+          "saw"
+        ],
+        "0.5": [
+          "cough",
+          "laugh",
+          "pig"
+        ],
+        "1.0": [
+          "cough",
+          "laugh",
+          "tick"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 7.100000000000002,
+      "scales": {
+        "0.3": [
+          "cough",
+          "click",
+          "tick"
+        ],
+        "0.5": [
+          "cough",
+          "pig",
+          "laugh"
+        ],
+        "1.0": [
+          "cough",
+          "can",
+          "drinking"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 7.200000000000002,
+      "scales": {
+        "0.3": [
+          "cough",
+          "cow",
+          "sheep"
+        ],
+        "0.5": [
+          "cough",
+          "pig",
+          "insect"
+        ],
+        "1.0": [
+          "cough",
+          "drinking",
+          "can"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 7.3000000000000025,
+      "scales": {
+        "0.3": [
+          "cough",
+          "teeth",
+          "saw"
+        ],
+        "0.5": [
+          "cough",
+          "laugh",
+          "pig"
+        ],
+        "1.0": [
+          "cough",
+          "tick",
+          "can"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 7.400000000000002,
+      "scales": {
+        "0.3": [
+          "cough",
+          "cow",
+          "sheep"
+        ],
+        "0.5": [
+          "cough",
+          "pig",
+          "sheep"
+        ],
+        "1.0": [
+          "cough",
+          "can",
+          "saw"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "tick"
+      ],
+      "ast": "Speech"
+    },
+    {
+      "t": 7.500000000000003,
+      "scales": {
+        "0.3": [
+          "pig",
+          "cow",
+          "cough"
+        ],
+        "0.5": [
+          "pig",
+          "cough",
+          "pour"
+        ],
+        "1.0": [
+          "cough",
+          "can",
+          "pour"
+        ]
+      },
+      "context": [
+        "cough",
+        "laugh",
+        "pig"
+      ],
+      "ast": "Speech"
+    }
+  ],
+  "emergence": null,
+  "speech": {
+    "in order": "a deep, low rumble. It started at the bottom of my feet and seemed to travel up through the ground in waves that were slow but powerful. I turned around from where I sat on a",
+    "shuffled order": "a deep, low rumble. It started at the bottom of my feet and seemed to travel up through the ground... it wasn't until now that I realized what had happened! The earth itself was",
+    "whole-clip mean": "a deep, low rumble. It started at the bottom of my feet and moved up through the ground. I looked around in confusion as if someone had knocked over a vase.  That's when it",
+    "nothing": "a deep, low rumble. It started at the bottom of my feet and seemed to travel up through the ground in waves that were slow but powerful. I turned around from where I sat on the"
+  }
+}

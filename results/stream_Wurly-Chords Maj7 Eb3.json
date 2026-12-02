@@ -1,0 +1,1449 @@
+{
+  "input": "Wurly-Chords Maj7 Eb3",
+  "route": "state-fit",
+  "scales": [
+    0.3,
+    0.5,
+    1.0
+  ],
+  "hop": 0.1,
+  "rows": [
+    {
+      "t": 0.3,
+      "scales": {
+        "0.3": [
+          "bell",
+          "bells",
+          "cow"
+        ],
+        "0.5": [
+          "bell",
+          "cow",
+          "knock"
+        ],
+        "1.0": [
+          "bell",
+          "cow",
+          "knock"
+        ]
+      },
+      "context": [
+        "bell",
+        "cow",
+        "bells"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 0.4,
+      "scales": {
+        "0.3": [
+          "bell",
+          "cow",
+          "bells"
+        ],
+        "0.5": [
+          "bell",
+          "cow",
+          "knock"
+        ],
+        "1.0": [
+          "bell",
+          "cow",
+          "knock"
+        ]
+      },
+      "context": [
+        "bell",
+        "cow",
+        "knock"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 0.5,
+      "scales": {
+        "0.3": [
+          "bell",
+          "cow",
+          "bells"
+        ],
+        "0.5": [
+          "bell",
+          "cow",
+          "knock"
+        ],
+        "1.0": [
+          "bell",
+          "cow",
+          "knock"
+        ]
+      },
+      "context": [
+        "bell",
+        "cow",
+        "knock"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 0.6000000000000001,
+      "scales": {
+        "0.3": [
+          "bell",
+          "thunder",
+          "cow"
+        ],
+        "0.5": [
+          "cow",
+          "bell",
+          "thunder"
+        ],
+        "1.0": [
+          "bell",
+          "knock",
+          "cow"
+        ]
+      },
+      "context": [
+        "bell",
+        "cow",
+        "knock"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 0.7000000000000002,
+      "scales": {
+        "0.3": [
+          "bell",
+          "can",
+          "thunder"
+        ],
+        "0.5": [
+          "knock",
+          "cow",
+          "bell"
+        ],
+        "1.0": [
+          "bell",
+          "knock",
+          "cow"
+        ]
+      },
+      "context": [
+        "bell",
+        "cow",
+        "knock"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 0.8000000000000003,
+      "scales": {
+        "0.3": [
+          "bell",
+          "thunder",
+          "knock"
+        ],
+        "0.5": [
+          "thunder",
+          "cow",
+          "bell"
+        ],
+        "1.0": [
+          "knock",
+          "bell",
+          "cow"
+        ]
+      },
+      "context": [
+        "bell",
+        "cow",
+        "knock"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 0.9000000000000001,
+      "scales": {
+        "0.3": [
+          "bell",
+          "thunder",
+          "knock"
+        ],
+        "0.5": [
+          "thunder",
+          "knock",
+          "cow"
+        ],
+        "1.0": [
+          "knock",
+          "bell",
+          "cow"
+        ]
+      },
+      "context": [
+        "bell",
+        "knock",
+        "cow"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 1.0000000000000002,
+      "scales": {
+        "0.3": [
+          "bell",
+          "thunder",
+          "knock"
+        ],
+        "0.5": [
+          "thunder",
+          "cow",
+          "knock"
+        ],
+        "1.0": [
+          "knock",
+          "bell",
+          "cow"
+        ]
+      },
+      "context": [
+        "bell",
+        "knock",
+        "cow"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 1.1000000000000003,
+      "scales": {
+        "0.3": [
+          "bell",
+          "knock",
+          "thunder"
+        ],
+        "0.5": [
+          "thunder",
+          "knock",
+          "cow"
+        ],
+        "1.0": [
+          "knock",
+          "cow",
+          "thunder"
+        ]
+      },
+      "context": [
+        "bell",
+        "knock",
+        "cow"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 1.2000000000000004,
+      "scales": {
+        "0.3": [
+          "bell",
+          "knock",
+          "thunder"
+        ],
+        "0.5": [
+          "thunder",
+          "cow",
+          "knock"
+        ],
+        "1.0": [
+          "knock",
+          "cow",
+          "cough"
+        ]
+      },
+      "context": [
+        "bell",
+        "knock",
+        "thunder"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 1.3000000000000005,
+      "scales": {
+        "0.3": [
+          "thunder",
+          "knock",
+          "can"
+        ],
+        "0.5": [
+          "thunder",
+          "cough",
+          "cow"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "cough"
+        ]
+      },
+      "context": [
+        "knock",
+        "bell",
+        "thunder"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 1.4000000000000004,
+      "scales": {
+        "0.3": [
+          "thunder",
+          "knock",
+          "can"
+        ],
+        "0.5": [
+          "thunder",
+          "knock",
+          "cow"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "cough"
+        ]
+      },
+      "context": [
+        "knock",
+        "thunder",
+        "bell"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 1.5000000000000004,
+      "scales": {
+        "0.3": [
+          "thunder",
+          "knock",
+          "can"
+        ],
+        "0.5": [
+          "thunder",
+          "cow",
+          "cough"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "thunder"
+        ]
+      },
+      "context": [
+        "thunder",
+        "knock",
+        "cow"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 1.6000000000000005,
+      "scales": {
+        "0.3": [
+          "knock",
+          "thunder",
+          "knocking"
+        ],
+        "0.5": [
+          "thunder",
+          "knock",
+          "cough"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "cough"
+        ]
+      },
+      "context": [
+        "thunder",
+        "knock",
+        "cow"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 1.7000000000000004,
+      "scales": {
+        "0.3": [
+          "knock",
+          "thunder",
+          "knocking"
+        ],
+        "0.5": [
+          "thunder",
+          "knock",
+          "cow"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "thunder"
+        ]
+      },
+      "context": [
+        "thunder",
+        "knock",
+        "cow"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 1.8000000000000005,
+      "scales": {
+        "0.3": [
+          "knock",
+          "thunder",
+          "airplane"
+        ],
+        "0.5": [
+          "thunder",
+          "knock",
+          "cough"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "cough"
+        ]
+      },
+      "context": [
+        "knock",
+        "thunder",
+        "cow"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 1.9000000000000006,
+      "scales": {
+        "0.3": [
+          "knock",
+          "thunder",
+          "airplane"
+        ],
+        "0.5": [
+          "thunder",
+          "cough",
+          "knock"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "cough"
+        ]
+      },
+      "context": [
+        "knock",
+        "thunder",
+        "cough"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 2.0000000000000004,
+      "scales": {
+        "0.3": [
+          "knock",
+          "thunder",
+          "airplane"
+        ],
+        "0.5": [
+          "thunder",
+          "cough",
+          "breathing"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "cough"
+        ]
+      },
+      "context": [
+        "knock",
+        "thunder",
+        "cough"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 2.1000000000000005,
+      "scales": {
+        "0.3": [
+          "knock",
+          "thunder",
+          "can"
+        ],
+        "0.5": [
+          "thunder",
+          "cough",
+          "breathing"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "thunder"
+        ]
+      },
+      "context": [
+        "knock",
+        "thunder",
+        "cough"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 2.2000000000000006,
+      "scales": {
+        "0.3": [
+          "knock",
+          "thunder",
+          "insect"
+        ],
+        "0.5": [
+          "thunder",
+          "cough",
+          "breathing"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "airplane"
+        ]
+      },
+      "context": [
+        "knock",
+        "thunder",
+        "cough"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 2.3000000000000007,
+      "scales": {
+        "0.3": [
+          "knock",
+          "thunder",
+          "knocking"
+        ],
+        "0.5": [
+          "thunder",
+          "breathing",
+          "cough"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "breathe"
+        ]
+      },
+      "context": [
+        "knock",
+        "thunder",
+        "breathing"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 2.4000000000000004,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "thunder"
+        ],
+        "0.5": [
+          "thunder",
+          "breathing",
+          "cough"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "breathe"
+        ]
+      },
+      "context": [
+        "knock",
+        "thunder",
+        "breathing"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 2.5000000000000004,
+      "scales": {
+        "0.3": [
+          "knock",
+          "cough",
+          "breathing"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "thunder"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "breathe"
+        ]
+      },
+      "context": [
+        "knock",
+        "thunder",
+        "breathing"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 2.6000000000000005,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "thunder"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "breathe"
+        ]
+      },
+      "context": [
+        "knock",
+        "thunder",
+        "breathing"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 2.7000000000000006,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "thunder"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "breathe"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "thunder"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 2.8000000000000007,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "breathe"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Gong"
+    },
+    {
+      "t": 2.900000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "breathe"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 3.000000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "cough"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 3.1000000000000005,
+      "scales": {
+        "0.3": [
+          "breathing",
+          "knock",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "cough"
+        ]
+      },
+      "context": [
+        "breathing",
+        "knock",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 3.2000000000000006,
+      "scales": {
+        "0.3": [
+          "knock",
+          "cough",
+          "knocking"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "knock"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "cough"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 3.3000000000000007,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "cough"
+        ]
+      },
+      "context": [
+        "breathing",
+        "knock",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 3.400000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "breathe"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 3.500000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "cow",
+          "knocking"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "cough"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 3.600000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "cough"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 3.700000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "knocking",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "tick"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "cough"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 3.800000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "tick"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 3.9000000000000012,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "knocking"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "tick"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "tick"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 4.000000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "tick"
+        ],
+        "1.0": [
+          "knock",
+          "breathing",
+          "tick"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 4.100000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "cough",
+          "knocking"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "tick"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "breathing"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 4.200000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "tick"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "breathing"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 4.300000000000002,
+      "scales": {
+        "0.3": [
+          "knock",
+          "cough",
+          "breathing"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "breathing"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 4.400000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "cough",
+          "breathing"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "knocking"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 4.500000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "cough",
+          "breathing"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "knocking"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 4.600000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "cough",
+          "breathing"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "cough"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 4.700000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "insect"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "knocking"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 4.800000000000002,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "knocking"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 4.900000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "knocking"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 5.000000000000002,
+      "scales": {
+        "0.3": [
+          "knock",
+          "cough",
+          "breathing"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "breathing"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 5.100000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "breathing"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 5.200000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "breathing"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 5.300000000000002,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "breathing"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 5.400000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "breathing",
+          "cough"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "breathing"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 5.500000000000002,
+      "scales": {
+        "0.3": [
+          "knock",
+          "cough",
+          "breathing"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "breathing"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 5.600000000000001,
+      "scales": {
+        "0.3": [
+          "knock",
+          "cough",
+          "breathing"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "breathing"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    },
+    {
+      "t": 5.700000000000002,
+      "scales": {
+        "0.3": [
+          "knock",
+          "cough",
+          "breathing"
+        ],
+        "0.5": [
+          "breathing",
+          "cough",
+          "breathe"
+        ],
+        "1.0": [
+          "knock",
+          "tick",
+          "breathing"
+        ]
+      },
+      "context": [
+        "knock",
+        "breathing",
+        "cough"
+      ],
+      "ast": "Music"
+    }
+  ],
+  "emergence": null,
+  "speech": {
+    "in order": "a deep, low rumble. It started at the bottom of my feet and seemed to travel up through the ground in waves that were slow but powerful. I turned around from where I sat on the",
+    "shuffled order": "a deep, low rumble. It started at the bottom of my feet and moved up through the ground. I looked around in confusion as everything seemed to be moving.  A few minutes later, when",
+    "whole-clip mean": "a deep, low rumble. It started at the bottom of my feet and seemed to travel up through the ground in waves that were slow but powerful. I turned around from where I sat on the",
+    "nothing": "a deep, low rumble. It started at the bottom of my feet and seemed to travel up through the ground in waves that were slow but powerful. I turned around from where I sat on the"
+  }
+}
