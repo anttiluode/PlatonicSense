@@ -12,3 +12,4 @@ python3.13 stream.py --esc church_bells
 python3.13 audit.py
 python3.13 layers.py
 python3.13 workspace.py
+python3.13 quietshort.py

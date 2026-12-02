@@ -52,8 +52,9 @@ The three models were trained separately, none on paired data:
 8. **Distinctions cross.** With *both* names held out of one bridge, fresh cow clips favour *cow* over *sheep* at
    AUC 0.96, and dog/cat reaches 0.95.
 9. **One sound, several questions.** A bridge that only ever saw names answers "animal or machine?" at AUC 0.94 and
-   "continuous or repeated?" at 0.67. It also moves "short or long?" toward *short* for 94% of damped recordings, beyond
-   every shuffled bridge (the loudness control is still to do).
+   "continuous or repeated?" at 0.67. A faded copy of a recording moves the "short or long?" margin toward *short*
+   in 431 of 460 clips, beyond every shuffled bridge. That is a shift in the margin, not "short" becoming the winning
+   word. The faded copy is also quieter, which Stage 10 separates.
 10. **Ignition is mostly strength.** Qwen sharpens its own text mixtures more than sound mixtures. Weakened to the
     sound's size, text sharpens like sound, and strengthened sound sharpens almost like text.
 
@@ -64,7 +65,7 @@ The three models were trained separately, none on paired data:
   decoding is built but not yet judged.
 - **No single hard pair is significant.** Against a permutation null of bridges, none reaches p < 0.05 (best 0.08).
   Crying baby/laughing comes out reversed (0.15), and fireworks/footsteps and helicopter/airplane sit at chance.
-- **The J-space-component route failed as built.** The component is 3.6% of the norm and less predictable than the
+- **The J-space-component route failed as built.** The component is 3.6% of the squared norm and less predictable than the
   whole activation, and even the oracle is weak at natural size.
 - **Failed predictions, kept in the record:**
   - event words aligning better
@@ -73,7 +74,8 @@ The three models were trained separately, none on paired data:
   - structure-yoking rising with depth
   - activation survival of 0.3–0.5 (it was 0.12–0.21)
   - Qwen's best layer at 14–20
-  - "duration will not cross" (it did)
+  - "the fade will have no effect beyond shuffled bridges": it moved 431 of 460 clips toward *short*. Whether
+    duration or loudness carried that is Stage 10
 - **The bugs, found and fixed:**
   - a LAPACK-dependent Procrustes completion
   - ~60 head-noun label errors
@@ -84,7 +86,7 @@ The three models were trained separately, none on paired data:
 
 **Next.**
 
-- The loudness-matched short/long control.
+- The loudness-matched short/long control: built as Stage 10.
 - The J-component at matched magnitude, as the paper did it.
 - More clips per pair.
 - Running the stream *inside* Qwen: act→act at L8, with each moment as its own token, so Qwen's attention holds the
@@ -843,7 +845,7 @@ direction.
 | oracle Jcomp (add) | 2,000 | 159 |
 
 Even the true component of the true class name is weak at that size. So the bottleneck is the delivery (3.6% of the
-norm, added rather than rescaled), not only the hearing side. The paper rescaled its interventions to equal
+squared norm, added rather than rescaled), not only the hearing side. The paper rescaled its interventions to equal
 magnitude. That is the fair next test, not a verdict on the route.
 
 **4. Several questions to one sound.** The bridge only ever saw names. The same patched clip, AST12→Q8, with each class
@@ -866,11 +868,51 @@ Against the predictions:
 1. **Fails by its own criterion:** no hard pair reaches p < 0.05. But two hard pairs reach AUC 0.95–0.96 on fresh
    recordings, and the reversal did not replicate, as predicted.
 2. **Holds, more strongly than predicted.** Strength is most of the ignition gap, not just part of it.
-3. **Fails.** The J-component is 3.6% of the norm, it is *less* predictable than the whole activation, and act→Jcomp
+3. **Fails.** The J-component is 3.6% of the squared norm, it is *less* predictable than the whole activation, and act→Jcomp
    is far worse than act→act as built.
 4. **Holds.** Animal/machine 0.94, continuous/repeated 0.67.
-5. **Fails, in the good direction.** A duration change in one particular recording crossed, beyond every shuffled
-   bridge, pending the loudness control.
+5. **Fails, in the good direction.** The precise prediction was "the fade will have no effect beyond shuffled
+   bridges". It had one: an edit to one particular recording moved the answer consistently. Whether Qwen used the
+   lost tail or the lower energy is open; Stage 10 asks.
+
+Astra's notes on reading these:
+
+- **Bridge choice.** In the category questions, each clip went through a bridge chosen by its class (with that class
+  held out). That is right for testing transfer, but a live listener has no label to choose with. In the fade test the
+  choice is identical for the original and the faded copy, so it cannot explain why 431 margins move the same way.
+- **The class shortcut.** "Continuous or repeated" is scored with labels assigned per class, so recognising *rain*
+  or *footsteps* could explain part of its 0.67.
+
+## Stage 10: can Qwen tell a quiet long sound from a short one? (`quietshort.py`)
+
+Astra's design separates duration from energy with four versions of every fresh test clip:
+
+| | full length | short (faded after the onset) |
+|---|---|---|
+| **loud** | original | **boosted**: the faded copy scaled up to the original's whole-clip RMS |
+| **quiet** | **quiet**: the original turned down to the faded copy's RMS | faded |
+
+- Every version goes through AST L12 and **one** bridge into Qwen L8. The bridge is fitted on the fit clips of all
+  classes, the same for every clip, as a live listener would need.
+- The **same patched state** is asked "short or long?" and "quiet or loud?", each in both answer orders.
+- For each question there are two main effects, against 20 shuffled bridges:
+  - duration = [(faded + boosted) − (original + quiet)] / 2
+  - energy = [(quiet + faded) − (original + boosted)] / 2
+- **Double dissociation:** duration drives "short" more than energy does, *and* energy drives "quiet" more than
+  duration does. That would mean Qwen reads two properties of one recording, according to the question. If energy
+  drives both, the bridge carries loudness, and that is why the fade looked like duration.
+
+Predictions, written before running:
+
+1. Energy moves "quiet" (p < 0.05).
+2. Energy also moves "short": loudness is part of why the fade crossed.
+3. A duration effect on "short" survives at equal energy (boosted vs original), but it is smaller than energy's effect.
+   That is a partial dissociation, not a clean one. The bridge was fitted on whole-clip averages of class names, and a
+   short loud sound and a long quiet one leave similar averages.
+
+```
+python3.13 quietshort.py
+```
 
 ## Run (Windows, RTX 3060)
 
@@ -888,6 +930,7 @@ python3.13 stream.py --esc church_bells
 python3.13 audit.py
 python3.13 layers.py
 python3.13 workspace.py    REM computes and caches Qwen's J at layer 8 the first time
+python3.13 quietshort.py
 ```
 
 or `run_all.bat`. Your own photos or sounds can replace the datasets: `--images D:\THINGS`, `--audio D:\sounds`
