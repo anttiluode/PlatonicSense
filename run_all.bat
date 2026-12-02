@@ -1,0 +1,6 @@
+@echo off
+REM PlatonicSense - run from this folder, with PlatonicDreamProjector cloned next to it
+REM (..\PlatonicDreamProjector\runs\qwen17 must hold jspace.npz with Qwen's J).
+python3.13 extract.py
+python3.13 analyze.py
+python3.13 steer.py
