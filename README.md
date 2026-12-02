@@ -559,7 +559,8 @@ Sol's: does the bridge carry *distinctions* that a headline rank hides?
    - The bridge is linear, so at L4 it follows the mixture exactly. Any snapping later is Qwen's own.
    - Two text controls on the same prompt: the paper's input-embedding mix, and the two names' activations mixed at
      L4 (the same layer as the sound).
-   - The output is the transition width per layer: 0.8 means it follows the mixture, near 0 means it snaps.
+   - The output is the transition width per layer (α needed to go from 10% to 90%): 0.80 means it follows the mixture
+     exactly, near 0 means it snaps.
 
 Layer outputs are recorded with our own hooks. In transformers 5, `output_hidden_states` can store a layer's output
 *before* a patch hook has changed it. The CPU smoke test caught this: the patched layer showed no mixture at all.
@@ -575,6 +576,104 @@ Predictions, written before running:
 
 ```
 python3.13 layers.py
+```
+
+### Stage 8 result (2 December 2026)
+
+**The deepest hearing layer works best at every Qwen depth, and the bridge carries distinctions the word lists hid.**
+
+Corrected median rank of the class's word (absolute rank in Qwen's own next-token logits in brackets), of 24,206:
+
+| AST \\ Qwen | L4 | L8 | L14 | L20 | L23 |
+|---|---|---|---|---|---|
+| L2 | 4,396 (220) | 3,409 (171) | 3,532 (154) | 2,665 (166) | 3,949 (170) |
+| L6 | 2,439 (157) | 2,470 (142) | 1,951 (144) | 1,462 (162) | 2,563 (164) |
+| L8 (lens) | 2,024 (130) | 1,791 (128) | 1,862 (133) | 1,231 (150) | 1,707 (160) |
+| L10 | 1,700 (115) | 1,162 (116) | 1,534 (127) | 1,459 (146) | 2,045 (160) |
+| **L12** | 1,093 (**82**) | **911** (93) | 924 (117) | 1,006 (146) | 1,425 (155) |
+
+**Pairs, with both classes held out of one bridge** (AUC at AST12 → Q8; shuffled bridge in brackets, one
+permutation):
+
+| pair | AUC | shuffled |
+|---|---|---|
+| cow / sheep | 0.76 | (0.58) |
+| engine / vacuum cleaner | 0.85 | (0.06) |
+| fireworks / footsteps | 0.78 | (0.51) |
+| cow / engine | 1.00 | (0.03) |
+| dog / rain | 1.00 | (0.79) |
+| church bells / clock alarm | 0.90 | (0.82) |
+
+- **A reversal at the shallow layer.** With the same Qwen layer but hearing layer 2, cow/sheep comes out **0.04**: the
+  clips separate, but the bridge points the separation at the wrong name.
+- **Astra's correction stands.** "The kind crosses, the member doesn't" was too pessimistic. The member does cross,
+  as a preference between two names, even while both names sit hundreds of places down Qwen's list.
+- **The caveat.** Each cell is 6 + 6 clips, and the shuffled column is a single permutation; its values range from
+  0.03 to 0.82. Stage 9 redoes this properly.
+
+**Ignition.** Transition width; 0.80 = follows the mixture exactly. Mixed at Qwen L4 unless noted:
+
+| | L4 | L8 | L10 | L14 | L20 | L22 | L27 |
+|---|---|---|---|---|---|---|---|
+| sound | 0.80 | 0.75 | 0.74 | 0.73 | 0.70 | 0.65 | 0.63 |
+| text, activations mixed at L4 | 0.80 | 0.62 | 0.58 | 0.58 | 0.51 | 0.43 | 0.40 |
+| text, the paper's input-embedding mix | 0.56 | 0.46 | 0.46 | 0.47 | 0.37 | 0.30 | 0.29 |
+
+Against the predictions:
+
+1. **Holds on the hearing side.** Deeper is better all the way to AST L12, the last layer; AST L2 is clearly worst.
+   **Fails on the Qwen side.** Q8 and Q14 tie as best, not 14–20, and Q4 gives the best *absolute* rank (82).
+2. **Easy pairs: holds. Hard pairs: better than predicted** (0.76–0.85, against 0.5–0.65). The shuffled bridges, being
+   single permutations, were too noisy to call.
+3. **Partly holds.** Qwen sharpens its own text mixtures steadily from L5, with the steepest drop around L19–22 (not
+   abruptly at 9–12). Sound mixtures sharpen later and much less: 0.63 at the end, against 0.40. Sol's caveat: a
+   sharp transition alone says nothing about whether it lands on the right concept. The pair test is what answers
+   that.
+
+## Stage 9: into the workspace (`workspace.py`)
+
+Five follow-ups, from Astra and Sol:
+
+1. **Pairs, done properly.** The bridge's class centroids come from ESC-50 clips 0–9 of each class. The pair clips
+   are 10–19, so they are recordings the bridge never saw. The null is 50 shuffled bridges with a p-value, not one.
+   Four more hard pairs are added (dog/cat, rain/sea waves, helicopter/airplane, crying baby/laughing), and the cell
+   AST2×Q8 is tested to see whether the cow/sheep reversal replicates.
+2. **Ignition at matched strength** (Astra). The translated endpoints are only ~0.36× as far apart as native text. So
+   text endpoints are *shrunk* to the sound's distance, and sound endpoints are *stretched* to the text's distance.
+   If shrunk text stops sharpening, strength explains the gap. If it still sharpens, the *direction* of the
+   translated state is the suspect.
+3. **The J-space component** (Sol, after the workspace paper's Fig. 8, where a concept activation's J-space part is a
+   few percent of its variance but carries most of its verbal availability).
+   - J is computed at Qwen L8, cached in `runs/jspace_L8.npz`.
+   - Class-name activations are split into their component on their top-16 J-lens vectors and the rest.
+   - Routes: act→act (the whole activation replaces the placeholder); **act→Jcomp** (the predicted J-component is
+     *added* to the placeholder's own natural state, leaving the rest of it native); oracle Jcomp.
+   - Plus: is the J-component more predictable from hearing than the whole activation?
+4. **Several questions to one sound** (Sol, after the paper's flexible-generalisation test). The same patched clip is
+   asked "animal or machine?" and "continuous or repeated?", each in both answer orders. The answer margin is scored
+   as an AUC between classes that truly are animals or machines, continuous or repeated. These are properties never
+   in the bridge's calibration, which only saw names. The null is 20 shuffled bridge sets.
+5. **A property of this recording** (Astra's bell).
+   - Every test clip is paired with a damped copy: the same onset, then an exponential fade.
+   - Qwen is asked "was the sound short or long?", and the score is how far the damped copy moves the answer toward
+     *short*.
+   - Damping moves every state the same way, so a consistent shift alone means nothing. The p-value comes only from
+     comparison with shuffled bridges.
+
+Predictions, written before running:
+
+1. On fresh clips with a proper null, at least 3 of the 7 hard pairs stay above chance at AST12×Q8 (AUC 0.65–0.8,
+   p < 0.05). The AST2 cow/sheep reversal does not replicate.
+2. Strength explains part of the ignition gap, not all of it: shrunk text sharpens less than full text but still more
+   than sound.
+3. The top-16 J-component is a small share of the activation (5–15% of the squared norm). It is *more* predictable
+   from hearing than the whole activation (higher held-out cosine), and act→Jcomp is at least as good as act→act.
+4. Animal/machine crosses (AUC > 0.7, p < 0.05), riding on the kind. Continuous/repeated is weaker (about 0.6).
+5. Short/long does not cross beyond the shuffled bridges (p > 0.1). The bridge only ever saw names, and the whole-clip
+   average dilutes duration.
+
+```
+python3.13 workspace.py
 ```
 
 ## Stage 4: send something through and look, listen, read — `perceive.py`

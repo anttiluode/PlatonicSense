@@ -240,7 +240,7 @@ def main():
     al, li = int(best.split("-")[0][3:]), int(best.split("-")[1][1:])
     li = min(Q_L)                                    # patch early, follow it through the rest
     print(f"\n== C. ignition: hearing L{al} states mixed, patched at Qwen L{li}; transition width per layer "
-          "(1 = follows the mixture, small = snaps)")
+          "(0.80 = follows the mixture exactly, smaller = snaps)")
     embed = lm.get_input_embeddings()
     W_sound, W_text_act, W_text_emb = [], [], []
     for A_, B_ in PAIRS:
