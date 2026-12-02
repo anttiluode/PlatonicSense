@@ -54,7 +54,11 @@ The three models were trained separately, none on paired data:
 9. **One sound, several questions.** A bridge that only ever saw names answers "animal or machine?" at AUC 0.94 and
    "continuous or repeated?" at 0.67. A faded copy of a recording moves the "short or long?" margin toward *short*
    in 431 of 460 clips, beyond every shuffled bridge. That is a shift in the margin, not "short" becoming the winning
-   word. The faded copy is also quieter, which Stage 10 separates.
+   word.
+   - **Stage 10 separates duration from loudness, and the dissociation is clean.** With one bridge for every clip, the
+     same patched state answers "short or long?" by the recording's duration (+0.25 nats at equal loudness; loudness
+     alone +0.03) and "quiet or loud?" by its loudness (+0.30). Each effect beats all 20 shuffled bridges; the
+     duration one only barely.
 10. **Ignition is mostly strength.** Qwen sharpens its own text mixtures more than sound mixtures. Weakened to the
     sound's size, text sharpens like sound, and strengthened sound sharpens almost like text.
 
@@ -74,8 +78,9 @@ The three models were trained separately, none on paired data:
   - structure-yoking rising with depth
   - activation survival of 0.3–0.5 (it was 0.12–0.21)
   - Qwen's best layer at 14–20
-  - "the fade will have no effect beyond shuffled bridges": it moved 431 of 460 clips toward *short*. Whether
-    duration or loudness carried that is Stage 10
+  - "the fade will have no effect beyond shuffled bridges": it moved 431 of 460 clips toward *short*
+  - "loudness is part of why the fade crossed" and "the duration effect will be small" (Stage 10: duration was the
+    whole effect)
 - **The bugs, found and fixed:**
   - a LAPACK-dependent Procrustes completion
   - ~60 head-noun label errors
@@ -86,7 +91,7 @@ The three models were trained separately, none on paired data:
 
 **Next.**
 
-- The loudness-matched short/long control: built as Stage 10.
+- Stage 10 with `--perms 200`, and a truly cut (not faded) short version.
 - The J-component at matched magnitude, as the paper did it.
 - More clips per pair.
 - Running the stream *inside* Qwen: act→act at L8, with each moment as its own token, so Qwen's attention holds the
@@ -913,6 +918,53 @@ Predictions, written before running:
 ```
 python3.13 quietshort.py
 ```
+
+### Stage 10 result (2 December 2026; 460 fresh clips, one bridge, AST12 → Qwen L8)
+
+**A clean double dissociation.** One patched state, two questions, and each question answers to its own property.
+
+Shift of the answer margin from the original recording, in nats (with the share of clips moving that way):
+
+| version | "short or long?" toward *short* | "quiet or loud?" toward *quiet* |
+|---|---|---|
+| quiet (full length, turned down) | +0.03 (50%) | **+0.26** (81%) |
+| boosted (short, at the original's loudness) | **+0.25** (88%) | +0.16 (54%) |
+| faded (short and quiet) | **+0.28** (90%) | **+0.50** (71%) |
+
+Main effects, against 20 shuffled bridges:
+
+| | "short or long?" | "quiet or loud?" |
+|---|---|---|
+| duration effect | **+0.252**, 90% of clips; shuffled −0.22..+0.24; **p = 0.048** (beats all 20) | +0.200, 59%; shuffled −2.06..+2.36; p = 0.48 |
+| energy effect | +0.033, 61%; shuffled −0.03..+0.04; p = 0.095 | **+0.303**, 88%; shuffled −0.37..+0.20; **p = 0.048** (beats all 20) |
+
+- **"Short" follows the lost tail, not the loudness.** A full-length recording turned down to the faded copy's
+  loudness moves "short" by nothing (+0.03, half the clips each way). A short recording played as loud as the
+  original moves it almost as far as the faded copy does (+0.25 against +0.28).
+- **"Quiet" follows the loudness.** Turning a recording down moves "quiet" in 81% of clips, and the energy effect
+  clears every shuffled bridge by a margin (0.30 against at most 0.20).
+- **So the fade in Stage 9 was duration, not loudness.** Qwen, asked two different questions of the same incoming
+  state, reads two different properties of one particular recording. Neither property was ever in the bridge's
+  calibration: it was fitted on class names only.
+
+How the predictions did:
+
+1. **Holds.** Energy moves "quiet" (p = 0.048, beating all 20 shuffled bridges).
+2. **Fails.** Energy does *not* reliably move "short" (+0.03, p = 0.095): loudness was not why the fade crossed.
+3. **Fails, in the good direction.** The duration effect on "short" is not small: it is eight times the energy
+   effect. The dissociation is clean, not partial.
+
+Caveats:
+
+- **The duration result sits at the edge of its null.** It beats the best shuffled bridge by only 0.01 nats (0.252
+  against 0.242). Shuffled bridges also turn a consistent edit into a consistent shift, so "90% of clips" is not
+  evidence by itself. With 20 permutations, 0.048 is the smallest p this run can give. A rerun with `--perms 200` is
+  the fair next step.
+- **It is the margin that moves, not the answer.** Qwen leans toward "loud" for every version (margins −0.84 to −1.34)
+  and toward "short" for every version. What moves is the margin, not the winning word.
+- **Duration is confounded with the tail.** "Duration" here means "the tail is gone". The fade also removes the
+  sustain and its spectrum. A clip that is truly shorter in time (cut, not faded) would separate those two.
+- **Boosting clips some peaks.** The boosted copy's RMS reaches 0.072 against the original's 0.074.
 
 ## Run (Windows, RTX 3060)
 
