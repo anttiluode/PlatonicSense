@@ -450,6 +450,53 @@ What every sound shares cancels. If nothing specific is left, Qwen says its unpu
 null. `stream.py` also prints the cosine of each moment with the average sound, so the shared part has a number.
 A check on a tiny Qwen confirms that pushing with the reference itself gives exactly the unpushed text.
 
+## Stage 7: Sol's audit — a state Qwen can process, or only a push? (`audit.py`)
+
+Sol read the code and the logs and named four real problems. Each one is right:
+
+1. **The vocabulary was premade.** state-fit maps hearing states onto the J-vectors of about 45 ESC-50 class names.
+   Its output lives in a span of at most 44 dimensions, so French cockpit speech can only come out as *cough, laugh,
+   pig*.
+2. **The stream's word columns were not Qwen thinking.** They were a numpy nearest-word search against Qwen's word
+   vectors. The output now says so. (`listen.py`'s causal readout and all the speech *did* run Qwen.)
+3. **A J-vector is not a thought.** J-space directions say which way to *push* Qwen to raise a word. They are not
+   *activations*, the states Qwen is in while thinking of a dog. Stages 5–6 translated h_audio → d_Qwen. The original
+   idea was h_audio → h_Qwen.
+4. **Every push was blown up to Qwen's full state norm at layer 23.** That happened however little of the signal
+   survived the map, and so late that only 4 layers were left to interpret it. The "slow context" also lived outside
+   Qwen: the speech arm got 8 raw moments, never the context.
+
+`audit.py` measures instead of polishing prose. It adds the missing route:
+
+- **act→act.** The targets are Qwen's own activations for the class names in plain sentences ("I heard the sound of a
+  dog.", 5 templates, read at the name's token). This needs calibration text, and that is stated openly.
+- **The map.** A ridge map goes from the hearing model's state centroids of the *other* classes to those activations.
+- **The patch.** A clip's predicted activation *replaces* the state of a placeholder token at layer 4, 8, 14, 20 or
+  23, at whatever size the map predicts, with no renormalisation. Qwen then runs its remaining layers.
+- **Readout.** Qwen's real next-token logits after "Sound: X / What made this sound? Answer: the", over about 24,000
+  English tokens of its whole vocabulary. There is no candidate list and no nearest-word snapping. Ranks are given
+  raw and against the route's average clip.
+- **Survival.** For a held-out class, how close the predicted activation is to Qwen's true one (cosine, norm ratio),
+  and how much of the clip's state lies in the span the map was fitted on.
+- **Controls.**
+  - The J routes, now added at the one placeholder position.
+  - act→act with shuffled pairs.
+  - The mean activation patched in, which carries no information.
+  - **Oracle:** Qwen's own activation of the true class name, which is the ceiling of this readout.
+
+Predictions, written before running:
+
+1. act→act beats the J-vector push at some layer, best in the middle (8–14), where Qwen still has layers left to work
+   with the state.
+2. Survival is modest: held-out cosine with Qwen's true activation around 0.3–0.5. The norm ratio is below 1 (ridge
+   shrinks), so the signal is weak and is no longer amplified to hide that.
+3. The oracle lands near the top at every layer, which shows the readout works.
+4. Shuffled maps and the mean activation sit near chance.
+
+```
+python3.13 audit.py
+```
+
 ## Stage 4: send something through and look, listen, read — `perceive.py`
 
 ```

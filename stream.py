@@ -191,7 +191,8 @@ def main():
     for u in U:
         C = a.lam * C + (1 - a.lam) * u
         ctx.append(C.copy())
-    print(f"\n[stream] {len(times)} moments every {a.hop} s; Qwen's nearest words per scale, the slow context,"
+    print(f"\n[stream] {len(times)} moments every {a.hop} s; NEAREST QWEN WORD-VECTORS (a numpy geometry check - "
+          "Qwen is not run here) per scale and for the slow context (kept outside Qwen),"
           f" and the AST's own top label (window {scales[len(scales) // 2]} s)")
     head = "  t(s) " + "".join(f" | {f'{W} s':26s}" for W in scales) + f" | {'context':26s} | AST says"
     print(head)

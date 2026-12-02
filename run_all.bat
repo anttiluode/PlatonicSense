@@ -9,3 +9,4 @@ python3.13 perceive.py --word bell --path LAL --dream
 python3.13 listen.py --gen
 python3.13 tci.py
 python3.13 stream.py --esc church_bells
+python3.13 audit.py
