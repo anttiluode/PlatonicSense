@@ -1,0 +1,912 @@
+{
+  "ast_layer": 12,
+  "perms": 20,
+  "A": {
+    "L0": {
+      "pairs": {
+        "cow/engine": {
+          "sound": 0.65625,
+          "frac_right": 0.9,
+          "p": 0.047619047619047616,
+          "oracle": 3.0,
+          "within_kind": false
+        },
+        "dog/rain": {
+          "sound": 0.08124999701976776,
+          "frac_right": 0.6,
+          "p": 0.2857142857142857,
+          "oracle": 3.46875,
+          "within_kind": false
+        },
+        "rooster/helicopter": {
+          "sound": 0.925000011920929,
+          "frac_right": 1.0,
+          "p": 0.047619047619047616,
+          "oracle": 1.90625,
+          "within_kind": false
+        },
+        "cat/train": {
+          "sound": 0.265625,
+          "frac_right": 0.9,
+          "p": 0.047619047619047616,
+          "oracle": 2.65625,
+          "within_kind": false
+        },
+        "church_bells/sea_waves": {
+          "sound": 0.4124999940395355,
+          "frac_right": 0.7,
+          "p": 0.19047619047619047,
+          "oracle": 1.9375,
+          "within_kind": false
+        },
+        "crying_baby/chainsaw": {
+          "sound": -0.109375,
+          "frac_right": 0.3,
+          "p": 0.7619047619047619,
+          "oracle": 1.21875,
+          "within_kind": false
+        },
+        "sheep/airplane": {
+          "sound": 0.8531249761581421,
+          "frac_right": 1.0,
+          "p": 0.047619047619047616,
+          "oracle": 3.28125,
+          "within_kind": false
+        },
+        "cow/sheep": {
+          "sound": 0.6343749761581421,
+          "frac_right": 1.0,
+          "p": 0.047619047619047616,
+          "oracle": 4.625,
+          "within_kind": true
+        },
+        "dog/cat": {
+          "sound": 0.24375000596046448,
+          "frac_right": 0.9,
+          "p": 0.047619047619047616,
+          "oracle": 3.46875,
+          "within_kind": true
+        },
+        "engine/vacuum_cleaner": {
+          "sound": -0.03750000149011612,
+          "frac_right": 0.4,
+          "p": 0.8095238095238095,
+          "oracle": 3.375,
+          "within_kind": true
+        },
+        "rain/sea_waves": {
+          "sound": -0.015625,
+          "frac_right": 0.4,
+          "p": 0.5238095238095238,
+          "oracle": 1.53125,
+          "within_kind": true
+        }
+      },
+      "all": {
+        "sound": 0.3553977310657501,
+        "p": 0.047619047619047616,
+        "sound_cross": 0.44062499701976776,
+        "oracle_median": 3.0,
+        "pairs_at_floor": 6
+      }
+    },
+    "L2": {
+      "pairs": {
+        "cow/engine": {
+          "sound": 0.8218749761581421,
+          "frac_right": 1.0,
+          "p": 0.047619047619047616,
+          "oracle": 3.90625,
+          "within_kind": false
+        },
+        "dog/rain": {
+          "sound": -0.04374999925494194,
+          "frac_right": 0.4,
+          "p": 0.6666666666666666,
+          "oracle": 3.0625,
+          "within_kind": false
+        },
+        "rooster/helicopter": {
+          "sound": 0.824999988079071,
+          "frac_right": 1.0,
+          "p": 0.047619047619047616,
+          "oracle": 2.28125,
+          "within_kind": false
+        },
+        "cat/train": {
+          "sound": 0.12187500298023224,
+          "frac_right": 0.8,
+          "p": 0.14285714285714285,
+          "oracle": 4.6875,
+          "within_kind": false
+        },
+        "church_bells/sea_waves": {
+          "sound": -0.046875,
+          "frac_right": 0.3,
+          "p": 0.47619047619047616,
+          "oracle": 2.0625,
+          "within_kind": false
+        },
+        "crying_baby/chainsaw": {
+          "sound": -0.00937500037252903,
+          "frac_right": 0.4,
+          "p": 0.38095238095238093,
+          "oracle": 1.90625,
+          "within_kind": false
+        },
+        "sheep/airplane": {
+          "sound": 0.140625,
+          "frac_right": 0.5,
+          "p": 0.3333333333333333,
+          "oracle": 4.59375,
+          "within_kind": false
+        },
+        "cow/sheep": {
+          "sound": 0.06562499701976776,
+          "frac_right": 0.5,
+          "p": 0.42857142857142855,
+          "oracle": 3.96875,
+          "within_kind": true
+        },
+        "dog/cat": {
+          "sound": 0.15625,
+          "frac_right": 0.8,
+          "p": 0.047619047619047616,
+          "oracle": 4.46875,
+          "within_kind": true
+        },
+        "engine/vacuum_cleaner": {
+          "sound": 0.03750000149011612,
+          "frac_right": 0.4,
+          "p": 0.5714285714285714,
+          "oracle": 2.03125,
+          "within_kind": true
+        },
+        "rain/sea_waves": {
+          "sound": 0.06562499701976776,
+          "frac_right": 0.6,
+          "p": 0.19047619047619047,
+          "oracle": 1.75,
+          "within_kind": true
+        }
+      },
+      "all": {
+        "sound": 0.19403408467769623,
+        "p": 0.047619047619047616,
+        "sound_cross": 0.2584821382271392,
+        "oracle_median": 3.0625,
+        "pairs_at_floor": 3
+      }
+    },
+    "L4": {
+      "pairs": {
+        "cow/engine": {
+          "sound": 0.2593750059604645,
+          "frac_right": 1.0,
+          "p": 0.19047619047619047,
+          "oracle": 2.4375,
+          "within_kind": false
+        },
+        "dog/rain": {
+          "sound": 0.5874999761581421,
+          "frac_right": 0.9,
+          "p": 0.047619047619047616,
+          "oracle": 1.875,
+          "within_kind": false
+        },
+        "rooster/helicopter": {
+          "sound": 0.7718750238418579,
+          "frac_right": 1.0,
+          "p": 0.047619047619047616,
+          "oracle": 1.0,
+          "within_kind": false
+        },
+        "cat/train": {
+          "sound": 0.19687500596046448,
+          "frac_right": 1.0,
+          "p": 0.047619047619047616,
+          "oracle": 1.875,
+          "within_kind": false
+        },
+        "church_bells/sea_waves": {
+          "sound": 0.4781250059604645,
+          "frac_right": 0.6,
+          "p": 0.047619047619047616,
+          "oracle": 2.0625,
+          "within_kind": false
+        },
+        "crying_baby/chainsaw": {
+          "sound": 0.06562499701976776,
+          "frac_right": 0.8,
+          "p": 0.23809523809523808,
+          "oracle": 1.59375,
+          "within_kind": false
+        },
+        "sheep/airplane": {
+          "sound": 0.26875001192092896,
+          "frac_right": 0.9,
+          "p": 0.09523809523809523,
+          "oracle": 3.90625,
+          "within_kind": false
+        },
+        "cow/sheep": {
+          "sound": 0.05624999850988388,
+          "frac_right": 0.8,
+          "p": 0.23809523809523808,
+          "oracle": 3.3125,
+          "within_kind": true
+        },
+        "dog/cat": {
+          "sound": 0.03125,
+          "frac_right": 0.6,
+          "p": 0.3333333333333333,
+          "oracle": 2.5,
+          "within_kind": true
+        },
+        "engine/vacuum_cleaner": {
+          "sound": 0.09062500298023224,
+          "frac_right": 0.6,
+          "p": 0.19047619047619047,
+          "oracle": 2.34375,
+          "within_kind": true
+        },
+        "rain/sea_waves": {
+          "sound": 0.08437500149011612,
+          "frac_right": 0.8,
+          "p": 0.14285714285714285,
+          "oracle": 1.375,
+          "within_kind": true
+        }
+      },
+      "all": {
+        "sound": 0.26278406381607056,
+        "p": 0.047619047619047616,
+        "sound_cross": 0.3754464324031557,
+        "oracle_median": 2.0625,
+        "pairs_at_floor": 4
+      }
+    },
+    "L6": {
+      "pairs": {
+        "cow/engine": {
+          "sound": 0.2874999940395355,
+          "frac_right": 1.0,
+          "p": 0.047619047619047616,
+          "oracle": 1.34375,
+          "within_kind": false
+        },
+        "dog/rain": {
+          "sound": 0.37812501192092896,
+          "frac_right": 1.0,
+          "p": 0.047619047619047616,
+          "oracle": 1.53125,
+          "within_kind": false
+        },
+        "rooster/helicopter": {
+          "sound": 0.5718749761581421,
+          "frac_right": 1.0,
+          "p": 0.047619047619047616,
+          "oracle": 1.75,
+          "within_kind": false
+        },
+        "cat/train": {
+          "sound": 0.09375,
+          "frac_right": 0.9,
+          "p": 0.38095238095238093,
+          "oracle": 1.9375,
+          "within_kind": false
+        },
+        "church_bells/sea_waves": {
+          "sound": 0.11874999850988388,
+          "frac_right": 0.5,
+          "p": 0.09523809523809523,
+          "oracle": 1.3125,
+          "within_kind": false
+        },
+        "crying_baby/chainsaw": {
+          "sound": 0.03437500074505806,
+          "frac_right": 0.4,
+          "p": 0.42857142857142855,
+          "oracle": 0.8125,
+          "within_kind": false
+        },
+        "sheep/airplane": {
+          "sound": 0.48750001192092896,
+          "frac_right": 1.0,
+          "p": 0.047619047619047616,
+          "oracle": 2.1875,
+          "within_kind": false
+        },
+        "cow/sheep": {
+          "sound": 0.05000000074505806,
+          "frac_right": 0.7,
+          "p": 0.2857142857142857,
+          "oracle": 1.34375,
+          "within_kind": true
+        },
+        "dog/cat": {
+          "sound": 0.046875,
+          "frac_right": 0.8,
+          "p": 0.09523809523809523,
+          "oracle": 1.0,
+          "within_kind": true
+        },
+        "engine/vacuum_cleaner": {
+          "sound": -0.05624999850988388,
+          "frac_right": 0.4,
+          "p": 0.7619047619047619,
+          "oracle": 1.78125,
+          "within_kind": true
+        },
+        "rain/sea_waves": {
+          "sound": 0.03750000149011612,
+          "frac_right": 0.6,
+          "p": 0.2857142857142857,
+          "oracle": 1.625,
+          "within_kind": true
+        }
+      },
+      "all": {
+        "sound": 0.1863636076450348,
+        "p": 0.047619047619047616,
+        "sound_cross": 0.2816964276134968,
+        "oracle_median": 1.53125,
+        "pairs_at_floor": 4
+      }
+    },
+    "L8": {
+      "pairs": {
+        "cow/engine": {
+          "sound": 0.203125,
+          "frac_right": 1.0,
+          "p": 0.09523809523809523,
+          "oracle": 0.71875,
+          "within_kind": false
+        },
+        "dog/rain": {
+          "sound": 0.03125,
+          "frac_right": 0.6,
+          "p": 0.09523809523809523,
+          "oracle": 1.21875,
+          "within_kind": false
+        },
+        "rooster/helicopter": {
+          "sound": 0.3812499940395355,
+          "frac_right": 1.0,
+          "p": 0.047619047619047616,
+          "oracle": 0.75,
+          "within_kind": false
+        },
+        "cat/train": {
+          "sound": 0.046875,
+          "frac_right": 0.7,
+          "p": 0.19047619047619047,
+          "oracle": 1.28125,
+          "within_kind": false
+        },
+        "church_bells/sea_waves": {
+          "sound": 0.046875,
+          "frac_right": 0.6,
+          "p": 0.09523809523809523,
+          "oracle": 0.8125,
+          "within_kind": false
+        },
+        "crying_baby/chainsaw": {
+          "sound": 0.0031250000465661287,
+          "frac_right": 0.3,
+          "p": 0.6190476190476191,
+          "oracle": 0.5625,
+          "within_kind": false
+        },
+        "sheep/airplane": {
+          "sound": 0.24687500298023224,
+          "frac_right": 0.9,
+          "p": 0.047619047619047616,
+          "oracle": 1.65625,
+          "within_kind": false
+        },
+        "cow/sheep": {
+          "sound": 0.05312500149011612,
+          "frac_right": 0.6,
+          "p": 0.3333333333333333,
+          "oracle": 1.34375,
+          "within_kind": true
+        },
+        "dog/cat": {
+          "sound": -0.012500000186264515,
+          "frac_right": 0.3,
+          "p": 0.7619047619047619,
+          "oracle": 1.0,
+          "within_kind": true
+        },
+        "engine/vacuum_cleaner": {
+          "sound": -0.046875,
+          "frac_right": 0.4,
+          "p": 0.8095238095238095,
+          "oracle": 1.09375,
+          "within_kind": true
+        },
+        "rain/sea_waves": {
+          "sound": 0.015625,
+          "frac_right": 0.4,
+          "p": 0.47619047619047616,
+          "oracle": 1.0,
+          "within_kind": true
+        }
+      },
+      "all": {
+        "sound": 0.08806817978620529,
+        "p": 0.047619047619047616,
+        "sound_cross": 0.13705357100947627,
+        "oracle_median": 1.0,
+        "pairs_at_floor": 2
+      }
+    },
+    "L14": {
+      "pairs": {
+        "cow/engine": {
+          "sound": 0.0625,
+          "frac_right": 0.9,
+          "p": 0.09523809523809523,
+          "oracle": 0.40625,
+          "within_kind": false
+        },
+        "dog/rain": {
+          "sound": 0.07187499850988388,
+          "frac_right": 0.9,
+          "p": 0.047619047619047616,
+          "oracle": 0.25,
+          "within_kind": false
+        },
+        "rooster/helicopter": {
+          "sound": 0.09375,
+          "frac_right": 0.9,
+          "p": 0.047619047619047616,
+          "oracle": 0.21875,
+          "within_kind": false
+        },
+        "cat/train": {
+          "sound": 0.04062499850988388,
+          "frac_right": 0.7,
+          "p": 0.14285714285714285,
+          "oracle": 0.1875,
+          "within_kind": false
+        },
+        "church_bells/sea_waves": {
+          "sound": -0.015625,
+          "frac_right": 0.2,
+          "p": 0.8095238095238095,
+          "oracle": 0.15625,
+          "within_kind": false
+        },
+        "crying_baby/chainsaw": {
+          "sound": -0.00937500037252903,
+          "frac_right": 0.3,
+          "p": 0.6666666666666666,
+          "oracle": 0.15625,
+          "within_kind": false
+        },
+        "sheep/airplane": {
+          "sound": 0.05624999850988388,
+          "frac_right": 0.7,
+          "p": 0.14285714285714285,
+          "oracle": 0.25,
+          "within_kind": false
+        },
+        "cow/sheep": {
+          "sound": 0.012500000186264515,
+          "frac_right": 0.5,
+          "p": 0.42857142857142855,
+          "oracle": 0.21875,
+          "within_kind": true
+        },
+        "dog/cat": {
+          "sound": 0.015625,
+          "frac_right": 0.6,
+          "p": 0.2857142857142857,
+          "oracle": 0.15625,
+          "within_kind": true
+        },
+        "engine/vacuum_cleaner": {
+          "sound": 0.0031250000465661287,
+          "frac_right": 0.4,
+          "p": 0.47619047619047616,
+          "oracle": 0.125,
+          "within_kind": true
+        },
+        "rain/sea_waves": {
+          "sound": 0.015625,
+          "frac_right": 0.5,
+          "p": 0.3333333333333333,
+          "oracle": 0.25,
+          "within_kind": true
+        }
+      },
+      "all": {
+        "sound": 0.031534090638160706,
+        "p": 0.047619047619047616,
+        "sound_cross": 0.04285714216530323,
+        "oracle_median": 0.21875,
+        "pairs_at_floor": 2
+      }
+    }
+  },
+  "B": {
+    "silence": {
+      "pairs": {
+        "cow/engine": {
+          "effect": -0.1953125,
+          "frac_positive": 0.0,
+          "p": 0.9523809523809523,
+          "oracle": 0.0703125,
+          "text": 0.0390625
+        },
+        "dog/rain": {
+          "effect": -0.20546875,
+          "frac_positive": 0.0,
+          "p": 0.9047619047619048,
+          "oracle": 0.078125,
+          "text": 0.0703125
+        },
+        "rooster/helicopter": {
+          "effect": -0.17890625,
+          "frac_positive": 0.0,
+          "p": 0.7142857142857143,
+          "oracle": 0.1328125,
+          "text": -0.0234375
+        },
+        "cat/train": {
+          "effect": -0.19921875,
+          "frac_positive": 0.0,
+          "p": 0.8571428571428571,
+          "oracle": 0.1328125,
+          "text": -0.0546875
+        },
+        "church_bells/sea_waves": {
+          "effect": -0.23359375,
+          "frac_positive": 0.0,
+          "p": 0.9523809523809523,
+          "oracle": 0.046875,
+          "text": -0.03125
+        },
+        "crying_baby/chainsaw": {
+          "effect": -0.184375,
+          "frac_positive": 0.0,
+          "p": 0.6666666666666666,
+          "oracle": 0.0546875,
+          "text": 0.09375
+        },
+        "sheep/airplane": {
+          "effect": -0.20078125,
+          "frac_positive": 0.0,
+          "p": 0.9047619047619048,
+          "oracle": 0.0703125,
+          "text": 0.0625
+        }
+      },
+      "all": {
+        "effect": -0.19966517857142854,
+        "p": 1.0,
+        "null_mean": -0.1226450892857143,
+        "null_max": -0.07008928571428572,
+        "oracle": 0.08370535714285714,
+        "text": 0.022321428571428572
+      }
+    },
+    "empty": {
+      "pairs": {
+        "cow/engine": {
+          "effect": -0.02734375,
+          "frac_positive": 0.0,
+          "p": 0.5714285714285714,
+          "oracle": -0.0,
+          "text": 0.09375
+        },
+        "dog/rain": {
+          "effect": -0.01953125,
+          "frac_positive": 0.1,
+          "p": 0.47619047619047616,
+          "oracle": -0.0078125,
+          "text": -0.0234375
+        },
+        "rooster/helicopter": {
+          "effect": -0.021875,
+          "frac_positive": 0.2,
+          "p": 0.6666666666666666,
+          "oracle": -0.0859375,
+          "text": -0.1015625
+        },
+        "cat/train": {
+          "effect": -0.02109375,
+          "frac_positive": 0.0,
+          "p": 0.42857142857142855,
+          "oracle": -0.046875,
+          "text": -0.09375
+        },
+        "church_bells/sea_waves": {
+          "effect": -0.034375,
+          "frac_positive": 0.0,
+          "p": 0.6666666666666666,
+          "oracle": -0.0234375,
+          "text": -0.1015625
+        },
+        "crying_baby/chainsaw": {
+          "effect": -0.015625,
+          "frac_positive": 0.2,
+          "p": 0.3333333333333333,
+          "oracle": 0.046875,
+          "text": 0.046875
+        },
+        "sheep/airplane": {
+          "effect": -0.02109375,
+          "frac_positive": 0.1,
+          "p": 0.19047619047619047,
+          "oracle": -0.0859375,
+          "text": 0.078125
+        }
+      },
+      "all": {
+        "effect": -0.022991071428571427,
+        "p": 0.23809523809523808,
+        "null_mean": -0.027784598214285715,
+        "null_max": -0.013504464285714288,
+        "oracle": -0.029017857142857144,
+        "text": -0.014508928571428572
+      }
+    }
+  },
+  "C": {
+    "L4": {
+      "short or long": {
+        "duration": {
+          "mean": 0.4100624918937683,
+          "frac_positive": 0.87,
+          "null_min": -0.4020625054836273,
+          "null_max": 0.4429999887943268,
+          "p": 0.09523809523809523
+        },
+        "energy": {
+          "mean": 0.050562500953674316,
+          "frac_positive": 0.628,
+          "null_min": -0.06106249988079071,
+          "null_max": 0.06224999949336052,
+          "p": 0.14285714285714285
+        },
+        "cut": {
+          "mean": 0.23350000381469727,
+          "frac_positive": 0.756,
+          "null_min": -0.24424999952316284,
+          "null_max": 0.257874995470047,
+          "p": 0.09523809523809523
+        }
+      },
+      "quiet or loud": {
+        "duration": {
+          "mean": -0.2548750042915344,
+          "frac_positive": 0.396,
+          "null_min": -2.953906297683716,
+          "null_max": 3.635312557220459,
+          "p": 0.5238095238095238
+        },
+        "energy": {
+          "mean": 0.34168750047683716,
+          "frac_positive": 0.802,
+          "null_min": -0.3153125047683716,
+          "null_max": 0.265625,
+          "p": 0.047619047619047616
+        },
+        "cut": {
+          "mean": -0.11150000244379044,
+          "frac_positive": 0.452,
+          "null_min": -2.850562572479248,
+          "null_max": 2.4302499294281006,
+          "p": 0.47619047619047616
+        }
+      }
+    },
+    "L8": {
+      "short or long": {
+        "duration": {
+          "mean": 0.24262499809265137,
+          "frac_positive": 0.898,
+          "null_min": -0.25962498784065247,
+          "null_max": 0.281437486410141,
+          "p": 0.09523809523809523
+        },
+        "energy": {
+          "mean": 0.03112499974668026,
+          "frac_positive": 0.586,
+          "null_min": -0.03318750113248825,
+          "null_max": 0.03487500175833702,
+          "p": 0.09523809523809523
+        },
+        "cut": {
+          "mean": 0.15575000643730164,
+          "frac_positive": 0.782,
+          "null_min": -0.13587500154972076,
+          "null_max": 0.11649999767541885,
+          "p": 0.047619047619047616
+        }
+      },
+      "quiet or loud": {
+        "duration": {
+          "mean": 0.19831250607967377,
+          "frac_positive": 0.602,
+          "null_min": -2.043968677520752,
+          "null_max": 2.780625104904175,
+          "p": 0.42857142857142855
+        },
+        "energy": {
+          "mean": 0.29762500524520874,
+          "frac_positive": 0.874,
+          "null_min": -0.17781250178813934,
+          "null_max": 0.2410312443971634,
+          "p": 0.047619047619047616
+        },
+        "cut": {
+          "mean": 0.12062499672174454,
+          "frac_positive": 0.568,
+          "null_min": -2.004812479019165,
+          "null_max": 1.233875036239624,
+          "p": 0.42857142857142855
+        }
+      }
+    }
+  },
+  "D": {
+    "L4": {
+      "span_share": {
+        "long-short": 0.07532285902572486,
+        "lasted": 0.018086999400586817,
+        "loud-quiet": 0.06917471554630762,
+        "burst-steady": 0.999999999999996,
+        "happy-sad": 0.07480200196833231
+      },
+      "cosines": {
+        "long-short~loud-quiet": 0.12647261581078145,
+        "lasted~long-short": 0.03380752689789008,
+        "lasted~loud-quiet": 0.06424801491355132,
+        "burst-steady~long-short": -0.020419140962194687,
+        "burst-steady~lasted": -0.0220062481529117,
+        "burst-steady~loud-quiet": 0.05436145862481862,
+        "burst-steady~happy-sad": 0.005537108339973114,
+        "happy-sad~long-short": 0.036444801181358774,
+        "happy-sad~lasted": -0.003406992979646764,
+        "happy-sad~loud-quiet": -0.0009348243192783796
+      },
+      "changes": {
+        "duration (original - cut)": {
+          "long-short": {
+            "cos": -0.0012789783079481306,
+            "p": 0.5238095238095238,
+            "null_max": 0.05123483045215083
+          },
+          "lasted": {
+            "cos": 0.017661886602386826,
+            "p": 0.09523809523809523,
+            "null_max": 0.022148620942386243
+          },
+          "loud-quiet": {
+            "cos": -0.009913121583518392,
+            "p": 0.6190476190476191,
+            "null_max": 0.06534705586921385
+          },
+          "burst-steady": {
+            "cos": -0.2320012599386572,
+            "p": 0.9523809523809523,
+            "null_max": 0.27828493604359855
+          },
+          "happy-sad": {
+            "cos": -0.02497393609444655,
+            "p": 0.7619047619047619,
+            "null_max": 0.04518449517592615
+          }
+        },
+        "loudness (original - quiet)": {
+          "long-short": {
+            "cos": 0.028219130532317428,
+            "p": 0.14285714285714285,
+            "null_max": 0.04017032925973198
+          },
+          "lasted": {
+            "cos": -0.006377225077171267,
+            "p": 0.6190476190476191,
+            "null_max": 0.03378674417013949
+          },
+          "loud-quiet": {
+            "cos": 0.01652997028255042,
+            "p": 0.23809523809523808,
+            "null_max": 0.043304443153091364
+          },
+          "burst-steady": {
+            "cos": -0.14566960540126253,
+            "p": 0.9047619047619048,
+            "null_max": 0.27389281060236065
+          },
+          "happy-sad": {
+            "cos": -0.0036241685803732023,
+            "p": 0.5238095238095238,
+            "null_max": 0.060185187871342576
+          }
+        }
+      }
+    },
+    "L8": {
+      "span_share": {
+        "long-short": 0.08397500535391451,
+        "lasted": 0.038530640894854536,
+        "loud-quiet": 0.10457185333791905,
+        "burst-steady": 0.9999999999999984,
+        "happy-sad": 0.09000200045642258
+      },
+      "cosines": {
+        "long-short~loud-quiet": 0.1446604566750237,
+        "lasted~long-short": 0.17778255948288493,
+        "lasted~loud-quiet": 0.17246147684104696,
+        "burst-steady~long-short": -0.08116192968280399,
+        "burst-steady~lasted": -0.042039405407052956,
+        "burst-steady~loud-quiet": 0.02739478837128838,
+        "burst-steady~happy-sad": 0.012823531207261346,
+        "happy-sad~long-short": -0.022179888309810384,
+        "happy-sad~lasted": -0.01483109662495167,
+        "happy-sad~loud-quiet": 0.013750224683334259
+      },
+      "changes": {
+        "duration (original - cut)": {
+          "long-short": {
+            "cos": 0.008911967935278245,
+            "p": 0.2857142857142857,
+            "null_max": 0.06824976955254262
+          },
+          "lasted": {
+            "cos": 0.0249177340497216,
+            "p": 0.2857142857142857,
+            "null_max": 0.03755205229422448
+          },
+          "loud-quiet": {
+            "cos": -0.020099125785484204,
+            "p": 0.5714285714285714,
+            "null_max": 0.03400594469310742
+          },
+          "burst-steady": {
+            "cos": -0.2141208207773632,
+            "p": 0.9047619047619048,
+            "null_max": 0.3170239948763152
+          },
+          "happy-sad": {
+            "cos": 0.001485945417640337,
+            "p": 0.47619047619047616,
+            "null_max": 0.03992325265110796
+          }
+        },
+        "loudness (original - quiet)": {
+          "long-short": {
+            "cos": 0.04856466228396924,
+            "p": 0.09523809523809523,
+            "null_max": 0.053288783011468
+          },
+          "lasted": {
+            "cos": 0.0015990889502264893,
+            "p": 0.47619047619047616,
+            "null_max": 0.030458041145256555
+          },
+          "loud-quiet": {
+            "cos": 0.04547238480924204,
+            "p": 0.047619047619047616,
+            "null_max": 0.023344477264942497
+          },
+          "burst-steady": {
+            "cos": -0.16999137150058308,
+            "p": 0.9523809523809523,
+            "null_max": 0.27166902354560984
+          },
+          "happy-sad": {
+            "cos": 0.001784954159983511,
+            "p": 0.38095238095238093,
+            "null_max": 0.04670611683693237
+          }
+        }
+      }
+    }
+  }
+}
