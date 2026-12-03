@@ -1166,7 +1166,7 @@ At 0.8 against 1.6 s, Qwen reads neither the clock nor the count from a row of s
 | entering at | sound, all 11 pairs | cross-kind | within-kind | oracle median (min) | pairs at p 0.048 |
 |---|---|---|---|---|---|
 | Qwen L8 (Stage 11, reproduced exactly) | +0.088 | +0.137 | +0.002 | 1.00 (0.56) | 2 |
-| **Qwen L4** | **+0.263** (p 0.048) | **+0.375** | +0.066 | **2.06** (1.00) | **5** |
+| **Qwen L4** | **+0.263** (p 0.048) | **+0.375** | +0.066 | **2.06** (1.00) | **4** (dog/rain, rooster/helicopter, cat/train, church bells/sea waves) |
 
 Entering before Qwen's early layers, where it builds "first this, then that", doubles the oracle and triples the
 sound. Rooster/helicopter reaches +0.77 (10/10 right), dog/rain +0.59 (9/10). Within-kind pairs lean the right way
@@ -1199,6 +1199,46 @@ How the predictions did:
 Next, from this: run the order and duration tests entering at L4; and give silence its own place in the design
 (a bridged silence is a *quiet* signal, not an absence). `--perms 100` is still owed.
 
+## Stage 13: entering early, and time between events (`gaptime.py`)
+
+*3 December 2026, late morning.* Neon's and Sol's next steps after Stage 12, in one run.
+
+- **A. Entry sweep.** The order test entering Qwen at L0, L2, L4, L6, L8 and L14. L4 tripled L8; where is the peak?
+- **B. Time between events (Neon).** Two different sounds with 1, 3 or 5 slots between them, nine placeholders always,
+  entering at L4: *"Were the two sounds close together in time or far apart?"*. The gap is filled with bridged
+  near-silence, which Stage 12 showed crosses as a signal, or left as empty placeholders, where only token distance can
+  tell. Ceilings: Qwen's own activations for the two classes and for *silence*, and the words written in.
+  This is the silence of PresentMoment and WidePresent made concrete. A gap filled with silence is evidence that
+  nothing happened; an empty slot is no evidence at all. Sol's three states: sound, active silence, organ
+  disconnected.
+- **C. Duration entering early.** Stage 10's four versions plus a true hard cut (the sound stops 1 s after onset, the
+  clip keeps its length), one averaged token, entering at L4 and L8.
+- **D. Which "duration" does Qwen have? (Neon, Sol)** Qwen's own directions: the words *long − short*; whole sentences
+  (*"The sound lasted for a long time."* against *"…was over in a moment."*, last token); *loud − quiet*;
+  **burst − steady**, the mean class-name activation of impulsive ESC classes minus sustained ones (Neon's texture
+  proxy: a knock is short, rain is long); and *happy − sad*. For each one:
+  - how much of it the bridge can reach at all, i.e. its share inside the span of the 46 class names (burst − steady
+    lies inside by construction);
+  - its cosines with the others;
+  - the bridged sound changes along it (original − hard cut, original − quiet), against shuffled bridges.
+
+### Predictions, written before any run
+
+1. **A:** the order reading peaks at L2–L4. L14 is the lowest; L0 is below L4.
+2. **B:** a longer bridged-silence gap reads as *farther apart* (p ≤ 0.05). Empty gaps do less. The written words do it
+   clearly.
+3. **C:** entering at L4, the hard cut moves *short* (p ≤ 0.05) and the duration effect is larger than at L8. Energy
+   still drives *quiet* at both layers.
+4. **D:** *long − short* lies mostly outside the class-name span (share below 0.3), and its cosine with *lasted* is low
+   (below 0.3), because Qwen's *long* is mostly spatial. The bridged duration change points along *burst − steady* more
+   than along either duration direction: duration crosses through the kind of sound.
+
+```
+python3.13 gaptime.py
+```
+
+About 30–40 minutes; `--skip A` saves about a third.
+
 ## Run (Windows, RTX 3060)
 
 Clone this repo next to `PlatonicDreamProjector`, whose `runs\qwen17\jspace.npz` holds Qwen's J. Then:
@@ -1218,6 +1258,7 @@ python3.13 workspace.py    REM computes and caches Qwen's J at layer 8 the first
 python3.13 quietshort.py
 python3.13 sequence.py
 python3.13 slotclock.py
+python3.13 gaptime.py
 ```
 
 or `run_all.bat`. Your own photos or sounds can replace the datasets: `--images D:\THINGS`, `--audio D:\sounds`
@@ -1240,6 +1281,8 @@ placed correctly, order reading/salience and slopes have the right signs, the sl
 patched positions and what comes after, and `sequence.py` runs end to end on a tiny AST and a tiny Qwen3.
 `python tests/test_slotclock.py`: time windows, cuts and the 2 × 2 main effects on planted numbers, then an end-to-end
 run on the same tiny models.
+`python tests/test_gaptime.py`: gap layouts, hard cuts and span shares on planted numbers, then an end-to-end run on
+the same tiny models.
 `python tests/test_tci.py`: the phase vocoder keeps pitch (439 Hz) while scaling length by √3 either way, and the
 cross-context machinery recovers planted moving-average windows (0.1/0.3/0.8 s → 0.10/0.23/0.55 s). The simple 0.75
 threshold under-reads long windows by about a third. The paper uses a parametric fit, and the windows here should be
