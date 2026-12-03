@@ -1472,6 +1472,71 @@ python3.13 ablate.py
 
 About 20–40 minutes; it reuses the J of Stages 9 and 14 (L8, L14, L18).
 
+### Stage 15 result (3 December 2026; 8 animal/machine pairs, 20 shuffled bridges, 5 draws per random control)
+
+**The property crosses almost as well as a word, and it does not travel through the sound's name.** Animal sounds make
+Qwen say *alive*, machine sounds *not alive*, at 85% of the separation the written words give. Swapping or removing the
+class words' directions in the J-lens breaks the *naming* (down to 12% of intact) and leaves *alive* untouched (92–100%).
+
+**Intact** (separation = animal clips' margin minus the other's, nats; one bridge per pair, without both classes):
+
+| | *alive?* (yes − no) | name (animal − other) |
+|---|---|---|
+| sound | **+1.79** (p 0.048; AUC 0.94–1.00 in every pair; 6 of 8 pairs at the floor) | +3.32 (p 0.048) |
+| words written in | +2.11 | +16.3 |
+
+The sound's *alive* separation is 85% of the word's. Its name separation is 20% of the word's. Nothing in the prompt
+named either thing. This is the strongest single result of the project so far: a sound made Qwen reason about a
+property of its source, nearly as well as reading the source's name.
+
+**Interventions** (retention = separation after / intact; random controls are the mean of 5 draws):
+
+| intervention | sound *alive* | sound name | words *alive* | words name |
+|---|---|---|---|---|
+| ablate the pair's 2 directions, every layer L6–L20 | 1.02 | **0.34** | 0.90 | 0.66 |
+| … over the slot and every later position | 1.61 * | **0.27** | 1.57 * | 1.07 * |
+| random 2 words, L6–L20 | 1.02 | 1.00 | 0.99 | 1.01 |
+| ablate the top 16 at the slot, L6–L20 | 0.92 | 0.94 | 0.93 | 0.88 |
+| random 16 words, L6–L20 | 0.95 | 0.89 | 0.91 | 0.98 |
+| **swap** animal ↔ machine, L8 only | 0.97 | 0.46 | **0.62** | 0.54 |
+| **swap**, L18 slot and after | 0.98 | **0.12** | 0.96 | 0.47 |
+| **swap**, L6–L20 | 0.95 | 0.30 | 0.81 | 0.52 |
+| **swap**, L6–L20 slot and after | 0.92 | 0.24 | 0.79 | 0.50 |
+| random swap, any layer set | 0.97–1.01 | 0.97–0.99 | 0.96–1.02 | 0.99–1.01 |
+
+\* Removing any two J-directions over the question and answer positions inflates every margin; the random-2 control
+does it too (1.43–1.91), so those rows say nothing about the concept.
+
+What it shows:
+
+- **The naming runs through the class words' directions.** Swapping *cow* ↔ *engine* in the J-lens cuts the sound's
+  name separation to 12–46%; random swaps leave it at 97–99%. This was expected: J-lens directions are built to move
+  the next word.
+- **The property does not.** No intervention moves the sound's *alive* separation beyond its random control. The
+  animal-ness of the sound reaches the answer by some route other than *cow*'s workspace direction.
+- **For written words, partly the same.** At L8 the swap cuts the words' *alive* to 62%, but from L14 on it does
+  nothing (0.96–1.03): by then Qwen holds *alive* elsewhere for its own words too. So the single-direction swap is a
+  weak tool for a property at this size, and the sound and the word differ at one place only: at L8 the word's
+  property still runs partly through its name, and the sound's does not (0.97).
+
+This fits everything since MustDoCombos: the **kind** crosses (animal, machine) and the **member** less (*cow*). The
+sound carries "animal" in directions that are not *cow*. The spider→ant test swapped one animal for another, where the
+property (legs) belongs to the member. Here the property belongs to the kind, and we swapped members.
+
+How the predictions did:
+
+1. **Holds.** *alive* crosses strongly (p 0.048), and so does the name.
+2. **Half holds.** Naming is fragile (34% after ablating the pair at L6–L20) and the property is not (102%). Random
+   controls stay above 0.8. But ablating the top 16 did *not* do more to either (0.92, 0.94).
+3. **Holds for naming only.** Every layer beats one layer (34% against 69–75%), and slot-and-after is what drives the
+   L18 swap down to 12%. The property does not move under any of them.
+4. **Fails.** The swap did not redirect the property (92–100% retained). There was no spider→ant result for *alive*.
+5. **Mixed.** The written word's *alive* moves at L8 where the sound's does not. The sound's name is more fragile than
+   the word's (12–46% against 47–64%).
+
+**Next:** swap the **kind**, not the member. Use the J-lens direction of *animal* against *machine* (or the mean of the
+animal class words against the machine ones), and test whether *alive* follows.
+
 ## Run (Windows, RTX 3060)
 
 Clone this repo next to `PlatonicDreamProjector`, whose `runs\qwen17\jspace.npz` holds Qwen's J. Then:
