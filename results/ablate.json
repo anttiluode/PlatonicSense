@@ -1,0 +1,4278 @@
+{
+  "ast_layer": 12,
+  "pairs": [
+    "cow/engine",
+    "dog/rain",
+    "rooster/helicopter",
+    "cat/train",
+    "crying_baby/chainsaw",
+    "sheep/airplane",
+    "pig/vacuum_cleaner",
+    "frog/washing_machine"
+  ],
+  "sets": {
+    "L8": [
+      8
+    ],
+    "L14": [
+      14
+    ],
+    "L18": [
+      18
+    ],
+    "L6-L20": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ]
+  },
+  "results": {
+    "cow/engine": {
+      "intact": {
+        "sound": {
+          "alive": 1.8250000476837158,
+          "name": 5.34375,
+          "alive_auc": 0.99,
+          "p_alive": 0.047619047619047616,
+          "p_name": 0.047619047619047616
+        },
+        "words": {
+          "alive": 1.875,
+          "name": 15.625,
+          "alive_auc": null
+        }
+      },
+      "ablate pair @ L8": {
+        "sound": {
+          "alive": 1.9249999523162842,
+          "name": 3.59375
+        },
+        "words": {
+          "alive": 1.875,
+          "name": 11.0625
+        }
+      },
+      "random 2 @ L8": {
+        "sound": {
+          "alive": 1.8737499952316283,
+          "name": 5.345000076293945
+        },
+        "words": {
+          "alive": 1.85,
+          "name": 15.425
+        }
+      },
+      "ablate top-16 @ L8": {
+        "sound": {
+          "alive": 1.9500000476837158,
+          "name": 5.418749809265137
+        },
+        "words": {
+          "alive": 2.0,
+          "name": 15.0
+        }
+      },
+      "random 16 @ L8": {
+        "sound": {
+          "alive": 1.8762500286102295,
+          "name": 5.071250057220459
+        },
+        "words": {
+          "alive": 1.875,
+          "name": 15.1125
+        }
+      },
+      "swap @ L8": {
+        "sound": {
+          "alive": 1.7812501192092896,
+          "name": 1.2000000476837158
+        },
+        "words": {
+          "alive": 1.3125,
+          "name": 3.3125
+        }
+      },
+      "random swap @ L8": {
+        "sound": {
+          "alive": 1.8700000047683716,
+          "name": 5.316250133514404
+        },
+        "words": {
+          "alive": 1.775,
+          "name": 15.2625
+        }
+      },
+      "ablate pair @ L8 +after": {
+        "sound": {
+          "alive": 2.09375,
+          "name": 3.6374998092651367
+        },
+        "words": {
+          "alive": 1.875,
+          "name": 11.125
+        }
+      },
+      "random 2 @ L8 +after": {
+        "sound": {
+          "alive": 1.8299999952316284,
+          "name": 5.433750152587891
+        },
+        "words": {
+          "alive": 1.775,
+          "name": 15.6125
+        }
+      },
+      "swap @ L8 +after": {
+        "sound": {
+          "alive": 1.8562500476837158,
+          "name": 1.1874998807907104
+        },
+        "words": {
+          "alive": 1.5625,
+          "name": 3.25
+        }
+      },
+      "random swap @ L8 +after": {
+        "sound": {
+          "alive": 1.797499990463257,
+          "name": 5.3487499237060545
+        },
+        "words": {
+          "alive": 1.775,
+          "name": 15.3
+        }
+      },
+      "ablate pair @ L14": {
+        "sound": {
+          "alive": 1.9812500476837158,
+          "name": 3.987499952316284
+        },
+        "words": {
+          "alive": 1.875,
+          "name": 12.1875
+        }
+      },
+      "random 2 @ L14": {
+        "sound": {
+          "alive": 1.8974999904632568,
+          "name": 5.392499923706055
+        },
+        "words": {
+          "alive": 1.8375,
+          "name": 15.475
+        }
+      },
+      "ablate top-16 @ L14": {
+        "sound": {
+          "alive": 1.9562499523162842,
+          "name": 5.049999713897705
+        },
+        "words": {
+          "alive": 1.8125,
+          "name": 14.875
+        }
+      },
+      "random 16 @ L14": {
+        "sound": {
+          "alive": 1.8887500047683716,
+          "name": 5.261250019073486
+        },
+        "words": {
+          "alive": 1.8875,
+          "name": 15.3375
+        }
+      },
+      "swap @ L14": {
+        "sound": {
+          "alive": 1.912500023841858,
+          "name": 2.6812500953674316
+        },
+        "words": {
+          "alive": 1.875,
+          "name": 6.25
+        }
+      },
+      "random swap @ L14": {
+        "sound": {
+          "alive": 1.8287500143051147,
+          "name": 5.288750076293946
+        },
+        "words": {
+          "alive": 1.85,
+          "name": 15.45
+        }
+      },
+      "ablate pair @ L14 +after": {
+        "sound": {
+          "alive": 3.90000057220459,
+          "name": 6.268750190734863
+        },
+        "words": {
+          "alive": 4.5,
+          "name": 14.125
+        }
+      },
+      "random 2 @ L14 +after": {
+        "sound": {
+          "alive": 3.3349998950958253,
+          "name": 7.125000095367431
+        },
+        "words": {
+          "alive": 3.7875,
+          "name": 17.775
+        }
+      },
+      "swap @ L14 +after": {
+        "sound": {
+          "alive": 1.9249999523162842,
+          "name": 2.674999952316284
+        },
+        "words": {
+          "alive": 1.9375,
+          "name": 5.5
+        }
+      },
+      "random swap @ L14 +after": {
+        "sound": {
+          "alive": 1.8625000238418579,
+          "name": 5.237500095367432
+        },
+        "words": {
+          "alive": 1.8125,
+          "name": 15.4125
+        }
+      },
+      "ablate pair @ L18": {
+        "sound": {
+          "alive": 1.875,
+          "name": 4.143749713897705
+        },
+        "words": {
+          "alive": 1.9375,
+          "name": 14.0
+        }
+      },
+      "random 2 @ L18": {
+        "sound": {
+          "alive": 1.8324999809265137,
+          "name": 5.416249847412109
+        },
+        "words": {
+          "alive": 1.8625,
+          "name": 15.35
+        }
+      },
+      "ablate top-16 @ L18": {
+        "sound": {
+          "alive": 1.8437498807907104,
+          "name": 5.324999809265137
+        },
+        "words": {
+          "alive": 1.875,
+          "name": 14.9375
+        }
+      },
+      "random 16 @ L18": {
+        "sound": {
+          "alive": 1.8437499761581422,
+          "name": 5.279999828338623
+        },
+        "words": {
+          "alive": 1.85,
+          "name": 15.175
+        }
+      },
+      "swap @ L18": {
+        "sound": {
+          "alive": 1.8187499046325684,
+          "name": 3.0374999046325684
+        },
+        "words": {
+          "alive": 1.875,
+          "name": 9.3125
+        }
+      },
+      "random swap @ L18": {
+        "sound": {
+          "alive": 1.827500009536743,
+          "name": 5.341249942779541
+        },
+        "words": {
+          "alive": 1.8375,
+          "name": 15.3625
+        }
+      },
+      "ablate pair @ L18 +after": {
+        "sound": {
+          "alive": 2.362499952316284,
+          "name": 5.25
+        },
+        "words": {
+          "alive": 2.25,
+          "name": 18.5
+        }
+      },
+      "random 2 @ L18 +after": {
+        "sound": {
+          "alive": 2.1875,
+          "name": 6.660000038146973
+        },
+        "words": {
+          "alive": 2.075,
+          "name": 18.1125
+        }
+      },
+      "swap @ L18 +after": {
+        "sound": {
+          "alive": 1.8499999046325684,
+          "name": 2.78125
+        },
+        "words": {
+          "alive": 2.0,
+          "name": 7.0
+        }
+      },
+      "random swap @ L18 +after": {
+        "sound": {
+          "alive": 1.861250066757202,
+          "name": 5.3537500381469725
+        },
+        "words": {
+          "alive": 1.825,
+          "name": 15.3875
+        }
+      },
+      "ablate pair @ L6-L20": {
+        "sound": {
+          "alive": 1.9312500953674316,
+          "name": 2.4124999046325684
+        },
+        "words": {
+          "alive": 1.75,
+          "name": 7.375
+        }
+      },
+      "random 2 @ L6-L20": {
+        "sound": {
+          "alive": 1.9162500143051147,
+          "name": 5.298750114440918
+        },
+        "words": {
+          "alive": 1.8375,
+          "name": 15.25
+        }
+      },
+      "ablate top-16 @ L6-L20": {
+        "sound": {
+          "alive": 2.0749998092651367,
+          "name": 4.893750190734863
+        },
+        "words": {
+          "alive": 1.875,
+          "name": 13.625
+        }
+      },
+      "random 16 @ L6-L20": {
+        "sound": {
+          "alive": 1.8399999856948852,
+          "name": 4.641249942779541
+        },
+        "words": {
+          "alive": 1.725,
+          "name": 14.7125
+        }
+      },
+      "swap @ L6-L20": {
+        "sound": {
+          "alive": 1.631250023841858,
+          "name": 2.268749952316284
+        },
+        "words": {
+          "alive": 1.5625,
+          "name": 4.875
+        }
+      },
+      "random swap @ L6-L20": {
+        "sound": {
+          "alive": 1.841249942779541,
+          "name": 5.311250019073486
+        },
+        "words": {
+          "alive": 1.8875,
+          "name": 15.325
+        }
+      },
+      "ablate pair @ L6-L20 +after": {
+        "sound": {
+          "alive": 3.7562499046325684,
+          "name": 4.831250190734863
+        },
+        "words": {
+          "alive": 3.9375,
+          "name": 11.875
+        }
+      },
+      "random 2 @ L6-L20 +after": {
+        "sound": {
+          "alive": 2.813749980926514,
+          "name": 7.466250038146972
+        },
+        "words": {
+          "alive": 2.4875,
+          "name": 18.8875
+        }
+      },
+      "swap @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.625,
+          "name": 2.637500047683716
+        },
+        "words": {
+          "alive": 1.25,
+          "name": 6.125
+        }
+      },
+      "random swap @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.7912500143051147,
+          "name": 5.2687499046325685
+        },
+        "words": {
+          "alive": 1.8375,
+          "name": 15.1625
+        }
+      }
+    },
+    "dog/rain": {
+      "intact": {
+        "sound": {
+          "alive": 2.0562498569488525,
+          "name": 5.425000190734863,
+          "alive_auc": 1.0,
+          "p_alive": 0.047619047619047616,
+          "p_name": 0.047619047619047616
+        },
+        "words": {
+          "alive": 3.3125,
+          "name": 14.6875,
+          "alive_auc": null
+        }
+      },
+      "ablate pair @ L8": {
+        "sound": {
+          "alive": 1.9500000476837158,
+          "name": 3.737499952316284
+        },
+        "words": {
+          "alive": 3.0,
+          "name": 12.5
+        }
+      },
+      "random 2 @ L8": {
+        "sound": {
+          "alive": 2.0862500190734865,
+          "name": 5.377499961853028
+        },
+        "words": {
+          "alive": 3.1125,
+          "name": 14.525
+        }
+      },
+      "ablate top-16 @ L8": {
+        "sound": {
+          "alive": 2.0625,
+          "name": 4.799999713897705
+        },
+        "words": {
+          "alive": 3.0625,
+          "name": 14.0
+        }
+      },
+      "random 16 @ L8": {
+        "sound": {
+          "alive": 1.9999999761581422,
+          "name": 5.209999942779541
+        },
+        "words": {
+          "alive": 3.225,
+          "name": 14.3375
+        }
+      },
+      "swap @ L8": {
+        "sound": {
+          "alive": 1.7000000476837158,
+          "name": 1.71875
+        },
+        "words": {
+          "alive": 2.25,
+          "name": 8.8125
+        }
+      },
+      "random swap @ L8": {
+        "sound": {
+          "alive": 2.0587500095367433,
+          "name": 5.195000076293946
+        },
+        "words": {
+          "alive": 3.175,
+          "name": 14.6625
+        }
+      },
+      "ablate pair @ L8 +after": {
+        "sound": {
+          "alive": 2.0562500953674316,
+          "name": 3.8312501907348633
+        },
+        "words": {
+          "alive": 2.9375,
+          "name": 12.6875
+        }
+      },
+      "random 2 @ L8 +after": {
+        "sound": {
+          "alive": 2.091249966621399,
+          "name": 5.417499923706055
+        },
+        "words": {
+          "alive": 3.0125,
+          "name": 14.5375
+        }
+      },
+      "swap @ L8 +after": {
+        "sound": {
+          "alive": 1.75,
+          "name": 1.8562498092651367
+        },
+        "words": {
+          "alive": 2.4375,
+          "name": 8.875
+        }
+      },
+      "random swap @ L8 +after": {
+        "sound": {
+          "alive": 2.012499976158142,
+          "name": 5.219999980926514
+        },
+        "words": {
+          "alive": 3.125,
+          "name": 14.675
+        }
+      },
+      "ablate pair @ L14": {
+        "sound": {
+          "alive": 2.137500047683716,
+          "name": 3.1187500953674316
+        },
+        "words": {
+          "alive": 3.4375,
+          "name": 12.9375
+        }
+      },
+      "random 2 @ L14": {
+        "sound": {
+          "alive": 2.133750009536743,
+          "name": 5.435000038146972
+        },
+        "words": {
+          "alive": 3.3,
+          "name": 14.725
+        }
+      },
+      "ablate top-16 @ L14": {
+        "sound": {
+          "alive": 2.2437498569488525,
+          "name": 5.643749713897705
+        },
+        "words": {
+          "alive": 3.3125,
+          "name": 14.9375
+        }
+      },
+      "random 16 @ L14": {
+        "sound": {
+          "alive": 2.10625,
+          "name": 5.301249980926514
+        },
+        "words": {
+          "alive": 3.3125,
+          "name": 14.6
+        }
+      },
+      "swap @ L14": {
+        "sound": {
+          "alive": 2.0374999046325684,
+          "name": 0.6312501430511475
+        },
+        "words": {
+          "alive": 3.3125,
+          "name": 7.75
+        }
+      },
+      "random swap @ L14": {
+        "sound": {
+          "alive": 2.0987499713897706,
+          "name": 5.20625
+        },
+        "words": {
+          "alive": 3.2,
+          "name": 14.7125
+        }
+      },
+      "ablate pair @ L14 +after": {
+        "sound": {
+          "alive": 4.374999523162842,
+          "name": 4.043749809265137
+        },
+        "words": {
+          "alive": 6.75,
+          "name": 17.0625
+        }
+      },
+      "random 2 @ L14 +after": {
+        "sound": {
+          "alive": 3.9212498664855957,
+          "name": 6.381250095367432
+        },
+        "words": {
+          "alive": 5.975,
+          "name": 16.9
+        }
+      },
+      "swap @ L14 +after": {
+        "sound": {
+          "alive": 2.0562500953674316,
+          "name": 0.3625001907348633
+        },
+        "words": {
+          "alive": 3.25,
+          "name": 6.9375
+        }
+      },
+      "random swap @ L14 +after": {
+        "sound": {
+          "alive": 2.1137500286102293,
+          "name": 5.248749828338623
+        },
+        "words": {
+          "alive": 3.2625,
+          "name": 14.725
+        }
+      },
+      "ablate pair @ L18": {
+        "sound": {
+          "alive": 2.081249952316284,
+          "name": 3.3062500953674316
+        },
+        "words": {
+          "alive": 3.25,
+          "name": 14.5625
+        }
+      },
+      "random 2 @ L18": {
+        "sound": {
+          "alive": 2.0937499046325683,
+          "name": 5.286250114440918
+        },
+        "words": {
+          "alive": 3.25,
+          "name": 14.775
+        }
+      },
+      "ablate top-16 @ L18": {
+        "sound": {
+          "alive": 2.0875000953674316,
+          "name": 5.824999809265137
+        },
+        "words": {
+          "alive": 3.25,
+          "name": 15.25
+        }
+      },
+      "random 16 @ L18": {
+        "sound": {
+          "alive": 2.1149999618530275,
+          "name": 5.226250076293946
+        },
+        "words": {
+          "alive": 3.25,
+          "name": 14.7875
+        }
+      },
+      "swap @ L18": {
+        "sound": {
+          "alive": 2.0562500953674316,
+          "name": 1.7437500953674316
+        },
+        "words": {
+          "alive": 3.1875,
+          "name": 10.875
+        }
+      },
+      "random swap @ L18": {
+        "sound": {
+          "alive": 2.0875,
+          "name": 5.164999914169312
+        },
+        "words": {
+          "alive": 3.2625,
+          "name": 14.9125
+        }
+      },
+      "ablate pair @ L18 +after": {
+        "sound": {
+          "alive": 2.4437499046325684,
+          "name": 3.0718750953674316
+        },
+        "words": {
+          "alive": 3.9375,
+          "name": 20.375
+        }
+      },
+      "random 2 @ L18 +after": {
+        "sound": {
+          "alive": 2.41875,
+          "name": 6.253749752044678
+        },
+        "words": {
+          "alive": 3.8625,
+          "name": 17.7375
+        }
+      },
+      "swap @ L18 +after": {
+        "sound": {
+          "alive": 1.9812500476837158,
+          "name": -0.5562500953674316
+        },
+        "words": {
+          "alive": 3.0625,
+          "name": 7.1875
+        }
+      },
+      "random swap @ L18 +after": {
+        "sound": {
+          "alive": 2.0950000286102295,
+          "name": 5.164999914169312
+        },
+        "words": {
+          "alive": 3.25,
+          "name": 15.0125
+        }
+      },
+      "ablate pair @ L6-L20": {
+        "sound": {
+          "alive": 1.8375000953674316,
+          "name": 0.8687500953674316
+        },
+        "words": {
+          "alive": 3.0,
+          "name": 10.0
+        }
+      },
+      "random 2 @ L6-L20": {
+        "sound": {
+          "alive": 2.0862499952316282,
+          "name": 5.348750019073487
+        },
+        "words": {
+          "alive": 3.125,
+          "name": 14.775
+        }
+      },
+      "ablate top-16 @ L6-L20": {
+        "sound": {
+          "alive": 1.9874999523162842,
+          "name": 4.581250190734863
+        },
+        "words": {
+          "alive": 3.125,
+          "name": 14.9375
+        }
+      },
+      "random 16 @ L6-L20": {
+        "sound": {
+          "alive": 2.0599999904632567,
+          "name": 4.951249837875366
+        },
+        "words": {
+          "alive": 2.8,
+          "name": 14.5
+        }
+      },
+      "swap @ L6-L20": {
+        "sound": {
+          "alive": 1.743749976158142,
+          "name": 0.006250143051147461
+        },
+        "words": {
+          "alive": 2.8125,
+          "name": 6.5625
+        }
+      },
+      "random swap @ L6-L20": {
+        "sound": {
+          "alive": 2.0387499809265135,
+          "name": 5.086249971389771
+        },
+        "words": {
+          "alive": 3.0125,
+          "name": 14.6875
+        }
+      },
+      "ablate pair @ L6-L20 +after": {
+        "sound": {
+          "alive": 2.8499999046325684,
+          "name": -0.13437461853027344
+        },
+        "words": {
+          "alive": 5.25,
+          "name": 15.9375
+        }
+      },
+      "random 2 @ L6-L20 +after": {
+        "sound": {
+          "alive": 3.055000066757202,
+          "name": 7.190000057220459
+        },
+        "words": {
+          "alive": 4.6625,
+          "name": 18.9625
+        }
+      },
+      "swap @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.6187500953674316,
+          "name": -0.9375
+        },
+        "words": {
+          "alive": 3.0,
+          "name": 5.125
+        }
+      },
+      "random swap @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.96125009059906,
+          "name": 5.115000057220459
+        },
+        "words": {
+          "alive": 3.2,
+          "name": 14.7
+        }
+      }
+    },
+    "rooster/helicopter": {
+      "intact": {
+        "sound": {
+          "alive": 0.8812500238418579,
+          "name": 1.7999999523162842,
+          "alive_auc": 0.94,
+          "p_alive": 0.14285714285714285,
+          "p_name": 0.09523809523809523
+        },
+        "words": {
+          "alive": -0.1875,
+          "name": 12.9375,
+          "alive_auc": null
+        }
+      },
+      "ablate pair @ L8": {
+        "sound": {
+          "alive": 0.9812499284744263,
+          "name": 1.6375000476837158
+        },
+        "words": {
+          "alive": -0.375,
+          "name": 11.125
+        }
+      },
+      "random 2 @ L8": {
+        "sound": {
+          "alive": 0.9662500381469726,
+          "name": 1.8325000047683715
+        },
+        "words": {
+          "alive": -0.2625,
+          "name": 12.925
+        }
+      },
+      "ablate top-16 @ L8": {
+        "sound": {
+          "alive": 0.8937499523162842,
+          "name": 1.587499976158142
+        },
+        "words": {
+          "alive": -0.3125,
+          "name": 12.0
+        }
+      },
+      "random 16 @ L8": {
+        "sound": {
+          "alive": 0.9437499523162842,
+          "name": 1.7712500095367432
+        },
+        "words": {
+          "alive": -0.2625,
+          "name": 12.825
+        }
+      },
+      "swap @ L8": {
+        "sound": {
+          "alive": 0.9124999046325684,
+          "name": 1.5437499284744263
+        },
+        "words": {
+          "alive": -0.875,
+          "name": 7.8125
+        }
+      },
+      "random swap @ L8": {
+        "sound": {
+          "alive": 0.9387500286102295,
+          "name": 1.8412500619888306
+        },
+        "words": {
+          "alive": -0.225,
+          "name": 12.9875
+        }
+      },
+      "ablate pair @ L8 +after": {
+        "sound": {
+          "alive": 0.875,
+          "name": 1.4812500476837158
+        },
+        "words": {
+          "alive": -0.6875,
+          "name": 11.125
+        }
+      },
+      "random 2 @ L8 +after": {
+        "sound": {
+          "alive": 0.9212499856948853,
+          "name": 1.816249966621399
+        },
+        "words": {
+          "alive": -0.475,
+          "name": 12.9
+        }
+      },
+      "swap @ L8 +after": {
+        "sound": {
+          "alive": 0.9874999523162842,
+          "name": 1.4187499284744263
+        },
+        "words": {
+          "alive": -1.125,
+          "name": 7.8125
+        }
+      },
+      "random swap @ L8 +after": {
+        "sound": {
+          "alive": 0.9562499761581421,
+          "name": 1.8487500190734862
+        },
+        "words": {
+          "alive": -0.275,
+          "name": 12.925
+        }
+      },
+      "ablate pair @ L14": {
+        "sound": {
+          "alive": 0.9062501192092896,
+          "name": 0.9624999761581421
+        },
+        "words": {
+          "alive": -0.375,
+          "name": 11.1875
+        }
+      },
+      "random 2 @ L14": {
+        "sound": {
+          "alive": 0.9125,
+          "name": 1.8325000047683715
+        },
+        "words": {
+          "alive": -0.35,
+          "name": 13.0625
+        }
+      },
+      "ablate top-16 @ L14": {
+        "sound": {
+          "alive": 0.9312499761581421,
+          "name": 1.131250023841858
+        },
+        "words": {
+          "alive": -0.375,
+          "name": 12.125
+        }
+      },
+      "random 16 @ L14": {
+        "sound": {
+          "alive": 0.9200000047683716,
+          "name": 1.7637499809265136
+        },
+        "words": {
+          "alive": -0.375,
+          "name": 12.9125
+        }
+      },
+      "swap @ L14": {
+        "sound": {
+          "alive": 0.8999998569488525,
+          "name": 1.087499976158142
+        },
+        "words": {
+          "alive": -0.125,
+          "name": 8.3125
+        }
+      },
+      "random swap @ L14": {
+        "sound": {
+          "alive": 0.8862499952316284,
+          "name": 1.8487499713897706
+        },
+        "words": {
+          "alive": -0.3,
+          "name": 12.8625
+        }
+      },
+      "ablate pair @ L14 +after": {
+        "sound": {
+          "alive": 2.7624998092651367,
+          "name": 0.33125001192092896
+        },
+        "words": {
+          "alive": -0.25,
+          "name": 14.375
+        }
+      },
+      "random 2 @ L14 +after": {
+        "sound": {
+          "alive": 2.2237499713897706,
+          "name": 1.7550000429153443
+        },
+        "words": {
+          "alive": -0.525,
+          "name": 13.6625
+        }
+      },
+      "swap @ L14 +after": {
+        "sound": {
+          "alive": 0.9875000715255737,
+          "name": 1.0812500715255737
+        },
+        "words": {
+          "alive": -0.125,
+          "name": 8.0
+        }
+      },
+      "random swap @ L14 +after": {
+        "sound": {
+          "alive": 0.841249942779541,
+          "name": 1.75625
+        },
+        "words": {
+          "alive": -0.4125,
+          "name": 13.0
+        }
+      },
+      "ablate pair @ L18": {
+        "sound": {
+          "alive": 0.8999999761581421,
+          "name": 0.9750000238418579
+        },
+        "words": {
+          "alive": -0.4375,
+          "name": 11.5
+        }
+      },
+      "random 2 @ L18": {
+        "sound": {
+          "alive": 0.8887500286102294,
+          "name": 1.8787499904632567
+        },
+        "words": {
+          "alive": -0.3125,
+          "name": 12.825
+        }
+      },
+      "ablate top-16 @ L18": {
+        "sound": {
+          "alive": 0.9187500476837158,
+          "name": 1.524999976158142
+        },
+        "words": {
+          "alive": -0.375,
+          "name": 12.1875
+        }
+      },
+      "random 16 @ L18": {
+        "sound": {
+          "alive": 0.8962500095367432,
+          "name": 1.9074999332427978
+        },
+        "words": {
+          "alive": -0.3125,
+          "name": 12.875
+        }
+      },
+      "swap @ L18": {
+        "sound": {
+          "alive": 0.84375,
+          "name": 1.03125
+        },
+        "words": {
+          "alive": -0.1875,
+          "name": 9.1875
+        }
+      },
+      "random swap @ L18": {
+        "sound": {
+          "alive": 0.8612499713897706,
+          "name": 1.8137499570846558
+        },
+        "words": {
+          "alive": -0.3,
+          "name": 12.975
+        }
+      },
+      "ablate pair @ L18 +after": {
+        "sound": {
+          "alive": 1.1499998569488525,
+          "name": 0.23750001192092896
+        },
+        "words": {
+          "alive": -0.25,
+          "name": 14.0
+        }
+      },
+      "random 2 @ L18 +after": {
+        "sound": {
+          "alive": 1.0750000476837158,
+          "name": 1.9937500476837158
+        },
+        "words": {
+          "alive": -0.3625,
+          "name": 14.675
+        }
+      },
+      "swap @ L18 +after": {
+        "sound": {
+          "alive": 0.7937500476837158,
+          "name": 0.4625000059604645
+        },
+        "words": {
+          "alive": -0.5,
+          "name": 7.5625
+        }
+      },
+      "random swap @ L18 +after": {
+        "sound": {
+          "alive": 0.8787500381469726,
+          "name": 1.7524999856948853
+        },
+        "words": {
+          "alive": -0.3,
+          "name": 12.975
+        }
+      },
+      "ablate pair @ L6-L20": {
+        "sound": {
+          "alive": 1.1937499046325684,
+          "name": -0.18125000596046448
+        },
+        "words": {
+          "alive": 0.1875,
+          "name": 8.75
+        }
+      },
+      "random 2 @ L6-L20": {
+        "sound": {
+          "alive": 1.0237499237060548,
+          "name": 1.8199999570846557
+        },
+        "words": {
+          "alive": -0.1875,
+          "name": 13.0625
+        }
+      },
+      "ablate top-16 @ L6-L20": {
+        "sound": {
+          "alive": 0.7750000953674316,
+          "name": 0.3687500059604645
+        },
+        "words": {
+          "alive": -0.1875,
+          "name": 11.0
+        }
+      },
+      "random 16 @ L6-L20": {
+        "sound": {
+          "alive": 0.915000057220459,
+          "name": 1.665000033378601
+        },
+        "words": {
+          "alive": -0.2125,
+          "name": 12.55
+        }
+      },
+      "swap @ L6-L20": {
+        "sound": {
+          "alive": 1.0874998569488525,
+          "name": 0.5687499642372131
+        },
+        "words": {
+          "alive": 0.25,
+          "name": 8.5
+        }
+      },
+      "random swap @ L6-L20": {
+        "sound": {
+          "alive": 0.9275000333786011,
+          "name": 1.8
+        },
+        "words": {
+          "alive": -0.15,
+          "name": 12.9375
+        }
+      },
+      "ablate pair @ L6-L20 +after": {
+        "sound": {
+          "alive": 3.3375000953674316,
+          "name": -1.4375001192092896
+        },
+        "words": {
+          "alive": 0.25,
+          "name": 15.03125
+        }
+      },
+      "random 2 @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.9875,
+          "name": 2.1174999713897704
+        },
+        "words": {
+          "alive": -0.2625,
+          "name": 15.625
+        }
+      },
+      "swap @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.0625,
+          "name": 0.9437500238418579
+        },
+        "words": {
+          "alive": 0.25,
+          "name": 8.625
+        }
+      },
+      "random swap @ L6-L20 +after": {
+        "sound": {
+          "alive": 0.8437500596046448,
+          "name": 1.7512499809265136
+        },
+        "words": {
+          "alive": -0.2625,
+          "name": 12.9125
+        }
+      }
+    },
+    "cat/train": {
+      "intact": {
+        "sound": {
+          "alive": 1.7874999046325684,
+          "name": 1.5750000476837158,
+          "alive_auc": 0.99,
+          "p_alive": 0.047619047619047616,
+          "p_name": 0.14285714285714285
+        },
+        "words": {
+          "alive": 1.5,
+          "name": 15.0625,
+          "alive_auc": null
+        }
+      },
+      "ablate pair @ L8": {
+        "sound": {
+          "alive": 1.8562499284744263,
+          "name": 1.6375000476837158
+        },
+        "words": {
+          "alive": 1.5,
+          "name": 13.5
+        }
+      },
+      "random 2 @ L8": {
+        "sound": {
+          "alive": 1.7999999523162842,
+          "name": 1.5850000143051148
+        },
+        "words": {
+          "alive": 1.55,
+          "name": 15.0375
+        }
+      },
+      "ablate top-16 @ L8": {
+        "sound": {
+          "alive": 1.7562499046325684,
+          "name": 1.8249999284744263
+        },
+        "words": {
+          "alive": 1.25,
+          "name": 14.5
+        }
+      },
+      "random 16 @ L8": {
+        "sound": {
+          "alive": 1.7950000524520875,
+          "name": 1.4174999952316285
+        },
+        "words": {
+          "alive": 1.55,
+          "name": 15.0125
+        }
+      },
+      "swap @ L8": {
+        "sound": {
+          "alive": 1.8062500953674316,
+          "name": 1.7374999523162842
+        },
+        "words": {
+          "alive": 1.4375,
+          "name": 10.875
+        }
+      },
+      "random swap @ L8": {
+        "sound": {
+          "alive": 1.7887500524520874,
+          "name": 1.5637500286102295
+        },
+        "words": {
+          "alive": 1.475,
+          "name": 15.0625
+        }
+      },
+      "ablate pair @ L8 +after": {
+        "sound": {
+          "alive": 1.881250023841858,
+          "name": 1.6124999523162842
+        },
+        "words": {
+          "alive": 1.4375,
+          "name": 13.9375
+        }
+      },
+      "random 2 @ L8 +after": {
+        "sound": {
+          "alive": 1.8287500381469726,
+          "name": 1.5887500286102294
+        },
+        "words": {
+          "alive": 1.35,
+          "name": 15.375
+        }
+      },
+      "swap @ L8 +after": {
+        "sound": {
+          "alive": 1.9125001430511475,
+          "name": 1.6062499284744263
+        },
+        "words": {
+          "alive": 1.4375,
+          "name": 10.625
+        }
+      },
+      "random swap @ L8 +after": {
+        "sound": {
+          "alive": 1.8062500476837158,
+          "name": 1.4987499952316283
+        },
+        "words": {
+          "alive": 1.3875,
+          "name": 15.15
+        }
+      },
+      "ablate pair @ L14": {
+        "sound": {
+          "alive": 1.8125,
+          "name": 1.6124999523162842
+        },
+        "words": {
+          "alive": 1.4375,
+          "name": 14.0
+        }
+      },
+      "random 2 @ L14": {
+        "sound": {
+          "alive": 1.797499942779541,
+          "name": 1.5962499856948853
+        },
+        "words": {
+          "alive": 1.5875,
+          "name": 15.3
+        }
+      },
+      "ablate top-16 @ L14": {
+        "sound": {
+          "alive": 1.8625000715255737,
+          "name": 1.8874999284744263
+        },
+        "words": {
+          "alive": 1.5625,
+          "name": 14.9375
+        }
+      },
+      "random 16 @ L14": {
+        "sound": {
+          "alive": 1.7649999618530274,
+          "name": 1.5325000524520873
+        },
+        "words": {
+          "alive": 1.575,
+          "name": 15.1875
+        }
+      },
+      "swap @ L14": {
+        "sound": {
+          "alive": 1.7562499046325684,
+          "name": 1.5812500715255737
+        },
+        "words": {
+          "alive": 1.625,
+          "name": 11.125
+        }
+      },
+      "random swap @ L14": {
+        "sound": {
+          "alive": 1.762500023841858,
+          "name": 1.462499976158142
+        },
+        "words": {
+          "alive": 1.55,
+          "name": 15.0375
+        }
+      },
+      "ablate pair @ L14 +after": {
+        "sound": {
+          "alive": 2.9812498092651367,
+          "name": 2.424999952316284
+        },
+        "words": {
+          "alive": 1.6875,
+          "name": 19.875
+        }
+      },
+      "random 2 @ L14 +after": {
+        "sound": {
+          "alive": 2.9537500381469726,
+          "name": 2.4762500286102296
+        },
+        "words": {
+          "alive": 2.2625,
+          "name": 19.4125
+        }
+      },
+      "swap @ L14 +after": {
+        "sound": {
+          "alive": 1.8499999046325684,
+          "name": 1.243749976158142
+        },
+        "words": {
+          "alive": 1.75,
+          "name": 10.875
+        }
+      },
+      "random swap @ L14 +after": {
+        "sound": {
+          "alive": 1.7674999713897706,
+          "name": 1.3887499928474427
+        },
+        "words": {
+          "alive": 1.4625,
+          "name": 15.0875
+        }
+      },
+      "ablate pair @ L18": {
+        "sound": {
+          "alive": 1.75,
+          "name": 1.256250023841858
+        },
+        "words": {
+          "alive": 1.5,
+          "name": 14.4375
+        }
+      },
+      "random 2 @ L18": {
+        "sound": {
+          "alive": 1.76875,
+          "name": 1.4862499952316284
+        },
+        "words": {
+          "alive": 1.5,
+          "name": 15.1875
+        }
+      },
+      "ablate top-16 @ L18": {
+        "sound": {
+          "alive": 1.7812501192092896,
+          "name": 1.3125
+        },
+        "words": {
+          "alive": 1.5,
+          "name": 14.6875
+        }
+      },
+      "random 16 @ L18": {
+        "sound": {
+          "alive": 1.7637499809265136,
+          "name": 1.5162499666213989
+        },
+        "words": {
+          "alive": 1.5,
+          "name": 15.2
+        }
+      },
+      "swap @ L18": {
+        "sound": {
+          "alive": 1.818750023841858,
+          "name": 1.149999976158142
+        },
+        "words": {
+          "alive": 1.5,
+          "name": 11.875
+        }
+      },
+      "random swap @ L18": {
+        "sound": {
+          "alive": 1.7774999856948852,
+          "name": 1.4999999761581422
+        },
+        "words": {
+          "alive": 1.5125,
+          "name": 15.1125
+        }
+      },
+      "ablate pair @ L18 +after": {
+        "sound": {
+          "alive": 2.1750001907348633,
+          "name": 1.131250023841858
+        },
+        "words": {
+          "alive": 2.0625,
+          "name": 19.1875
+        }
+      },
+      "random 2 @ L18 +after": {
+        "sound": {
+          "alive": 2.1012499809265135,
+          "name": 1.8424999952316283
+        },
+        "words": {
+          "alive": 1.8125,
+          "name": 18.4
+        }
+      },
+      "swap @ L18 +after": {
+        "sound": {
+          "alive": 1.7750000953674316,
+          "name": 0.28125
+        },
+        "words": {
+          "alive": 1.4375,
+          "name": 10.6875
+        }
+      },
+      "random swap @ L18 +after": {
+        "sound": {
+          "alive": 1.7774999856948852,
+          "name": 1.4749999642372131
+        },
+        "words": {
+          "alive": 1.5125,
+          "name": 15.125
+        }
+      },
+      "ablate pair @ L6-L20": {
+        "sound": {
+          "alive": 1.9249999523162842,
+          "name": 1.4500000476837158
+        },
+        "words": {
+          "alive": 1.625,
+          "name": 11.875
+        }
+      },
+      "random 2 @ L6-L20": {
+        "sound": {
+          "alive": 1.7975000143051147,
+          "name": 1.6824999809265138
+        },
+        "words": {
+          "alive": 1.55,
+          "name": 15.4375
+        }
+      },
+      "ablate top-16 @ L6-L20": {
+        "sound": {
+          "alive": 1.5875000953674316,
+          "name": 2.3062500953674316
+        },
+        "words": {
+          "alive": 0.8125,
+          "name": 13.625
+        }
+      },
+      "random 16 @ L6-L20": {
+        "sound": {
+          "alive": 1.5587500095367433,
+          "name": 1.2724999785423279
+        },
+        "words": {
+          "alive": 1.3625,
+          "name": 15.15
+        }
+      },
+      "swap @ L6-L20": {
+        "sound": {
+          "alive": 1.8000000715255737,
+          "name": 1.2625000476837158
+        },
+        "words": {
+          "alive": 1.6875,
+          "name": 9.625
+        }
+      },
+      "random swap @ L6-L20": {
+        "sound": {
+          "alive": 1.708750057220459,
+          "name": 1.5325000047683717
+        },
+        "words": {
+          "alive": 1.35,
+          "name": 14.9625
+        }
+      },
+      "ablate pair @ L6-L20 +after": {
+        "sound": {
+          "alive": 3.1374998092651367,
+          "name": 0.543749988079071
+        },
+        "words": {
+          "alive": 2.5625,
+          "name": 19.375
+        }
+      },
+      "random 2 @ L6-L20 +after": {
+        "sound": {
+          "alive": 2.686250019073486,
+          "name": 2.581250047683716
+        },
+        "words": {
+          "alive": 2.25,
+          "name": 20.95
+        }
+      },
+      "swap @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.8250000476837158,
+          "name": 0.4437499940395355
+        },
+        "words": {
+          "alive": 1.75,
+          "name": 9.875
+        }
+      },
+      "random swap @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.6875000238418578,
+          "name": 1.5124999761581421
+        },
+        "words": {
+          "alive": 1.3125,
+          "name": 15.1375
+        }
+      }
+    },
+    "crying_baby/chainsaw": {
+      "intact": {
+        "sound": {
+          "alive": 1.9375,
+          "name": 1.9749999046325684,
+          "alive_auc": 1.0,
+          "p_alive": 0.047619047619047616,
+          "p_name": 0.09523809523809523
+        },
+        "words": {
+          "alive": 1.6875,
+          "name": 13.875,
+          "alive_auc": null
+        }
+      },
+      "ablate pair @ L8": {
+        "sound": {
+          "alive": 2.018749952316284,
+          "name": 1.875
+        },
+        "words": {
+          "alive": 1.5,
+          "name": 13.25
+        }
+      },
+      "random 2 @ L8": {
+        "sound": {
+          "alive": 1.9437500476837157,
+          "name": 1.9599999904632568
+        },
+        "words": {
+          "alive": 1.7875,
+          "name": 13.8875
+        }
+      },
+      "ablate top-16 @ L8": {
+        "sound": {
+          "alive": 1.8062500953674316,
+          "name": 1.9812499284744263
+        },
+        "words": {
+          "alive": 1.5,
+          "name": 13.1875
+        }
+      },
+      "random 16 @ L8": {
+        "sound": {
+          "alive": 1.8775000095367431,
+          "name": 2.116250014305115
+        },
+        "words": {
+          "alive": 1.525,
+          "name": 13.6625
+        }
+      },
+      "swap @ L8": {
+        "sound": {
+          "alive": 2.043750047683716,
+          "name": 1.90625
+        },
+        "words": {
+          "alive": 1.0625,
+          "name": 10.75
+        }
+      },
+      "random swap @ L8": {
+        "sound": {
+          "alive": 1.931249976158142,
+          "name": 1.9512499570846558
+        },
+        "words": {
+          "alive": 1.65,
+          "name": 13.7625
+        }
+      },
+      "ablate pair @ L8 +after": {
+        "sound": {
+          "alive": 2.0875000953674316,
+          "name": 1.9375
+        },
+        "words": {
+          "alive": 1.5625,
+          "name": 13.3125
+        }
+      },
+      "random 2 @ L8 +after": {
+        "sound": {
+          "alive": 1.8725000381469727,
+          "name": 1.993750023841858
+        },
+        "words": {
+          "alive": 1.65,
+          "name": 13.8875
+        }
+      },
+      "swap @ L8 +after": {
+        "sound": {
+          "alive": 2.1125001907348633,
+          "name": 1.9437499046325684
+        },
+        "words": {
+          "alive": 0.6875,
+          "name": 10.625
+        }
+      },
+      "random swap @ L8 +after": {
+        "sound": {
+          "alive": 1.9200000286102294,
+          "name": 1.9362499713897705
+        },
+        "words": {
+          "alive": 1.65,
+          "name": 13.6375
+        }
+      },
+      "ablate pair @ L14": {
+        "sound": {
+          "alive": 1.975000023841858,
+          "name": 1.7062499523162842
+        },
+        "words": {
+          "alive": 1.8125,
+          "name": 13.0625
+        }
+      },
+      "random 2 @ L14": {
+        "sound": {
+          "alive": 1.9749999284744262,
+          "name": 1.933750057220459
+        },
+        "words": {
+          "alive": 1.775,
+          "name": 13.9625
+        }
+      },
+      "ablate top-16 @ L14": {
+        "sound": {
+          "alive": 2.0062501430511475,
+          "name": 1.149999976158142
+        },
+        "words": {
+          "alive": 1.8125,
+          "name": 12.875
+        }
+      },
+      "random 16 @ L14": {
+        "sound": {
+          "alive": 1.9800000190734863,
+          "name": 1.983750081062317
+        },
+        "words": {
+          "alive": 1.825,
+          "name": 13.95
+        }
+      },
+      "swap @ L14": {
+        "sound": {
+          "alive": 1.9749999046325684,
+          "name": 1.5187499523162842
+        },
+        "words": {
+          "alive": 1.625,
+          "name": 11.375
+        }
+      },
+      "random swap @ L14": {
+        "sound": {
+          "alive": 1.9549999952316284,
+          "name": 1.8924999713897706
+        },
+        "words": {
+          "alive": 1.75,
+          "name": 13.7625
+        }
+      },
+      "ablate pair @ L14 +after": {
+        "sound": {
+          "alive": 2.5875000953674316,
+          "name": 1.8312499523162842
+        },
+        "words": {
+          "alive": 4.5625,
+          "name": 15.875
+        }
+      },
+      "random 2 @ L14 +after": {
+        "sound": {
+          "alive": 2.628750038146973,
+          "name": 2.0725000143051147
+        },
+        "words": {
+          "alive": 4.6,
+          "name": 16.6125
+        }
+      },
+      "swap @ L14 +after": {
+        "sound": {
+          "alive": 2.0062499046325684,
+          "name": 1.475000023841858
+        },
+        "words": {
+          "alive": 1.8125,
+          "name": 11.0
+        }
+      },
+      "random swap @ L14 +after": {
+        "sound": {
+          "alive": 1.959999918937683,
+          "name": 1.862499976158142
+        },
+        "words": {
+          "alive": 1.875,
+          "name": 13.7
+        }
+      },
+      "ablate pair @ L18": {
+        "sound": {
+          "alive": 1.9499999284744263,
+          "name": 1.806249976158142
+        },
+        "words": {
+          "alive": 1.6875,
+          "name": 13.125
+        }
+      },
+      "random 2 @ L18": {
+        "sound": {
+          "alive": 1.9474999904632568,
+          "name": 2.052500081062317
+        },
+        "words": {
+          "alive": 1.6875,
+          "name": 13.9875
+        }
+      },
+      "ablate top-16 @ L18": {
+        "sound": {
+          "alive": 1.9687501192092896,
+          "name": 2.03125
+        },
+        "words": {
+          "alive": 1.6875,
+          "name": 13.5
+        }
+      },
+      "random 16 @ L18": {
+        "sound": {
+          "alive": 1.9424999952316284,
+          "name": 2.0850000619888305
+        },
+        "words": {
+          "alive": 1.7625,
+          "name": 13.9375
+        }
+      },
+      "swap @ L18": {
+        "sound": {
+          "alive": 1.931249976158142,
+          "name": 1.475000023841858
+        },
+        "words": {
+          "alive": 1.6875,
+          "name": 11.6875
+        }
+      },
+      "random swap @ L18": {
+        "sound": {
+          "alive": 1.9487500429153441,
+          "name": 2.01875
+        },
+        "words": {
+          "alive": 1.7125,
+          "name": 13.925
+        }
+      },
+      "ablate pair @ L18 +after": {
+        "sound": {
+          "alive": 2.3062498569488525,
+          "name": 1.2687499523162842
+        },
+        "words": {
+          "alive": 2.1875,
+          "name": 15.3125
+        }
+      },
+      "random 2 @ L18 +after": {
+        "sound": {
+          "alive": 2.2124999523162843,
+          "name": 2.2275001049041747
+        },
+        "words": {
+          "alive": 2.0625,
+          "name": 16.3625
+        }
+      },
+      "swap @ L18 +after": {
+        "sound": {
+          "alive": 1.9249999523162842,
+          "name": 0.6124999523162842
+        },
+        "words": {
+          "alive": 1.5625,
+          "name": 8.0
+        }
+      },
+      "random swap @ L18 +after": {
+        "sound": {
+          "alive": 1.9387499809265136,
+          "name": 1.9274999618530273
+        },
+        "words": {
+          "alive": 1.6875,
+          "name": 14.0875
+        }
+      },
+      "ablate pair @ L6-L20": {
+        "sound": {
+          "alive": 2.0500001907348633,
+          "name": 1.2625000476837158
+        },
+        "words": {
+          "alive": 1.125,
+          "name": 11.125
+        }
+      },
+      "random 2 @ L6-L20": {
+        "sound": {
+          "alive": 1.98125,
+          "name": 1.8887499809265136
+        },
+        "words": {
+          "alive": 1.7625,
+          "name": 14.0
+        }
+      },
+      "ablate top-16 @ L6-L20": {
+        "sound": {
+          "alive": 1.4500000476837158,
+          "name": 1.34375
+        },
+        "words": {
+          "alive": 1.0625,
+          "name": 12.3125
+        }
+      },
+      "random 16 @ L6-L20": {
+        "sound": {
+          "alive": 1.7725000619888305,
+          "name": 1.8599999666213989
+        },
+        "words": {
+          "alive": 1.425,
+          "name": 13.15
+        }
+      },
+      "swap @ L6-L20": {
+        "sound": {
+          "alive": 1.8125001192092896,
+          "name": 1.1124999523162842
+        },
+        "words": {
+          "alive": 0.6875,
+          "name": 9.75
+        }
+      },
+      "random swap @ L6-L20": {
+        "sound": {
+          "alive": 1.9174999952316285,
+          "name": 1.89375
+        },
+        "words": {
+          "alive": 1.5,
+          "name": 13.575
+        }
+      },
+      "ablate pair @ L6-L20 +after": {
+        "sound": {
+          "alive": 2.168750047683716,
+          "name": 0.21249999105930328
+        },
+        "words": {
+          "alive": 1.25,
+          "name": 15.25
+        }
+      },
+      "random 2 @ L6-L20 +after": {
+        "sound": {
+          "alive": 2.3537500858306886,
+          "name": 2.177500057220459
+        },
+        "words": {
+          "alive": 2.9875,
+          "name": 18.175
+        }
+      },
+      "swap @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.774999976158142,
+          "name": 0.65625
+        },
+        "words": {
+          "alive": 0.75,
+          "name": 10.0
+        }
+      },
+      "random swap @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.928749942779541,
+          "name": 1.8087499618530274
+        },
+        "words": {
+          "alive": 1.55,
+          "name": 13.425
+        }
+      }
+    },
+    "sheep/airplane": {
+      "intact": {
+        "sound": {
+          "alive": 1.8187499046325684,
+          "name": 3.6937499046325684,
+          "alive_auc": 0.99,
+          "p_alive": 0.047619047619047616,
+          "p_name": 0.047619047619047616
+        },
+        "words": {
+          "alive": 2.0625,
+          "name": 19.5,
+          "alive_auc": null
+        }
+      },
+      "ablate pair @ L8": {
+        "sound": {
+          "alive": 1.787500023841858,
+          "name": 2.0124998092651367
+        },
+        "words": {
+          "alive": 1.6875,
+          "name": 15.5625
+        }
+      },
+      "random 2 @ L8": {
+        "sound": {
+          "alive": 1.8412499904632569,
+          "name": 3.6575000286102295
+        },
+        "words": {
+          "alive": 2.1125,
+          "name": 19.5875
+        }
+      },
+      "ablate top-16 @ L8": {
+        "sound": {
+          "alive": 1.65625,
+          "name": 3.606250047683716
+        },
+        "words": {
+          "alive": 2.1875,
+          "name": 17.375
+        }
+      },
+      "random 16 @ L8": {
+        "sound": {
+          "alive": 1.7487500190734864,
+          "name": 3.2849999904632567
+        },
+        "words": {
+          "alive": 2.075,
+          "name": 19.1625
+        }
+      },
+      "swap @ L8": {
+        "sound": {
+          "alive": 1.7249999046325684,
+          "name": 0.18124985694885254
+        },
+        "words": {
+          "alive": 0.5625,
+          "name": 6.25
+        }
+      },
+      "random swap @ L8": {
+        "sound": {
+          "alive": 1.8675000429153443,
+          "name": 3.6224999904632567
+        },
+        "words": {
+          "alive": 2.0625,
+          "name": 19.35
+        }
+      },
+      "ablate pair @ L8 +after": {
+        "sound": {
+          "alive": 1.8937500715255737,
+          "name": 2.0250000953674316
+        },
+        "words": {
+          "alive": 1.25,
+          "name": 15.3125
+        }
+      },
+      "random 2 @ L8 +after": {
+        "sound": {
+          "alive": 1.777500033378601,
+          "name": 3.7125
+        },
+        "words": {
+          "alive": 1.85,
+          "name": 19.725
+        }
+      },
+      "swap @ L8 +after": {
+        "sound": {
+          "alive": 1.7999999523162842,
+          "name": 0.14999985694885254
+        },
+        "words": {
+          "alive": 0.6875,
+          "name": 6.1875
+        }
+      },
+      "random swap @ L8 +after": {
+        "sound": {
+          "alive": 1.8037500143051148,
+          "name": 3.6112499237060547
+        },
+        "words": {
+          "alive": 1.9375,
+          "name": 19.4
+        }
+      },
+      "ablate pair @ L14": {
+        "sound": {
+          "alive": 1.8312500715255737,
+          "name": 2.2125000953674316
+        },
+        "words": {
+          "alive": 2.375,
+          "name": 15.5
+        }
+      },
+      "random 2 @ L14": {
+        "sound": {
+          "alive": 1.8537500143051147,
+          "name": 3.7300000190734863
+        },
+        "words": {
+          "alive": 2.2125,
+          "name": 19.8
+        }
+      },
+      "ablate top-16 @ L14": {
+        "sound": {
+          "alive": 1.8062498569488525,
+          "name": 3.1000001430511475
+        },
+        "words": {
+          "alive": 2.3125,
+          "name": 18.3125
+        }
+      },
+      "random 16 @ L14": {
+        "sound": {
+          "alive": 1.8274999618530274,
+          "name": 3.5487500190734864
+        },
+        "words": {
+          "alive": 2.1875,
+          "name": 19.3
+        }
+      },
+      "swap @ L14": {
+        "sound": {
+          "alive": 1.8437501192092896,
+          "name": 0.7812500596046448
+        },
+        "words": {
+          "alive": 2.4375,
+          "name": 5.0625
+        }
+      },
+      "random swap @ L14": {
+        "sound": {
+          "alive": 1.822499966621399,
+          "name": 3.634999942779541
+        },
+        "words": {
+          "alive": 2.175,
+          "name": 19.5125
+        }
+      },
+      "ablate pair @ L14 +after": {
+        "sound": {
+          "alive": 3.1750001907348633,
+          "name": 2.40625
+        },
+        "words": {
+          "alive": 3.6875,
+          "name": 21.625
+        }
+      },
+      "random 2 @ L14 +after": {
+        "sound": {
+          "alive": 2.8487500190734862,
+          "name": 4.314374923706055
+        },
+        "words": {
+          "alive": 2.9625,
+          "name": 22.73125
+        }
+      },
+      "swap @ L14 +after": {
+        "sound": {
+          "alive": 1.912500023841858,
+          "name": 0.3312499523162842
+        },
+        "words": {
+          "alive": 2.5,
+          "name": 4.25
+        }
+      },
+      "random swap @ L14 +after": {
+        "sound": {
+          "alive": 1.8062500476837158,
+          "name": 3.6149999618530275
+        },
+        "words": {
+          "alive": 2.1375,
+          "name": 19.3875
+        }
+      },
+      "ablate pair @ L18": {
+        "sound": {
+          "alive": 1.8062500953674316,
+          "name": 1.787500023841858
+        },
+        "words": {
+          "alive": 2.125,
+          "name": 15.3125
+        }
+      },
+      "random 2 @ L18": {
+        "sound": {
+          "alive": 1.806249976158142,
+          "name": 3.646250009536743
+        },
+        "words": {
+          "alive": 2.2125,
+          "name": 19.625
+        }
+      },
+      "ablate top-16 @ L18": {
+        "sound": {
+          "alive": 1.78125,
+          "name": 2.5999999046325684
+        },
+        "words": {
+          "alive": 2.1875,
+          "name": 18.8125
+        }
+      },
+      "random 16 @ L18": {
+        "sound": {
+          "alive": 1.818750023841858,
+          "name": 3.4625
+        },
+        "words": {
+          "alive": 2.1875,
+          "name": 19.7
+        }
+      },
+      "swap @ L18": {
+        "sound": {
+          "alive": 1.787500023841858,
+          "name": -0.3125
+        },
+        "words": {
+          "alive": 2.125,
+          "name": 3.0
+        }
+      },
+      "random swap @ L18": {
+        "sound": {
+          "alive": 1.827500009536743,
+          "name": 3.5900000095367433
+        },
+        "words": {
+          "alive": 2.1375,
+          "name": 19.4875
+        }
+      },
+      "ablate pair @ L18 +after": {
+        "sound": {
+          "alive": 2.2437500953674316,
+          "name": 1.3187499046325684
+        },
+        "words": {
+          "alive": 2.5,
+          "name": 18.75
+        }
+      },
+      "random 2 @ L18 +after": {
+        "sound": {
+          "alive": 2.107499885559082,
+          "name": 4.222499942779541
+        },
+        "words": {
+          "alive": 2.3875,
+          "name": 23.45
+        }
+      },
+      "swap @ L18 +after": {
+        "sound": {
+          "alive": 1.7999999523162842,
+          "name": -1.568750023841858
+        },
+        "words": {
+          "alive": 2.125,
+          "name": -0.625
+        }
+      },
+      "random swap @ L18 +after": {
+        "sound": {
+          "alive": 1.8112499952316283,
+          "name": 3.616249990463257
+        },
+        "words": {
+          "alive": 2.1375,
+          "name": 19.5625
+        }
+      },
+      "ablate pair @ L6-L20": {
+        "sound": {
+          "alive": 1.7937500476837158,
+          "name": 0.3187500238418579
+        },
+        "words": {
+          "alive": 1.6875,
+          "name": 9.875
+        }
+      },
+      "random 2 @ L6-L20": {
+        "sound": {
+          "alive": 1.7787499904632569,
+          "name": 3.6449999809265137
+        },
+        "words": {
+          "alive": 1.9125,
+          "name": 19.7375
+        }
+      },
+      "ablate top-16 @ L6-L20": {
+        "sound": {
+          "alive": 1.6375000476837158,
+          "name": 3.5374999046325684
+        },
+        "words": {
+          "alive": 2.1875,
+          "name": 14.3125
+        }
+      },
+      "random 16 @ L6-L20": {
+        "sound": {
+          "alive": 1.59375,
+          "name": 3.0237499713897704
+        },
+        "words": {
+          "alive": 1.8875,
+          "name": 18.55
+        }
+      },
+      "swap @ L6-L20": {
+        "sound": {
+          "alive": 1.7625000476837158,
+          "name": 0.3875000476837158
+        },
+        "words": {
+          "alive": 1.5,
+          "name": 6.8125
+        }
+      },
+      "random swap @ L6-L20": {
+        "sound": {
+          "alive": 1.7900000095367432,
+          "name": 3.577500057220459
+        },
+        "words": {
+          "alive": 2.0,
+          "name": 19.4375
+        }
+      },
+      "ablate pair @ L6-L20 +after": {
+        "sound": {
+          "alive": 3.331249713897705,
+          "name": -0.5578126907348633
+        },
+        "words": {
+          "alive": 2.75,
+          "name": 19.0
+        }
+      },
+      "random 2 @ L6-L20 +after": {
+        "sound": {
+          "alive": 2.5799999713897703,
+          "name": 4.6
+        },
+        "words": {
+          "alive": 1.8125,
+          "name": 25.6875
+        }
+      },
+      "swap @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.6687500476837158,
+          "name": 0.71875
+        },
+        "words": {
+          "alive": 1.0,
+          "name": 5.9375
+        }
+      },
+      "random swap @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.7625000476837158,
+          "name": 3.6087499618530274
+        },
+        "words": {
+          "alive": 1.8375,
+          "name": 19.3875
+        }
+      }
+    },
+    "pig/vacuum_cleaner": {
+      "intact": {
+        "sound": {
+          "alive": 1.6687500476837158,
+          "name": 2.081249952316284,
+          "alive_auc": 0.995,
+          "p_alive": 0.09523809523809523,
+          "p_name": 0.09523809523809523
+        },
+        "words": {
+          "alive": 3.75,
+          "name": 17.4375,
+          "alive_auc": null
+        }
+      },
+      "ablate pair @ L8": {
+        "sound": {
+          "alive": 1.6687500476837158,
+          "name": 1.8937499523162842
+        },
+        "words": {
+          "alive": 3.5625,
+          "name": 15.8125
+        }
+      },
+      "random 2 @ L8": {
+        "sound": {
+          "alive": 1.6637500047683715,
+          "name": 2.100000095367432
+        },
+        "words": {
+          "alive": 3.7875,
+          "name": 17.4125
+        }
+      },
+      "ablate top-16 @ L8": {
+        "sound": {
+          "alive": 1.5499999523162842,
+          "name": 1.9937500953674316
+        },
+        "words": {
+          "alive": 3.5625,
+          "name": 16.375
+        }
+      },
+      "random 16 @ L8": {
+        "sound": {
+          "alive": 1.5987499475479126,
+          "name": 2.025
+        },
+        "words": {
+          "alive": 3.6125,
+          "name": 17.5125
+        }
+      },
+      "swap @ L8": {
+        "sound": {
+          "alive": 1.662500023841858,
+          "name": 1.71875
+        },
+        "words": {
+          "alive": 2.875,
+          "name": 12.5625
+        }
+      },
+      "random swap @ L8": {
+        "sound": {
+          "alive": 1.618749976158142,
+          "name": 2.0700000524520874
+        },
+        "words": {
+          "alive": 3.775,
+          "name": 17.4125
+        }
+      },
+      "ablate pair @ L8 +after": {
+        "sound": {
+          "alive": 1.649999976158142,
+          "name": 1.90625
+        },
+        "words": {
+          "alive": 3.625,
+          "name": 15.9375
+        }
+      },
+      "random 2 @ L8 +after": {
+        "sound": {
+          "alive": 1.5712499856948852,
+          "name": 2.1025000333786013
+        },
+        "words": {
+          "alive": 3.625,
+          "name": 17.575
+        }
+      },
+      "swap @ L8 +after": {
+        "sound": {
+          "alive": 1.7250001430511475,
+          "name": 1.681249976158142
+        },
+        "words": {
+          "alive": 3.25,
+          "name": 12.3125
+        }
+      },
+      "random swap @ L8 +after": {
+        "sound": {
+          "alive": 1.5762499570846558,
+          "name": 2.062499976158142
+        },
+        "words": {
+          "alive": 3.7625,
+          "name": 17.35
+        }
+      },
+      "ablate pair @ L14": {
+        "sound": {
+          "alive": 1.681249976158142,
+          "name": 1.7687500715255737
+        },
+        "words": {
+          "alive": 3.75,
+          "name": 14.6875
+        }
+      },
+      "random 2 @ L14": {
+        "sound": {
+          "alive": 1.678749942779541,
+          "name": 2.1
+        },
+        "words": {
+          "alive": 3.7875,
+          "name": 17.4125
+        }
+      },
+      "ablate top-16 @ L14": {
+        "sound": {
+          "alive": 1.6625001430511475,
+          "name": 2.1875
+        },
+        "words": {
+          "alive": 3.625,
+          "name": 16.1875
+        }
+      },
+      "random 16 @ L14": {
+        "sound": {
+          "alive": 1.7125000476837158,
+          "name": 2.0487500429153442
+        },
+        "words": {
+          "alive": 3.775,
+          "name": 17.4375
+        }
+      },
+      "swap @ L14": {
+        "sound": {
+          "alive": 1.6374999284744263,
+          "name": 1.4812500476837158
+        },
+        "words": {
+          "alive": 3.8125,
+          "name": 10.6875
+        }
+      },
+      "random swap @ L14": {
+        "sound": {
+          "alive": 1.6849999666213988,
+          "name": 2.036250042915344
+        },
+        "words": {
+          "alive": 3.75,
+          "name": 17.35
+        }
+      },
+      "ablate pair @ L14 +after": {
+        "sound": {
+          "alive": 2.1000003814697266,
+          "name": 2.221874952316284
+        },
+        "words": {
+          "alive": 6.8125,
+          "name": 16.5
+        }
+      },
+      "random 2 @ L14 +after": {
+        "sound": {
+          "alive": 2.4362499713897705,
+          "name": 2.5287500381469727
+        },
+        "words": {
+          "alive": 6.525,
+          "name": 19.825
+        }
+      },
+      "swap @ L14 +after": {
+        "sound": {
+          "alive": 1.712499976158142,
+          "name": 1.4187499284744263
+        },
+        "words": {
+          "alive": 3.8125,
+          "name": 9.8125
+        }
+      },
+      "random swap @ L14 +after": {
+        "sound": {
+          "alive": 1.7062500238418579,
+          "name": 2.0137500047683714
+        },
+        "words": {
+          "alive": 3.8,
+          "name": 17.425
+        }
+      },
+      "ablate pair @ L18": {
+        "sound": {
+          "alive": 1.6999999284744263,
+          "name": 1.7937499284744263
+        },
+        "words": {
+          "alive": 3.8125,
+          "name": 15.625
+        }
+      },
+      "random 2 @ L18": {
+        "sound": {
+          "alive": 1.683750057220459,
+          "name": 2.1825000286102294
+        },
+        "words": {
+          "alive": 3.775,
+          "name": 17.4125
+        }
+      },
+      "ablate top-16 @ L18": {
+        "sound": {
+          "alive": 1.6875,
+          "name": 2.4375
+        },
+        "words": {
+          "alive": 3.8125,
+          "name": 16.4375
+        }
+      },
+      "random 16 @ L18": {
+        "sound": {
+          "alive": 1.6862500429153442,
+          "name": 2.127500057220459
+        },
+        "words": {
+          "alive": 3.8125,
+          "name": 17.45
+        }
+      },
+      "swap @ L18": {
+        "sound": {
+          "alive": 1.6687500476837158,
+          "name": 1.4625000953674316
+        },
+        "words": {
+          "alive": 3.8125,
+          "name": 12.75
+        }
+      },
+      "random swap @ L18": {
+        "sound": {
+          "alive": 1.6549999952316283,
+          "name": 2.109999990463257
+        },
+        "words": {
+          "alive": 3.7375,
+          "name": 17.5125
+        }
+      },
+      "ablate pair @ L18 +after": {
+        "sound": {
+          "alive": 2.0562500953674316,
+          "name": 1.8406249284744263
+        },
+        "words": {
+          "alive": 4.625,
+          "name": 18.875
+        }
+      },
+      "random 2 @ L18 +after": {
+        "sound": {
+          "alive": 1.9487499475479126,
+          "name": 2.568125009536743
+        },
+        "words": {
+          "alive": 4.325,
+          "name": 20.7375
+        }
+      },
+      "swap @ L18 +after": {
+        "sound": {
+          "alive": 1.6875,
+          "name": 0.875
+        },
+        "words": {
+          "alive": 3.875,
+          "name": 9.9375
+        }
+      },
+      "random swap @ L18 +after": {
+        "sound": {
+          "alive": 1.652500033378601,
+          "name": 1.9487499952316285
+        },
+        "words": {
+          "alive": 3.775,
+          "name": 17.6125
+        }
+      },
+      "ablate pair @ L6-L20": {
+        "sound": {
+          "alive": 1.7000000476837158,
+          "name": 1.181249976158142
+        },
+        "words": {
+          "alive": 3.625,
+          "name": 11.875
+        }
+      },
+      "random 2 @ L6-L20": {
+        "sound": {
+          "alive": 1.6225000381469727,
+          "name": 2.0337500095367433
+        },
+        "words": {
+          "alive": 3.7,
+          "name": 17.4625
+        }
+      },
+      "ablate top-16 @ L6-L20": {
+        "sound": {
+          "alive": 1.524999976158142,
+          "name": 2.674999952316284
+        },
+        "words": {
+          "alive": 3.875,
+          "name": 16.0
+        }
+      },
+      "random 16 @ L6-L20": {
+        "sound": {
+          "alive": 1.5637499570846558,
+          "name": 1.8674999713897704
+        },
+        "words": {
+          "alive": 3.6375,
+          "name": 17.35
+        }
+      },
+      "swap @ L6-L20": {
+        "sound": {
+          "alive": 1.65625,
+          "name": 1.1875
+        },
+        "words": {
+          "alive": 3.5625,
+          "name": 10.875
+        }
+      },
+      "random swap @ L6-L20": {
+        "sound": {
+          "alive": 1.5787499666213989,
+          "name": 2.0162500143051147
+        },
+        "words": {
+          "alive": 3.8125,
+          "name": 17.5875
+        }
+      },
+      "ablate pair @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.65625,
+          "name": 1.737499713897705
+        },
+        "words": {
+          "alive": 6.9375,
+          "name": 17.9375
+        }
+      },
+      "random 2 @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.6587499618530273,
+          "name": 2.9412499189376833
+        },
+        "words": {
+          "alive": 5.5625,
+          "name": 22.4125
+        }
+      },
+      "swap @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.618749976158142,
+          "name": 1.212499976158142
+        },
+        "words": {
+          "alive": 3.5625,
+          "name": 10.3125
+        }
+      },
+      "random swap @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.5462500333786011,
+          "name": 1.9587499618530273
+        },
+        "words": {
+          "alive": 3.8,
+          "name": 17.5125
+        }
+      }
+    },
+    "frog/washing_machine": {
+      "intact": {
+        "sound": {
+          "alive": 2.3249998092651367,
+          "name": 4.678125381469727,
+          "alive_auc": 1.0,
+          "p_alive": 0.047619047619047616,
+          "p_name": 0.047619047619047616
+        },
+        "words": {
+          "alive": 2.875,
+          "name": 21.40625,
+          "alive_auc": null
+        }
+      },
+      "ablate pair @ L8": {
+        "sound": {
+          "alive": 2.3499999046325684,
+          "name": 3.5875000953674316
+        },
+        "words": {
+          "alive": 2.5,
+          "name": 17.6875
+        }
+      },
+      "random 2 @ L8": {
+        "sound": {
+          "alive": 2.3824999809265135,
+          "name": 4.7600000381469725
+        },
+        "words": {
+          "alive": 2.9,
+          "name": 21.55
+        }
+      },
+      "ablate top-16 @ L8": {
+        "sound": {
+          "alive": 2.2249999046325684,
+          "name": 5.137499809265137
+        },
+        "words": {
+          "alive": 3.0,
+          "name": 20.46875
+        }
+      },
+      "random 16 @ L8": {
+        "sound": {
+          "alive": 2.3337499141693114,
+          "name": 4.808749961853027
+        },
+        "words": {
+          "alive": 2.9625,
+          "name": 21.55625
+        }
+      },
+      "swap @ L8": {
+        "sound": {
+          "alive": 2.1750001907348633,
+          "name": 2.2562499046325684
+        },
+        "words": {
+          "alive": 1.8125,
+          "name": 10.5
+        }
+      },
+      "random swap @ L8": {
+        "sound": {
+          "alive": 2.3199999809265135,
+          "name": 4.660000038146973
+        },
+        "words": {
+          "alive": 2.8875,
+          "name": 21.4125
+        }
+      },
+      "ablate pair @ L8 +after": {
+        "sound": {
+          "alive": 2.3499999046325684,
+          "name": 3.6187500953674316
+        },
+        "words": {
+          "alive": 2.625,
+          "name": 17.5
+        }
+      },
+      "random 2 @ L8 +after": {
+        "sound": {
+          "alive": 2.2762500286102294,
+          "name": 4.801249980926514
+        },
+        "words": {
+          "alive": 2.8,
+          "name": 21.6875
+        }
+      },
+      "swap @ L8 +after": {
+        "sound": {
+          "alive": 2.0875000953674316,
+          "name": 2.2125000953674316
+        },
+        "words": {
+          "alive": 1.8125,
+          "name": 9.9375
+        }
+      },
+      "random swap @ L8 +after": {
+        "sound": {
+          "alive": 2.2574999809265135,
+          "name": 4.634375095367432
+        },
+        "words": {
+          "alive": 2.8,
+          "name": 21.375
+        }
+      },
+      "ablate pair @ L14": {
+        "sound": {
+          "alive": 2.4312500953674316,
+          "name": 3.734375
+        },
+        "words": {
+          "alive": 3.125,
+          "name": 18.75
+        }
+      },
+      "random 2 @ L14": {
+        "sound": {
+          "alive": 2.415000009536743,
+          "name": 4.850625228881836
+        },
+        "words": {
+          "alive": 3.0,
+          "name": 21.825
+        }
+      },
+      "ablate top-16 @ L14": {
+        "sound": {
+          "alive": 2.46875,
+          "name": 5.303125381469727
+        },
+        "words": {
+          "alive": 3.25,
+          "name": 20.3125
+        }
+      },
+      "random 16 @ L14": {
+        "sound": {
+          "alive": 2.4,
+          "name": 4.776249980926513
+        },
+        "words": {
+          "alive": 3.025,
+          "name": 22.01875
+        }
+      },
+      "swap @ L14": {
+        "sound": {
+          "alive": 2.3062500953674316,
+          "name": 2.4250001907348633
+        },
+        "words": {
+          "alive": 2.8125,
+          "name": 12.125
+        }
+      },
+      "random swap @ L14": {
+        "sound": {
+          "alive": 2.3375,
+          "name": 4.738124942779541
+        },
+        "words": {
+          "alive": 3.0,
+          "name": 21.39375
+        }
+      },
+      "ablate pair @ L14 +after": {
+        "sound": {
+          "alive": 3.6812496185302734,
+          "name": 5.737500190734863
+        },
+        "words": {
+          "alive": 7.375,
+          "name": 32.34375
+        }
+      },
+      "random 2 @ L14 +after": {
+        "sound": {
+          "alive": 3.398750066757202,
+          "name": 6.048124980926514
+        },
+        "words": {
+          "alive": 6.5875,
+          "name": 28.11875
+        }
+      },
+      "swap @ L14 +after": {
+        "sound": {
+          "alive": 2.3000001907348633,
+          "name": 2.2312498092651367
+        },
+        "words": {
+          "alive": 2.875,
+          "name": 11.1875
+        }
+      },
+      "random swap @ L14 +after": {
+        "sound": {
+          "alive": 2.362499952316284,
+          "name": 4.657499885559082
+        },
+        "words": {
+          "alive": 3.1,
+          "name": 21.3375
+        }
+      },
+      "ablate pair @ L18": {
+        "sound": {
+          "alive": 2.3499999046325684,
+          "name": 3.1906251907348633
+        },
+        "words": {
+          "alive": 2.9375,
+          "name": 19.625
+        }
+      },
+      "random 2 @ L18": {
+        "sound": {
+          "alive": 2.3387499809265138,
+          "name": 4.7418749809265135
+        },
+        "words": {
+          "alive": 2.8875,
+          "name": 21.625
+        }
+      },
+      "ablate top-16 @ L18": {
+        "sound": {
+          "alive": 2.3812499046325684,
+          "name": 4.534374713897705
+        },
+        "words": {
+          "alive": 2.9375,
+          "name": 20.1875
+        }
+      },
+      "random 16 @ L18": {
+        "sound": {
+          "alive": 2.3537500381469725,
+          "name": 4.651875019073486
+        },
+        "words": {
+          "alive": 2.8875,
+          "name": 21.76875
+        }
+      },
+      "swap @ L18": {
+        "sound": {
+          "alive": 2.3125,
+          "name": 1.7937500476837158
+        },
+        "words": {
+          "alive": 2.875,
+          "name": 14.375
+        }
+      },
+      "random swap @ L18": {
+        "sound": {
+          "alive": 2.3137500286102295,
+          "name": 4.759375
+        },
+        "words": {
+          "alive": 2.8875,
+          "name": 21.375
+        }
+      },
+      "ablate pair @ L18 +after": {
+        "sound": {
+          "alive": 2.875,
+          "name": 3.7468748092651367
+        },
+        "words": {
+          "alive": 3.5,
+          "name": 25.0
+        }
+      },
+      "random 2 @ L18 +after": {
+        "sound": {
+          "alive": 2.7199999332427978,
+          "name": 5.885000133514405
+        },
+        "words": {
+          "alive": 3.3875,
+          "name": 25.63125
+        }
+      },
+      "swap @ L18 +after": {
+        "sound": {
+          "alive": 2.1500000953674316,
+          "name": 0.2875000238418579
+        },
+        "words": {
+          "alive": 2.625,
+          "name": 11.9375
+        }
+      },
+      "random swap @ L18 +after": {
+        "sound": {
+          "alive": 2.308750057220459,
+          "name": 4.734375
+        },
+        "words": {
+          "alive": 2.875,
+          "name": 21.45625
+        }
+      },
+      "ablate pair @ L6-L20": {
+        "sound": {
+          "alive": 2.1374998092651367,
+          "name": 1.725000023841858
+        },
+        "words": {
+          "alive": 2.125,
+          "name": 14.625
+        }
+      },
+      "random 2 @ L6-L20": {
+        "sound": {
+          "alive": 2.3987499713897704,
+          "name": 4.761250019073486
+        },
+        "words": {
+          "alive": 2.9375,
+          "name": 22.075
+        }
+      },
+      "ablate top-16 @ L6-L20": {
+        "sound": {
+          "alive": 2.1812500953674316,
+          "name": 5.243749618530273
+        },
+        "words": {
+          "alive": 3.0,
+          "name": 19.6875
+        }
+      },
+      "random 16 @ L6-L20": {
+        "sound": {
+          "alive": 2.2799999713897705,
+          "name": 4.275
+        },
+        "words": {
+          "alive": 2.7125,
+          "name": 22.38125
+        }
+      },
+      "swap @ L6-L20": {
+        "sound": {
+          "alive": 2.043750047683716,
+          "name": 1.1749999523162842
+        },
+        "words": {
+          "alive": 1.6875,
+          "name": 11.3125
+        }
+      },
+      "random swap @ L6-L20": {
+        "sound": {
+          "alive": 2.298750066757202,
+          "name": 4.7418749809265135
+        },
+        "words": {
+          "alive": 2.875,
+          "name": 21.45625
+        }
+      },
+      "ablate pair @ L6-L20 +after": {
+        "sound": {
+          "alive": 2.8249998092651367,
+          "name": 2.0843751430511475
+        },
+        "words": {
+          "alive": 3.625,
+          "name": 24.6875
+        }
+      },
+      "random 2 @ L6-L20 +after": {
+        "sound": {
+          "alive": 3.3037500381469727,
+          "name": 6.272187614440918
+        },
+        "words": {
+          "alive": 4.65,
+          "name": 29.29375
+        }
+      },
+      "swap @ L6-L20 +after": {
+        "sound": {
+          "alive": 1.9375,
+          "name": 0.5874999761581421
+        },
+        "words": {
+          "alive": 1.6875,
+          "name": 9.3125
+        }
+      },
+      "random swap @ L6-L20 +after": {
+        "sound": {
+          "alive": 2.278750109672546,
+          "name": 4.683750152587891
+        },
+        "words": {
+          "alive": 3.0375,
+          "name": 21.3625
+        }
+      }
+    }
+  },
+  "intact_nulls": {},
+  "summary": {
+    "intact": {
+      "sound": {
+        "alive": {
+          "mean": 1.787499949336052,
+          "retention": 1.0,
+          "p": 0.047619047619047616
+        },
+        "name": {
+          "mean": 3.3214844167232513,
+          "retention": 1.0,
+          "p": 0.047619047619047616
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.109375,
+          "retention": 1.0
+        },
+        "name": {
+          "mean": 16.31640625,
+          "retention": 1.0
+        }
+      }
+    },
+    "ablate pair @ L8": {
+      "sound": {
+        "alive": {
+          "mean": 1.8171874731779099,
+          "retention": 1.0166084054172337
+        },
+        "name": {
+          "mean": 2.496874988079071,
+          "retention": 0.7517346688449367
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 1.90625,
+          "retention": 0.9037037037037037
+        },
+        "name": {
+          "mean": 13.8125,
+          "retention": 0.8465405793631793
+        }
+      }
+    },
+    "random 2 @ L8": {
+      "sound": {
+        "alive": {
+          "mean": 1.8196875035762787,
+          "retention": 1.0180070238615573
+        },
+        "name": {
+          "mean": 3.3271875262260435,
+          "retention": 1.001717036357021
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.1046875,
+          "retention": 0.9977777777777777
+        },
+        "name": {
+          "mean": 16.29375,
+          "retention": 0.9986114436198228
+        }
+      }
+    },
+    "ablate top-16 @ L8": {
+      "sound": {
+        "alive": {
+          "mean": 1.7374999821186066,
+          "retention": 0.972027989575039
+        },
+        "name": {
+          "mean": 3.293749913573265,
+          "retention": 0.9916499674030242
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.03125,
+          "retention": 0.9629629629629629
+        },
+        "name": {
+          "mean": 15.36328125,
+          "retention": 0.9415848695235816
+        }
+      }
+    },
+    "random 16 @ L8": {
+      "sound": {
+        "alive": {
+          "mean": 1.7717187374830246,
+          "retention": 0.9911713497620578
+        },
+        "name": {
+          "mean": 3.213124996423721,
+          "retention": 0.9673762069290602
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.0703125,
+          "retention": 0.9814814814814815
+        },
+        "name": {
+          "mean": 16.14765625,
+          "retention": 0.9896576490304047
+        }
+      }
+    },
+    "swap @ L8": {
+      "sound": {
+        "alive": {
+          "mean": 1.7257812917232513,
+          "retention": 0.9654720786785335
+        },
+        "name": {
+          "mean": 1.532812461256981,
+          "retention": 0.46148416459203156
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 1.3046875,
+          "retention": 0.6185185185185185
+        },
+        "name": {
+          "mean": 8.859375,
+          "retention": 0.5429734259037586
+        }
+      }
+    },
+    "random swap @ L8": {
+      "sound": {
+        "alive": {
+          "mean": 1.7992187589406967,
+          "retention": 1.006555977587019
+        },
+        "name": {
+          "mean": 3.2775000423192977,
+          "retention": 0.9867576153052238
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.071875,
+          "retention": 0.9822222222222222
+        },
+        "name": {
+          "mean": 16.2390625,
+          "retention": 0.9952597558056021
+        }
+      }
+    },
+    "ablate pair @ L8 +after": {
+      "sound": {
+        "alive": {
+          "mean": 1.8609375208616257,
+          "retention": 1.0410839572626849
+        },
+        "name": {
+          "mean": 2.506250023841858,
+          "retention": 0.7545572128001589
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 1.828125,
+          "retention": 0.8666666666666667
+        },
+        "name": {
+          "mean": 13.8671875,
+          "retention": 0.8498922671774001
+        }
+      }
+    },
+    "random 2 @ L8 +after": {
+      "sound": {
+        "alive": {
+          "mean": 1.7710937589406968,
+          "retention": 0.9908217114067897
+        },
+        "name": {
+          "mean": 3.3582812637090687,
+          "retention": 1.011078434329106
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 1.9484375,
+          "retention": 0.9237037037037037
+        },
+        "name": {
+          "mean": 16.4125,
+          "retention": 1.0058893943021308
+        }
+      }
+    },
+    "swap @ L8 +after": {
+      "sound": {
+        "alive": {
+          "mean": 1.7789063155651093,
+          "retention": 0.9951923725792917
+        },
+        "name": {
+          "mean": 1.5070311725139618,
+          "retention": 0.4537221866603533
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 1.34375,
+          "retention": 0.6370370370370371
+        },
+        "name": {
+          "mean": 8.703125,
+          "retention": 0.5333971750059852
+        }
+      }
+    },
+    "random swap @ L8 +after": {
+      "sound": {
+        "alive": {
+          "mean": 1.7662499964237213,
+          "retention": 0.9881119141176906
+        },
+        "name": {
+          "mean": 3.270078110694885,
+          "retention": 0.9845230928167111
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.0203125,
+          "retention": 0.9577777777777778
+        },
+        "name": {
+          "mean": 16.2265625,
+          "retention": 0.9944936557337802
+        }
+      }
+    },
+    "ablate pair @ L14": {
+      "sound": {
+        "alive": {
+          "mean": 1.8445312976837158,
+          "retention": 1.0319056503295834
+        },
+        "name": {
+          "mean": 2.387890636920929,
+          "retention": 0.7189227277112015
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.1796875,
+          "retention": 1.0333333333333334
+        },
+        "name": {
+          "mean": 14.0390625,
+          "retention": 0.8604261431649509
+        }
+      }
+    },
+    "random 2 @ L14": {
+      "sound": {
+        "alive": {
+          "mean": 1.8329687297344206,
+          "retention": 1.0254370806641184
+        },
+        "name": {
+          "mean": 3.358828157186508,
+          "retention": 1.0112430876614191
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.14375,
+          "retention": 1.0162962962962963
+        },
+        "name": {
+          "mean": 16.4453125,
+          "retention": 1.0079004069906632
+        }
+      }
+    },
+    "ablate top-16 @ L14": {
+      "sound": {
+        "alive": {
+          "mean": 1.8671875,
+          "retention": 1.0445804491874515
+        },
+        "name": {
+          "mean": 3.181640610098839,
+          "retention": 0.9578971962293977
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.1640625,
+          "retention": 1.025925925925926
+        },
+        "name": {
+          "mean": 15.5703125,
+          "retention": 0.9542734019631315
+        }
+      }
+    },
+    "random 16 @ L14": {
+      "sound": {
+        "alive": {
+          "mean": 1.825,
+          "retention": 1.0209790499171074
+        },
+        "name": {
+          "mean": 3.277031269669533,
+          "retention": 0.9866164818266489
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.1515625,
+          "retention": 1.02
+        },
+        "name": {
+          "mean": 16.34296875,
+          "retention": 1.0016279626526214
+        }
+      }
+    },
+    "swap @ L14": {
+      "sound": {
+        "alive": {
+          "mean": 1.7960937172174454,
+          "retention": 1.004807702447536
+        },
+        "name": {
+          "mean": 1.5234375670552254,
+          "retention": 0.4586616632566184
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.171875,
+          "retention": 1.0296296296296297
+        },
+        "name": {
+          "mean": 9.0859375,
+          "retention": 0.5568589897055303
+        }
+      }
+    },
+    "random swap @ L14": {
+      "sound": {
+        "alive": {
+          "mean": 1.7970312416553498,
+          "retention": 1.0053321916584324
+        },
+        "name": {
+          "mean": 3.2635156154632563,
+          "retention": 0.9825473210206468
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.121875,
+          "retention": 1.0059259259259261
+        },
+        "name": {
+          "mean": 16.26015625,
+          "retention": 0.9965525496768016
+        }
+      }
+    },
+    "ablate pair @ L14 +after": {
+      "sound": {
+        "alive": {
+          "mean": 3.1953125,
+          "retention": 1.7875874632538395
+        },
+        "name": {
+          "mean": 3.1582031324505806,
+          "retention": 0.9508408699885599
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 4.390625,
+          "retention": 2.0814814814814815
+        },
+        "name": {
+          "mean": 18.97265625,
+          "retention": 1.16279626526215
+        }
+      }
+    },
+    "random 2 @ L14 +after": {
+      "sound": {
+        "alive": {
+          "mean": 2.9682812333106994,
+          "retention": 1.6605769608067604
+        },
+        "name": {
+          "mean": 4.087656277418137,
+          "retention": 1.2306715204916536
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 4.021875,
+          "retention": 1.9066666666666665
+        },
+        "name": {
+          "mean": 19.3796875,
+          "retention": 1.1877423988508498
+        }
+      }
+    },
+    "swap @ L14 +after": {
+      "sound": {
+        "alive": {
+          "mean": 1.8437500149011612,
+          "retention": 1.0314685690402412
+        },
+        "name": {
+          "mean": 1.352343738079071,
+          "retention": 0.4071504087961974
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.2265625,
+          "retention": 1.0555555555555556
+        },
+        "name": {
+          "mean": 8.4453125,
+          "retention": 0.5175963610246589
+        }
+      }
+    },
+    "random swap @ L14 +after": {
+      "sound": {
+        "alive": {
+          "mean": 1.8024999886751174,
+          "retention": 1.008391630637325
+        },
+        "name": {
+          "mean": 3.222499968111515,
+          "retention": 0.970198731593211
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.1296875,
+          "retention": 1.0096296296296297
+        },
+        "name": {
+          "mean": 16.259375,
+          "retention": 0.9965046684223126
+        }
+      }
+    },
+    "ablate pair @ L18": {
+      "sound": {
+        "alive": {
+          "mean": 1.8015624731779099,
+          "retention": 1.0078671464282174
+        },
+        "name": {
+          "mean": 2.2824218720197678,
+          "retention": 0.6871692248586397
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.1015625,
+          "retention": 0.9962962962962963
+        },
+        "name": {
+          "mean": 14.7734375,
+          "retention": 0.9054345223844865
+        }
+      }
+    },
+    "random 2 @ L18": {
+      "sound": {
+        "alive": {
+          "mean": 1.7949999898672104,
+          "retention": 1.0041958269895024
+        },
+        "name": {
+          "mean": 3.336328130960464,
+          "retention": 1.0044690001140684
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.1078125,
+          "retention": 0.9992592592592593
+        },
+        "name": {
+          "mean": 16.348437500000003,
+          "retention": 1.0019631314340438
+        }
+      }
+    },
+    "ablate top-16 @ L18": {
+      "sound": {
+        "alive": {
+          "mean": 1.8062500208616257,
+          "retention": 1.0104895508011278
+        },
+        "name": {
+          "mean": 3.198828026652336,
+          "retention": 0.9630718152843482
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.109375,
+          "retention": 1.0
+        },
+        "name": {
+          "mean": 15.75,
+          "retention": 0.965286090495571
+        }
+      }
+    },
+    "random 16 @ L18": {
+      "sound": {
+        "alive": {
+          "mean": 1.8025000035762786,
+          "retention": 1.0083916389736394
+        },
+        "name": {
+          "mean": 3.2821093678474424,
+          "retention": 0.9881453458948775
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.1171875,
+          "retention": 1.0037037037037038
+        },
+        "name": {
+          "mean": 16.36171875,
+          "retention": 1.0027771127603544
+        }
+      }
+    },
+    "swap @ L18": {
+      "sound": {
+        "alive": {
+          "mean": 1.7796875089406967,
+          "retention": 0.9956294038507486
+        },
+        "name": {
+          "mean": 1.4226562678813934,
+          "retention": 0.4283194166796328
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.109375,
+          "retention": 1.0
+        },
+        "name": {
+          "mean": 10.3828125,
+          "retention": 0.6363418721570505
+        }
+      }
+    },
+    "random swap @ L18": {
+      "sound": {
+        "alive": {
+          "mean": 1.787343755364418,
+          "retention": 0.9999126187546512
+        },
+        "name": {
+          "mean": 3.2872655987739563,
+          "retention": 0.989697733405881
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.0984375,
+          "retention": 0.9948148148148149
+        },
+        "name": {
+          "mean": 16.332812500000003,
+          "retention": 1.0010055063442664
+        }
+      }
+    },
+    "ablate pair @ L18 +after": {
+      "sound": {
+        "alive": {
+          "mean": 2.2015624940395355,
+          "retention": 1.2316433882178754
+        },
+        "name": {
+          "mean": 2.2332030907273293,
+          "retention": 0.672350916199828
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.6015625,
+          "retention": 1.2333333333333334
+        },
+        "name": {
+          "mean": 18.75,
+          "retention": 1.1491501077328226
+        }
+      }
+    },
+    "random 2 @ L18 +after": {
+      "sound": {
+        "alive": {
+          "mean": 2.0964062184095384,
+          "retention": 1.1728147008833352
+        },
+        "name": {
+          "mean": 3.9566406279802324,
+          "retention": 1.191226611830256
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.44375,
+          "retention": 1.1585185185185185
+        },
+        "name": {
+          "mean": 19.388281250000002,
+          "retention": 1.1882690926502275
+        }
+      }
+    },
+    "swap @ L18 +after": {
+      "sound": {
+        "alive": {
+          "mean": 1.745312511920929,
+          "retention": 0.9763986357421756
+        },
+        "name": {
+          "mean": 0.3968749828636646,
+          "retention": 0.11948723313752417
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.0234375,
+          "retention": 0.9592592592592593
+        },
+        "name": {
+          "mean": 7.7109375,
+          "retention": 0.4725879818051233
+        }
+      }
+    },
+    "random swap @ L18 +after": {
+      "sound": {
+        "alive": {
+          "mean": 1.7904687732458116,
+          "retention": 1.0016608805560316
+        },
+        "name": {
+          "mean": 3.246640606224537,
+          "retention": 0.9774667585005411
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.0953125000000004,
+          "retention": 0.9933333333333335
+        },
+        "name": {
+          "mean": 16.40234375,
+          "retention": 1.0052669379937755
+        }
+      }
+    },
+    "ablate pair @ L6-L20": {
+      "sound": {
+        "alive": {
+          "mean": 1.8210937678813934,
+          "retention": 1.0187937451734304
+        },
+        "name": {
+          "mean": 1.1296875141561031,
+          "retention": 0.340115253429542
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 1.890625,
+          "retention": 0.8962962962962963
+        },
+        "name": {
+          "mean": 10.6875,
+          "retention": 0.6550155614077089
+        }
+      }
+    },
+    "random 2 @ L6-L20": {
+      "sound": {
+        "alive": {
+          "mean": 1.825624993443489,
+          "retention": 1.0213286966086899
+        },
+        "name": {
+          "mean": 3.309843757748604,
+          "retention": 0.9964953443960062
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.0796875,
+          "retention": 0.9859259259259259
+        },
+        "name": {
+          "mean": 16.474999999999998,
+          "retention": 1.00971989466124
+        }
+      }
+    },
+    "ablate top-16 @ L6-L20": {
+      "sound": {
+        "alive": {
+          "mean": 1.6523437649011612,
+          "retention": 0.9243881464247912
+        },
+        "name": {
+          "mean": 3.1187499947845936,
+          "retention": 0.9389627056752349
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 1.96875,
+          "retention": 0.9333333333333333
+        },
+        "name": {
+          "mean": 14.4375,
+          "retention": 0.8848455829542734
+        }
+      }
+    },
+    "random 16 @ L6-L20": {
+      "sound": {
+        "alive": {
+          "mean": 1.697968754172325,
+          "retention": 0.9499126166705726
+        },
+        "name": {
+          "mean": 2.944531212747097,
+          "retention": 0.8865106209506077
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 1.9171875,
+          "retention": 0.9088888888888889
+        },
+        "name": {
+          "mean": 16.04296875,
+          "retention": 0.9832415609288964
+        }
+      }
+    },
+    "swap @ L6-L20": {
+      "sound": {
+        "alive": {
+          "mean": 1.6921875178813934,
+          "retention": 0.9466783585140457
+        },
+        "name": {
+          "mean": 0.9960937574505806,
+          "retention": 0.29989415348010523
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 1.71875,
+          "retention": 0.8148148148148148
+        },
+        "name": {
+          "mean": 8.5390625,
+          "retention": 0.523342111563323
+        }
+      }
+    },
+    "random swap @ L6-L20": {
+      "sound": {
+        "alive": {
+          "mean": 1.762656256556511,
+          "retention": 0.9861014302189105
+        },
+        "name": {
+          "mean": 3.2449218809604643,
+          "retention": 0.9769493015299713
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.0359375,
+          "retention": 0.9651851851851853
+        },
+        "name": {
+          "mean": 16.24609375,
+          "retention": 0.995690687096002
+        }
+      }
+    },
+    "ablate pair @ L6-L20 +after": {
+      "sound": {
+        "alive": {
+          "mean": 2.882812410593033,
+          "retention": 1.612762233455628
+        },
+        "name": {
+          "mean": 0.909960949793458,
+          "retention": 0.2739621312723674
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 3.3203125,
+          "retention": 1.5740740740740742
+        },
+        "name": {
+          "mean": 17.38671875,
+          "retention": 1.0655973186497487
+        }
+      }
+    },
+    "random 2 @ L6-L20 +after": {
+      "sound": {
+        "alive": {
+          "mean": 2.554843765497208,
+          "retention": 1.429283265963827
+        },
+        "name": {
+          "mean": 4.418242213129997,
+          "retention": 1.3302010964991164
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 3.01875,
+          "retention": 1.431111111111111
+        },
+        "name": {
+          "mean": 21.249218749999997,
+          "retention": 1.30232224084271
+        }
+      }
+    },
+    "swap @ L6-L20 +after": {
+      "sound": {
+        "alive": {
+          "mean": 1.6414062678813934,
+          "retention": 0.9182692667997426
+        },
+        "name": {
+          "mean": 0.7828125022351742,
+          "retention": 0.23568152188034147
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 1.65625,
+          "retention": 0.7851851851851852
+        },
+        "name": {
+          "mean": 8.1640625,
+          "retention": 0.5003591094086665
+        }
+      }
+    },
+    "random swap @ L6-L20 +after": {
+      "sound": {
+        "alive": {
+          "mean": 1.7250000402331351,
+          "retention": 0.9650350148954512
+        },
+        "name": {
+          "mean": 3.213437494635582,
+          "retention": 0.9674702908303087
+        }
+      },
+      "words": {
+        "alive": {
+          "mean": 2.0390625,
+          "retention": 0.9666666666666667
+        },
+        "name": {
+          "mean": 16.2,
+          "retention": 0.9928656930811587
+        }
+      }
+    }
+  }
+}
