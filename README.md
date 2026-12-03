@@ -1070,8 +1070,8 @@ them (0.74 with shuffled bridges). The correct pairing adds a little on top (0.8
 | slots, auto gain | +0.136, p 0.19 | **+1.24**, 100% of clips, p 0.048 |
 
 In the slots form the *quiet/loud* margin runs from −0.10 (one sounding slot) to −2.22 (six), and at auto gain from
-+1.20 to −1.96: the answer flips from *quiet* to *loud*. **Qwen sums the slots.** More sounding slots means more sound,
-and it calls that loud. One averaged token, by contrast, carries duration, not loudness. In human hearing, a short sound
++1.20 to −1.96: the answer flips from *quiet* to *loud*. **Qwen sums the slots** — *wrong, see Stage 12: it was the silence slots that crossed, as "quiet".* More sounding
+slots means more sound, and it calls that loud. One averaged token, by contrast, carries duration, not loudness. In human hearing, a short sound
 also seems quieter: loudness grows with duration up to a few hundred milliseconds. This is the same direction, but I am
 not claiming the same mechanism.
 
@@ -1085,7 +1085,8 @@ How the predictions did:
 4. **Holds.** Shuffled bridges also see sameness (0.74); within-kind pairs score lower. The real bridge adds a little.
 5. **Fails, reversed.** In the whole form k moved *short*, not *quiet*. In the slots form it moved *quiet*, strongly,
    and *short* not significantly. Neon's reading of yesterday (averaging turns silence into quiet) was not what
-   happened here; what happened is that separate slots get added up.
+   happened here; what happened is that separate slots get added up. (*Stage 12 overturned this: the silence
+   slots, not the sounding ones, moved the answer.*)
 
 Caveats:
 
@@ -1136,6 +1137,67 @@ python3.13 slotclock.py
 ```
 
 About 20–30 minutes on the 3060; `--skip C` saves a third of it.
+
+### Stage 12 result (3 December 2026; 150 clips that sound for 3 s, 20 shuffled bridges, p = 0.048 is the floor)
+
+**Two corrections and one real gain.** Stage 11's "Qwen sums the slots" was wrong: the silence slots did it, and
+silence crossed as *quiet*. Entering Qwen at L4 instead of L8 triples the order reading. And a change in loudness
+crosses as itself, while a change in duration does not cross along Qwen's own word direction for it at all.
+
+**A. Silence.** Effect on the *quiet/loud* margin per second of sound (+ = less sound → more *quiet*); margins by k:
+
+| silence slots | effect | p | margin at k = 1, 2, 3, 4, 6 |
+|---|---|---|---|
+| **patched** (bridged near-silence) | **+0.93**, 99% of clips | **0.048** | −0.14, −0.59, −1.01, −1.42, −2.49 |
+| empty (plain placeholder) | −0.06 | 0.24 | −2.49, −3.02, −3.05, −2.89, −2.49 |
+| dropped | +0.22 | 0.52 | −1.29, −3.34, −2.83, −2.60, −2.49 |
+
+With empty or dropped slots, Qwen says *loud* from the first half-second on, and more sound changes nothing. The
+gradient only exists when bridged silence fills the gaps: **each silence slot pulls toward *quiet***. Bridged silence
+lands nearest *crickets*, *mouse click*, *door knock*, *thunderstorm* and *clock tick*, not *breathing* as I predicted.
+So silence did cross, and it crossed as a property, not as a class. No form moved *short or long* (all p ≥ 0.38).
+
+**B. Time against density.** Neither moved anything. Duration effect on *short* +0.04 (p 0.33), density −0.02
+(p 0.24); on *quiet*, duration +0.23 (p 0.43), density −0.36 (p 0.33). Cell means sit within 0.4 nats of each other.
+At 0.8 against 1.6 s, Qwen reads neither the clock nor the count from a row of slots.
+
+**C. The entry layer.** Order reading (*first* and *last* must flip), nats:
+
+| entering at | sound, all 11 pairs | cross-kind | within-kind | oracle median (min) | pairs at p 0.048 |
+|---|---|---|---|---|---|
+| Qwen L8 (Stage 11, reproduced exactly) | +0.088 | +0.137 | +0.002 | 1.00 (0.56) | 2 |
+| **Qwen L4** | **+0.263** (p 0.048) | **+0.375** | +0.066 | **2.06** (1.00) | **5** |
+
+Entering before Qwen's early layers, where it builds "first this, then that", doubles the oracle and triples the
+sound. Rooster/helicopter reaches +0.77 (10/10 right), dog/rain +0.59 (9/10). Within-kind pairs lean the right way
+(60–80% of items) but stay small.
+
+**D. The geometry of changes.** Mean cosine of the bridged sound change with Qwen's own word change, at Qwen L8:
+
+| sound change \ Qwen change | long − short | loud − quiet | happy − sad |
+|---|---|---|---|
+| 2.5 s cut − 0.5 s cut | +0.003 (p 0.52) | −0.002 (p 0.33) | −0.003 (p 0.52) |
+| original − ×0.1 | +0.052 (p 0.10) | **+0.045 (p 0.048)** | −0.003 (p 0.43) |
+
+The cosines are small: one direction in 2048 dimensions, through a bridge fitted on 46 nouns. But the pattern is
+clean. **Loudness crosses as itself** (beating all 20 shuffles, the unrelated column at zero). Its pull toward
+*long − short* follows Qwen's own entanglement of the two words (cosine 0.14 between Qwen's *long − short* and
+*loud − quiet*). **Duration does not cross at all along Qwen's word direction**, although a shorter sound does move
+Qwen's *short or long?* answer (Stages 10 and 11). The landmarks align and loudness aligns; duration reaches the
+answer by some other route. That is the shape Antti's idea predicts — each organ learns its own time axis, and a
+rotation fitted on things does not line those axes up — but this run shows the shape, it does not prove the cause.
+
+How the predictions did:
+
+1. **Fails.** Qwen does not sum the sounding slots; the silence slots pull toward *quiet*. Silence lands nearest
+   *crickets*, not *breathing*.
+2. **Fails.** Density does not beat duration; neither moves anything.
+3. **Half holds.** The oracle improves at L4 (median 2.06). The sound improves too, threefold, which I predicted it
+   would not.
+4. **Holds.** Loudness crosses as itself; duration does not.
+
+Next, from this: run the order and duration tests entering at L4; and give silence its own place in the design
+(a bridged silence is a *quiet* signal, not an absence). `--perms 100` is still owed.
 
 ## Run (Windows, RTX 3060)
 
