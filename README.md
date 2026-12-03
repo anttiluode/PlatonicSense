@@ -1409,8 +1409,8 @@ share of clips in the top 100, in brackets):
 | | the word written in | 0 | 0 | 0 |
 
 The class's word rises in the J-lens as the sound moves up through Qwen, from L8 to L18, from either door. At L18,
-with the sound entering at the embedding, the right word is among the top 100 of 24,148 for 45% of clips; shuffled
-bridges reach it for 15%. Nothing in the prompt names it. Read at the last position (the end of the question) the
+with the sound entering at the embedding, the right word is among the top 100 of 24,148 for 45% of clips by absolute
+rank (24% by corrected rank); shuffled bridges reach it for 15%, and the bare placeholder for 4%. Nothing in the prompt names it. Read at the last position (the end of the question) the
 signal is weak (corrected 4,300–9,800), but there even the written word reaches only 537 at L18, so the question's end
 is not where Qwen holds the answer at this size.
 
@@ -1428,6 +1428,49 @@ How the predictions did:
 4. **Half holds.** The class word rises far above shuffled bridges, and far below the written word. But its median
    corrected rank at L14 is 1,834 (embedding) and 2,748 (L0), not under 1,000; only by L18 does it approach that
    (1,267).
+
+## Stage 15: does Qwen *use* the sound's concept? (`ablate.py`)
+
+*3 December 2026, afternoon.* Stage 14 detected the concept; this tests use. Gurnee et al.'s strongest evidence for a
+workspace is that swapping the internal *spider* for *ant* changes the answer to "how many legs?" from eight to six,
+with neither animal named. Sol's version for a sound:
+
+- **The input.** The sound of an animal or a machine enters at the embedding, through one bridge per pair fitted
+  without both classes, so the choice of bridge carries no identity (Sol's control). There are 8 pairs: cow/engine,
+  dog/rain, rooster/helicopter, cat/train, crying baby/chainsaw, sheep/airplane, pig/vacuum, frog/washing machine.
+- **The questions.** Qwen is asked about a **property**, never naming anything: *"Was the thing that made this sound
+  alive?"* (two phrasings, yes/no). Separately it is asked to name it (*"What made this sound? Answer: the"*,
+  margin of the pair's two names). Separation = the animal clips' margin minus the machine clips'.
+- **Interventions,** through the J-lens directions of the nearest cached J:
+  - **ablate pair:** project out the two class words' directions;
+  - **ablate top-16:** project out the 16 directions most active at the slot (label-free);
+  - **swap:** a norm-keeping reflection that turns the animal's direction into the machine's and back;
+  - each against its own **random-word** control (2 words, 16 words, a swap between two random words; 5 draws each).
+- **Where.** At L8, L14, L18, and at every layer L6–L20 (does Qwen regenerate a concept removed once?). Over the slot
+  alone, and for the fixed-direction kinds also over the slot *and every position after it*, since Stage 14's late
+  swap showed the content leaves the slot between L8 and L14.
+- **The native oracle.** The same interventions on the word written in the slot (*"Sound: cow"*). If ablation breaks
+  the written word too, it is breaking Qwen's language, not only our bridge.
+
+### Predictions, written before any run
+
+1. **The property crosses intact:** animal sounds get more *alive* than machine sounds (p ≤ 0.05 against shuffled
+   bridges). The name separation is positive too.
+2. **Naming is fragile, the property is not.** Ablating the pair's two directions cuts the name separation by half or
+   more, but the *alive* separation keeps most of it (retention above 0.6), because many directions carry "animal".
+   Ablating the top 16 does more to both. Random-word controls keep both above 0.8.
+3. **Once is not enough.** One layer at the slot does little; every layer from L6 to L20 does much more, and "+after"
+   more than the slot alone at L14 and L18.
+4. **The swap redirects the property** in part: *alive* retention below 0.5 at L6–L20 +after, the random swap above
+   0.8. That would be the spider-and-ant result for a sound.
+5. **The written words behave the same way, more strongly.** If they do not move under an intervention that moves the
+   sound, the sound's concept is more fragile than a word's.
+
+```
+python3.13 ablate.py
+```
+
+About 20–40 minutes; it reuses the J of Stages 9 and 14 (L8, L14, L18).
 
 ## Run (Windows, RTX 3060)
 
@@ -1450,6 +1493,7 @@ python3.13 sequence.py
 python3.13 slotclock.py
 python3.13 gaptime.py
 python3.13 doors.py
+python3.13 ablate.py
 ```
 
 or `run_all.bat`. Your own photos or sounds can replace the datasets: `--images D:\THINGS`, `--audio D:\sounds`
@@ -1476,6 +1520,8 @@ run on the same tiny models.
 the same tiny models.
 `python tests/test_doors.py`: swap index and anchored bridges on planted numbers; patching the embedding equals
 writing the token (exactly); the late swap and an end-to-end run on a tiny Qwen3 with a stand-in J-lens.
+`python tests/test_ablate.py`: projection leaves nothing along the removed directions, the reflection swaps two
+directions and keeps norms, and an end-to-end run on a tiny Qwen3 where the swap flips the written word's name.
 `python tests/test_tci.py`: the phase vocoder keeps pitch (439 Hz) while scaling length by √3 either way, and the
 cross-context machinery recovers planted moving-average windows (0.1/0.3/0.8 s → 0.10/0.23/0.55 s). The simple 0.75
 threshold under-reads long windows by about a third. The paper uses a parametric fit, and the windows here should be
