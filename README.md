@@ -1097,6 +1097,46 @@ Caveats:
   wanted more size; comparing two things wants less noise.
 - 20 shuffled bridges cannot give p below 0.048, and 10 items per pair is few. `--perms 100` is the next run.
 
+## Stage 12: what did the slots carry — time, amount, or silence? (`slotclock.py`)
+
+*3 December 2026, morning.* Stage 11's surprise (six slots of sound moved *quiet or loud?*, one averaged slot moved
+*short or long?*) left four questions, one from each of us. They all run in one script, on the same split and bridge.
+
+- **A. Silence (Neon).** k of 6 slots sound, and the other 6 − k are either **patched** with the bridged AST state of
+  near-silence (as in Stage 11), left **empty** as the plain placeholder, or **dropped** from the prompt. If *loud* grows
+  with k in all three, Qwen sums the sounding slots. If it vanishes, the silence vectors were pulling toward *quiet*.
+  The script also prints which class names the bridged silence lands nearest (`stream.py` found *breathing*).
+- **B. Time against density (Sol).** The same sound cut at 0.8 s or 1.6 s, sent as 4 or 8 slots that split it evenly
+  (each slot the mean of 1–4 of the AST's own 0.1 s time columns), always 8 placeholders. This is the event-density
+  test from WidePresent (August 2026: a model counting events instead of reading a clock scored 94% on familiar density
+  and 6% when density changed), reborn inside two frozen models. Duration effect = 0.8 s against 1.6 s; density effect
+  = 4 slots against 8. In Antti's words, it is also a fidelity test: the same piece of time at two resolutions, as with
+  the bits of a quantised model or the grains of a Sihti tree.
+- **C. The entry layer (Neon).** Stage 11's order test entered at Qwen L4 as well as L8. Even Qwen's own activations
+  read order weakly at L8 (median 1.0 nats, against 3.9 for written words). Is that the cost of skipping the early
+  layers, where Qwen builds "first this, then that"?
+- **D. The geometry of changes (Sol).** Does a *change* in a sound point the same way as the same change in words?
+  For each clip: bridge(state(2.5 s cut) − state(0.5 s cut)) and bridge(state(original) − state(×0.1)), against Qwen's
+  own act(*long*) − act(*short*), act(*loud*) − act(*quiet*) and an unrelated act(*happy*) − act(*sad*). The bridge only
+  ever saw names. A 2 × 3 table of mean cosines, each against shuffled bridges; the diagonal is a change crossing as
+  itself.
+
+### Predictions, written before any run
+
+1. **A:** *loud* still grows with k in the empty and dropped forms (p ≤ 0.05), at least half as fast as with patched
+   silence. Qwen sums, and the silence vectors add a little. Bridged silence lands nearest *breathing*.
+2. **B:** density beats duration on both questions. More slots means more *loud* and less *short*, whatever the clip's
+   real length; the duration effect on *short* is not significant.
+3. **C:** the oracle reads order better entering at L4 than at L8 (median above 1.5 nats). The sound does not improve,
+   because the bridge, not the entry point, limits it.
+4. **D:** loudness crosses as itself (diagonal p ≤ 0.05, the unrelated column near zero). Duration crosses more weakly.
+
+```
+python3.13 slotclock.py
+```
+
+About 20–30 minutes on the 3060; `--skip C` saves a third of it.
+
 ## Run (Windows, RTX 3060)
 
 Clone this repo next to `PlatonicDreamProjector`, whose `runs\qwen17\jspace.npz` holds Qwen's J. Then:
@@ -1115,6 +1155,7 @@ python3.13 layers.py
 python3.13 workspace.py    REM computes and caches Qwen's J at layer 8 the first time
 python3.13 quietshort.py
 python3.13 sequence.py
+python3.13 slotclock.py
 ```
 
 or `run_all.bat`. Your own photos or sounds can replace the datasets: `--images D:\THINGS`, `--audio D:\sounds`
@@ -1135,6 +1176,8 @@ hearing stops. Language stops need Qwen and run only on the real machine.
 `python tests/test_sequence.py`: AST time columns are read in the right order, hard cuts and onsets are
 placed correctly, order reading/salience and slopes have the right signs, the slot patcher changes only the
 patched positions and what comes after, and `sequence.py` runs end to end on a tiny AST and a tiny Qwen3.
+`python tests/test_slotclock.py`: time windows, cuts and the 2 × 2 main effects on planted numbers, then an end-to-end
+run on the same tiny models.
 `python tests/test_tci.py`: the phase vocoder keeps pitch (439 Hz) while scaling length by √3 either way, and the
 cross-context machinery recovers planted moving-average windows (0.1/0.3/0.8 s → 0.10/0.23/0.55 s). The simple 0.75
 threshold under-reads long windows by about a third. The paper uses a parametric fit, and the windows here should be
@@ -1144,4 +1187,5 @@ read as a monotone index.
 
 [PlatonicDreamProjector](https://github.com/anttiluode/PlatonicDreamProjector) (Qwen → SDXL),
 [MustDoCombos](https://github.com/anttiluode/MustDoCombos) (grain, slots, context), SyntheticQualia's cross-sensory
-binding question, TuftSheet (local contexts under one sheet), Sihti (what crosses and what stays private).
+binding question, WidePresent and PresentMoment (event density is not a clock; time as the shape of the
+present state), TuftSheet (local contexts under one sheet), Sihti (what crosses and what stays private).

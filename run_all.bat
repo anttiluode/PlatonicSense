@@ -14,3 +14,4 @@ python3.13 layers.py
 python3.13 workspace.py
 python3.13 quietshort.py
 python3.13 sequence.py
+python3.13 slotclock.py
