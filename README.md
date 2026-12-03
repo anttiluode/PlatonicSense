@@ -1239,6 +1239,124 @@ python3.13 gaptime.py
 
 About 30–40 minutes; `--skip A` saves about a third.
 
+### Stage 13 result (3 December 2026; 20 shuffled bridges, p = 0.048 is the floor)
+
+**Order reads best when the sound enters at the very bottom of Qwen, and fades through the sensory band.** Silence
+without a name read as *closer*, not farther. Duration moves *short* more when entering early, but no more surely.
+And the bridge cannot reach Qwen's words for duration at all.
+
+**A. Entry sweep** (order reading, nats; *first* and *last* must flip):
+
+| entering at | sound, all pairs | cross-kind | pairs at the floor | oracle median |
+|---|---|---|---|---|
+| **L0** (after block 0) | **+0.355** | **+0.441** | **6** | 3.00 |
+| L2 | +0.194 | +0.258 | 3 | **3.06** |
+| L4 | +0.263 | +0.375 | 4 | 2.06 |
+| L6 | +0.186 | +0.282 | 4 | 1.53 |
+| L8 | +0.088 | +0.137 | 2 | 1.00 |
+| L14 | +0.032 | +0.043 | 2 | 0.22 |
+
+Every layer beats all 20 shuffles; the size falls fourfold from L0 to L8 and elevenfold to L14. Qwen's own
+activations fall the same way. On Gurnee et al.'s map this is the sensory band: Qwen3-1.7B has 28 layers, so L8 is
+near where the sensory band ends and L14 is inside the workspace. A sound that arrives after the parsing has been done
+is bound into "first … then …" badly or not at all. The dip at L2 (sound down while the oracle peaks) is unexplained.
+
+**B. Time between events.** Effect = how fast the margin toward *close* falls per gap slot (+ = longer gap → farther):
+
+| gap | sound | shuffled | p | Qwen's own *silence* | words written in |
+|---|---|---|---|---|---|
+| bridged silence | **−0.200** | −0.123 (max −0.070) | 1.00 | +0.084 | +0.022 |
+| empty | −0.023 | −0.028 | 0.24 | −0.029 | −0.015 |
+
+Reversed, and below every shuffle: five slots of bridged silence make the two sounds *closer*. The bridge has no word
+for silence, so silence lands on quiet *sound* classes (Stage 12: crickets, mouse click), and a gap full of faint
+sounds is not a gap. Shuffled bridges go the same way, more weakly. Qwen's own *silence* moves the right way. But
+even the written words barely read this gap (+0.02 nats per slot), so the question itself is weak.
+
+**C. Duration entering early** (one averaged token, one bridge for every clip; shift toward *short* / *quiet*):
+
+| | duration → *short* | hard cut → *short* | energy → *quiet* |
+|---|---|---|---|
+| L4 | **+0.41**, 87%, p 0.095 | +0.23, 76%, p 0.095 | **+0.34**, 80%, **p 0.048** |
+| L8 | +0.24, 90%, p 0.095 | +0.16, 78%, **p 0.048** | **+0.30**, 87%, **p 0.048** |
+
+Entering at L4 makes duration's effect larger, but the shuffled bridges spread wider too, so it is no surer. A true
+hard cut moves *short* like the fade does, which means it is duration, not the shape of a fade. Loudness → *quiet*
+is the solid one at both layers, as in Stage 10.
+
+**D. Which "duration" does Qwen have?**
+
+| Qwen direction | share inside the bridge's reach (L4 / L8) |
+|---|---|
+| *long − short* (the words) | 0.08 / 0.08 |
+| *lasted* (whole sentences) | 0.02 / 0.04 |
+| *loud − quiet* | 0.07 / 0.10 |
+| *happy − sad* | 0.07 / 0.09 |
+| *burst − steady* (class names) | 1.00 / 1.00 (by construction) |
+
+**The bridge can reach only 2–10% of any of Qwen's word directions.** It was fitted on 46 sound names, so its output
+lives in their span, and Qwen's *long*, *lasted*, *loud* lie almost entirely outside it. So "a duration change does
+not point along *long − short*" (Stage 12) says more about a noun-fitted bridge than about the organs' clocks. Qwen's
+*long − short* and *lasted* are nearly unrelated directions (cosine 0.03 at L4, 0.18 at L8): the single word *long* is
+mostly not about time.
+
+The bridged duration change (original − hard cut) has cosine −0.23 (L4) / −0.21 (L8) with *burst − steady*: the
+full-length sound leans *steady* and the cut leans *burst*, Neon's texture route. But shuffled bridges come close (1 of
+20 more extreme at L4, 2 at L8), because anything mapped into the class-name span has a large projection on a
+direction built from class names. The loudness change leans *steady* too (−0.15 / −0.17). Loudness along
+*loud − quiet* at L8 repeats Stage 12 (+0.045, p 0.048).
+
+How the predictions did:
+
+1. **Fails for the peak** (L0, not L2–L4). **Holds for L14**, the lowest.
+2. **Fails, reversed.** Bridged silence makes the gap read *closer*. Empty gaps do nothing. The words barely do it.
+3. **Half holds.** The duration effect is larger at L4, but the hard cut reaches p 0.048 only at L8.
+4. **Holds as numbers, not as an answer.** *long − short* lies almost entirely outside the bridge's reach, and its
+   cosine with *lasted* is low. The duration change leans along *burst − steady*, but not beyond what shuffled
+   bridges do.
+
+## Stage 14: two doors — where a sense enters, and whether it reaches the workspace (`doors.py`)
+
+*3 December 2026, noon.* Stage 13 put the door at the bottom of Qwen. Sol's reading: a representation that is ready to
+be *sent* is not necessarily one that is ready to be *received*. The organ supplies evidence, and the receiver's own
+early layers turn it into a concept. Four tests:
+
+- **A. Late swap.** Separates "binding happens early" from "deep activations carry their source sentence". The words
+  *cow then engine* are written in. At layer l the states of the two word positions are swapped, and Qwen runs on.
+  - A swap index of +1 means the swap changed nothing: the order was already bound elsewhere.
+  - A swap index of −1 means the answer flipped: identity is still read from those positions.
+  - Layers: L0, L2, L4, L8, L14, L20.
+- **B. The true embedding.** The sound enters as a row of the embedding table, with the bridge aimed at the class
+  name's own embedding (no calibration sentence at all), against L0. Is a sound becoming a pseudo-word?
+- **C. Silence gets a name.** The gap test at L0 with one extra anchor in the bridge: AST near-silence → Qwen's own
+  *silence*. Anchored silence, unanchored silence and empty gaps, under two questions (*close or far?* and *did a long
+  time pass?*), each beside the written words, so that a weak question shows as weak.
+- **D. Does the sound reach the workspace? (Neon, Sol)** *"Sound: X / What made this sound?"*, with no candidate names
+  in the prompt.
+  - The sound enters at the embedding or at L0, through a bridge fitted without its own class.
+  - The J-lens reads the slot and the last position at L8, L14 and L18 (J for L14 and L18 is computed once, then
+    cached).
+  - The score is the rank of the class's word among ~24k words, against shuffled bridges, the bare placeholder, Qwen's
+    own activation in the slot, and the word itself written in.
+  - Detection is not mediation: ablating the word that rises is the step after.
+
+### Predictions, written before any run
+
+1. **A:** the swap index is negative at L0–L2 and crosses zero by L8: "first … then …" is fixed in the sensory band.
+   By L14 a swap barely matters (index above +0.5).
+2. **B:** the embedding is at least as good as L0 for order. Its oracle is the written word itself, so the oracle is
+   the highest yet.
+3. **C:** with *silence* anchored, a longer gap reads as farther (positive). Unanchored stays negative, as in Stage 13.
+   *Did a long time pass?* is more readable from the words than *close or far?*.
+4. **D:** from the L0 door, the class's word rises in the J-lens at L14 at the slot, well above shuffled bridges
+   (median corrected rank under 1,000 against several thousand), but far below the written word.
+
+```
+python3.13 doors.py
+```
+
+About 45–70 minutes on the 3060 (most of it computing J at L14 and L18 the first time); `--skip D` makes it 20 minutes.
+
 ## Run (Windows, RTX 3060)
 
 Clone this repo next to `PlatonicDreamProjector`, whose `runs\qwen17\jspace.npz` holds Qwen's J. Then:
@@ -1259,6 +1377,7 @@ python3.13 quietshort.py
 python3.13 sequence.py
 python3.13 slotclock.py
 python3.13 gaptime.py
+python3.13 doors.py
 ```
 
 or `run_all.bat`. Your own photos or sounds can replace the datasets: `--images D:\THINGS`, `--audio D:\sounds`
@@ -1283,6 +1402,8 @@ patched positions and what comes after, and `sequence.py` runs end to end on a t
 run on the same tiny models.
 `python tests/test_gaptime.py`: gap layouts, hard cuts and span shares on planted numbers, then an end-to-end run on
 the same tiny models.
+`python tests/test_doors.py`: swap index and anchored bridges on planted numbers; patching the embedding equals
+writing the token (exactly); the late swap and an end-to-end run on a tiny Qwen3 with a stand-in J-lens.
 `python tests/test_tci.py`: the phase vocoder keeps pitch (439 Hz) while scaling length by √3 either way, and the
 cross-context machinery recovers planted moving-average windows (0.1/0.3/0.8 s → 0.10/0.23/0.55 s). The simple 0.75
 threshold under-reads long windows by about a third. The paper uses a parametric fit, and the windows here should be
