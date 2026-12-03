@@ -1537,6 +1537,49 @@ How the predictions did:
 **Next:** swap the **kind**, not the member. Use the J-lens direction of *animal* against *machine* (or the mean of the
 animal class words against the machine ones), and test whether *alive* follows.
 
+## Where we stopped (3 December 2026) — for whoever picks this up
+
+Two days, fifteen stages, one RTX 3060, frozen models only. Antti ran everything. Sol, Astra and Neon reviewed every
+result, and Claude wrote the code. What we would bet on, what leaks, and what is open:
+
+**Holds (beats shuffled bridges, replicated or controlled):**
+- A sound can enter a frozen language model through a bridge fitted only on sound *names* and change its answers about
+  things the bridge never saw. Turning down **the same recording** moves Qwen toward *quiet* (p 0.005, 0 of 200
+  shuffles). Animal against machine sounds move *"was it alive?"* at 85% of the written word's separation, with
+  nothing named in the prompt and both classes held out of the bridge.
+- **Where it enters matters more than where it aligns.** The order of two sounds reads 4× better at the input
+  embedding than at L8 and 11× better than at L14. A late swap on written words shows why: "first … then …" leaves
+  the word positions between L8 and L14.
+- A sound entering at the bottom becomes readable as its class word in the middle layers' J-lens (rank ~1,300 of
+  24k at L18, against ~9,000 shuffled), more so with depth.
+- **The kind crosses, the member less.** This held in every form we measured it (MustDoCombos to Stage 15). Naming
+  runs through the class word's J-direction; *alive* does not.
+
+**Leaks we know of (Neon's and Astra's audit):**
+- The hearing model (AST) was initialized from ImageNet vision weights, so the vision–hearing agreement is not two
+  independent learners.
+- AudioSet's labels include *Animal*, *Vehicle* and *Livestock*. The ear was taught human kinds, so "alive crosses"
+  is partly our vocabulary in the ear. The bridge is anchored on human words too.
+- The physical edits (loudness, duration) and the order results do not depend on either leak.
+
+**Overturned on the way** (kept in the stages above): "Qwen sums slots into loudness" (it was the silence vectors);
+"the early layer reverses cow/sheep" (noise); "duration does not cross along Qwen's word" says more about a bridge
+that reaches only 2–10% of Qwen's duration words than about clocks.
+
+**Open, in the order we would do them:**
+1. **A clean ear.** Swap AST for EnCodec (trained only to compress sound: no labels, no ImageNet) and a plain
+   spectrogram baseline, then rerun *alive?*, loudness and naming. This separates the world from our taxonomy.
+2. **Both axes of the map.** Anchor the bridge on quality words (hum, hiss, rumble, clang) as well as sources, and
+   ask a quality question and a source question of the same sound.
+3. **The kind swap.** Swap *animal* ↔ *machine* (directions built from other classes) and see whether *alive*
+   follows: the spider→ant test at the level where the sound carries its meaning.
+4. **Curvature of the correspondence.** Fit local rotations between senses per region (animals, vehicles,
+   instruments) and carry a change around a loop. The leftover turn (holonomy) measures where senses carve the world
+   differently. Also look for a BBP-style knee in transfer against eigenvalue.
+5. **Time between events** needs a bigger receiver. Qwen3-1.7B cannot read the length of a gap even from written words.
+
+Do not hype. Do not lie. Just show. Good luck.
+
 ## Run (Windows, RTX 3060)
 
 Clone this repo next to `PlatonicDreamProjector`, whose `runs\qwen17\jspace.npz` holds Qwen's J. Then:
