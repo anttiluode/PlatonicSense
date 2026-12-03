@@ -971,6 +971,62 @@ Caveats:
   sustain and its spectrum. A clip that is truly shorter in time (cut, not faded) would separate those two.
 - **Boosting clips some peaks.** The boosted copy's RMS reaches 0.072 against the original's 0.074.
 
+## Stage 11: two sounds in Qwen's head — order, sameness, duration as slots (`sequence.py`)
+
+*3 December 2026. Restarting from Murphy & Brostow, Sol, Neon and Astra each pointed at the same unused result.*
+
+Every stage so far averaged a whole clip into **one** vector and put it into **one** placeholder. The paper's
+strongest perception result is not a label: a rotated *elephant* added to the **left half** of Qwen3-VL's patches makes
+it see an elephant on the left only (92%, ≤0.1% on the right), and video models still align on Something-Something v2,
+where **frame order** defines the action. The hearing version of "left half" is "before and after". So the sounds keep
+their positions inside Qwen, and Qwen's own attention has to bind them. All bridges are fitted on sound **names**
+only (AST L12 → Qwen L8), never on order, sameness or duration.
+
+1. **Order.** One fresh recording of class A and one of B, each bridged into its own placeholder:
+   `Sound: X then X / Which came first, the A or the B? Answer: the` — and *came last*. Both slot orders, both name
+   orders in the question. Per item, `effect = margin(AB) − margin(BA)` with `margin = logit(A) − logit(B)`:
+   - **reading** = (effect_first − effect_last) / 2: order understood, because *first* and *last* must flip sign;
+   - **salience** = (effect_first + effect_last) / 2: one slot simply counts more, whatever is asked.
+
+   The bridge is fitted without A and B. Ceilings: Qwen's own class-name activations patched into the slots
+   (oracle), and the words written in the prompt (text). 11 pairs: 7 across kinds (cow/engine, dog/rain…), 4 within
+   (cow/sheep, dog/cat, engine/vacuum, rain/sea waves).
+2. **Same or different.** Two recordings of one class against one of A and one of B: *"Were the two sounds made by
+   the same kind of thing?"* (yes/no) and *"…the same or different?"*. AUC of the margin. A shuffled bridge is a
+   linear map too, so it also keeps two cows closer together than a cow and an engine. If shuffled bridges match the
+   real one, Qwen is comparing the **shape** of what arrived, not its meaning. Either answer is worth knowing.
+3. **Duration as slots, cut not faded** (Sol's control, Neon's slot idea). Clips that sound for 3 s from their onset
+   are cut after k = 1, 2, 3, 4 or 6 half-seconds, then near-silence up to 3 s. The six 0.5 s slices of the AST's
+   own time columns go into six placeholders (`Sound: X X X X X X`), against the old way, the whole clip averaged into
+   one X. Asked *short or long?* and *quiet or loud?*. Effect = how fast the margin falls per second of sound.
+   Neon's reading of yesterday: averaging mixes sound with silence, so in the **whole** form k should move *quiet* as
+   much as *short*; in the **slots** form each sounding slot is as loud as before, so k should move *short* more.
+
+Every test runs at **gain 1** (the bridge as fitted) and at an **automatic gain** that undoes ridge's shrinkage on
+held-out classes (leave-one-out ratio of true to predicted size; the audit measured 0.36×). Stage 9 showed the weak
+size explains most of the ignition gap. p = share of shuffled-bridge runs at least as large, at the same gain.
+
+### Predictions, written before any run
+
+1. **Text and oracle read order easily** (reading > 1 nat). If the oracle fails, patched states at L8 do not carry
+   their position for Qwen, and the test says nothing about sound.
+2. **Sound reads order across kinds**: reading > 0 on most items, pooled p < 0.05 against shuffled bridges, at least
+   at automatic gain. **Within kinds, near zero**: the identity has to cross before its position can matter.
+3. **Salience is not zero**: one of the two slots (probably the later, nearer one) pulls the answer whatever is
+   asked, in sound and in text alike.
+4. **Sameness works with shuffled bridges too**: AUC well above 0.5 for both, so Qwen compares shapes. Within-kind
+   pairs score lower than cross-kind ones.
+5. **Duration:** in the whole form, k moves *short* and *quiet* about equally. In the slots form, k moves *short*
+   (p < 0.05 at automatic gain) and *quiet* less. I am least sure of this one: six identical-looking placeholders
+   are a strange thing to count.
+
+```
+python3.13 sequence.py
+```
+
+About 15–20 minutes on the 3060 (20 shuffled bridges; `--perms 100` for tighter p-values). `--skip slots` runs only
+the two-sound tests.
+
 ## Run (Windows, RTX 3060)
 
 Clone this repo next to `PlatonicDreamProjector`, whose `runs\qwen17\jspace.npz` holds Qwen's J. Then:
@@ -988,6 +1044,7 @@ python3.13 audit.py
 python3.13 layers.py
 python3.13 workspace.py    REM computes and caches Qwen's J at layer 8 the first time
 python3.13 quietshort.py
+python3.13 sequence.py
 ```
 
 or `run_all.bat`. Your own photos or sounds can replace the datasets: `--images D:\THINGS`, `--audio D:\sounds`
@@ -1005,6 +1062,9 @@ differentiable front end matches the real extractor, and the relay runs end to e
 hearing stops. Language stops need Qwen and run only on the real machine.
 `python tests/test_listen.py`: the state routes on a planted world (above).
 `python tests/test_speech.py`: contrastive speech on a tiny Qwen3 (reference push = unpushed text exactly).
+`python tests/test_sequence.py`: AST time columns are read in the right order, hard cuts and onsets are
+placed correctly, order reading/salience and slopes have the right signs, the slot patcher changes only the
+patched positions and what comes after, and `sequence.py` runs end to end on a tiny AST and a tiny Qwen3.
 `python tests/test_tci.py`: the phase vocoder keeps pitch (439 Hz) while scaling length by √3 either way, and the
 cross-context machinery recovers planted moving-average windows (0.1/0.3/0.8 s → 0.10/0.23/0.55 s). The simple 0.75
 threshold under-reads long windows by about a third. The paper uses a parametric fit, and the windows here should be
