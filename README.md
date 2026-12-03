@@ -1027,6 +1027,76 @@ python3.13 sequence.py
 About 15–20 minutes on the 3060 (20 shuffled bridges; `--perms 100` for tighter p-values). `--skip slots` runs only
 the two-sound tests.
 
+### Stage 11 result (3 December 2026; AST12 → Qwen L8, 20 shuffled bridges, so p = 0.048 is the floor)
+
+**Order crosses, across kinds only. Sameness is mostly shape. And the slots did not carry duration: Qwen read them
+as amount of sound.** None of it needed the bridge to have seen order, sameness or time.
+
+**1. Order.** Reading = (effect_first − effect_last) / 2, in nats; a reading only counts if *first* and *last* flip.
+
+| | reading, gain 1 | items right | p | reading, auto gain (×2.8) |
+|---|---|---|---|---|
+| all 11 pairs | **+0.088** | 62% | **0.048** (beats all 20 shuffles; shuffled max +0.048) | +0.032 (p 0.048) |
+| 7 cross-kind pairs | +0.137 | | | +0.051 |
+| 4 within-kind pairs | +0.002 | | | −0.003 |
+| oracle: Qwen's own activations in the slots | median +1.00 (0.56–1.66) | | | |
+| text: the words in the prompt | median +3.88 (0.91–5.19) | | | |
+
+- The clearest pairs: rooster/helicopter +0.38 (10 of 10 right), sheep/airplane +0.25 (9/10), cow/engine +0.20
+  (10/10). Within a kind (cow/sheep, dog/cat, engine/vacuum, rain/sea waves) nothing: the identity has to cross
+  before its position can matter.
+- **The receiver is the bottleneck on order too.** Qwen's own class-name activations, patched into the same two slots,
+  read order at about a quarter of the strength of the written words. A translated sound reaches about a tenth of the
+  oracle overall, half of it on the best pair.
+- **Salience is small for sound** (+0.015 nats: one slot does not simply win). For text it is large and changes sign
+  from pair to pair (−3.0 to +2.5): written words pull the answer by their own pair-specific preferences.
+
+**2. Same or different.** AUC of the margin, same-class pairs against A/B pairs, mean over pairs:
+
+| | real bridge | shuffled bridges | cross-kind | within-kind |
+|---|---|---|---|---|
+| gain 1 | **0.82** | 0.74 (p 0.048) | 0.87 | 0.72 |
+| auto gain | 0.63 | 0.63 (p 0.52) | 0.65 | 0.59 |
+
+Most of the sameness is shape: two cows stay closer than a cow and an engine under any linear map, and Qwen can compare
+them (0.74 with shuffled bridges). The correct pairing adds a little on top (0.82, beating all 20 shuffles).
+
+**3. Duration as slots, hard cut.** Effect = how fast the margin toward *short* / *quiet* falls per second of sound:
+
+| | "short or long?" | "quiet or loud?" |
+|---|---|---|
+| **whole** (one averaged X), gain 1 | **+0.073**, 94% of clips, **p 0.048** | +0.082, p 0.48 (null −0.74..+0.52) |
+| **slots** (six 0.5 s X's), gain 1 | +0.073, 82%, p 0.43 | **+0.85**, 99% of clips, **p 0.048** |
+| slots, auto gain | +0.136, p 0.19 | **+1.24**, 100% of clips, p 0.048 |
+
+In the slots form the *quiet/loud* margin runs from −0.10 (one sounding slot) to −2.22 (six), and at auto gain from
++1.20 to −1.96: the answer flips from *quiet* to *loud*. **Qwen sums the slots.** More sounding slots means more sound,
+and it calls that loud. One averaged token, by contrast, carries duration, not loudness. In human hearing, a short sound
+also seems quieter: loudness grows with duration up to a few hundred milliseconds. This is the same direction, but I am
+not claiming the same mechanism.
+
+How the predictions did:
+
+1. **Half holds.** Text reads order easily (median 3.9 nats). The oracle reads it weakly (median 1.0; 5 of 11 pairs
+   above 1).
+2. **Holds at gain 1, fails at auto gain.** Order crosses across kinds (p 0.048, the floor), not within. Restoring the
+   size made it *worse*.
+3. **Fails for sound.** Salience is near zero; it is large only for written words.
+4. **Holds.** Shuffled bridges also see sameness (0.74); within-kind pairs score lower. The real bridge adds a little.
+5. **Fails, reversed.** In the whole form k moved *short*, not *quiet*. In the slots form it moved *quiet*, strongly,
+   and *short* not significantly. Neon's reading of yesterday (averaging turns silence into quiet) was not what
+   happened here; what happened is that separate slots get added up.
+
+Caveats:
+
+- **More silence slots and fewer sound slots are the same thing here.** The silence slots carry the bridged AST state
+  of near-silence, which may itself point toward quiet classes. Neon's control separates the two: drop the silence
+  slots (fewer tokens), or leave them as plain unpatched X.
+- **The automatic gain hurt everything relational** (order, sameness), while it helped the slots' loudness. Scaling the
+  whole predicted deviation also scales its noisy residue (the 86% that does not cross; MustDoCombos combo 1). Ignition
+  wanted more size; comparing two things wants less noise.
+- 20 shuffled bridges cannot give p below 0.048, and 10 items per pair is few. `--perms 100` is the next run.
+
 ## Run (Windows, RTX 3060)
 
 Clone this repo next to `PlatonicDreamProjector`, whose `runs\qwen17\jspace.npz` holds Qwen's J. Then:
