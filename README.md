@@ -1357,6 +1357,78 @@ python3.13 doors.py
 
 About 45–70 minutes on the 3060 (most of it computing J at L14 and L18 the first time); `--skip D` makes it 20 minutes.
 
+### Stage 14 result (3 December 2026; 20 shuffled bridges in A–C, 3 shuffled sets in D)
+
+**The sound reaches Qwen's workspace on its own.** Entering as a row of the embedding table, with no candidate names in
+the prompt, the right class word rises in the middle layers' J-lens at the sound's slot, deeper layer by deeper layer,
+far above shuffled bridges. The late swap also places where "first … then …" gets fixed: between L8 and L14, at the
+edge of the workspace. The gap test is dead at this model size: even the written words cannot read it.
+
+**A. Late swap** (the words written in; reading before any swap: median +3.88 nats). Swap index = reading after the
+two word positions swap states at layer l, divided by before:
+
+| swap at | L0 | L2 | L4 | L8 | L14 | L20 |
+|---|---|---|---|---|---|---|
+| median swap index | **−0.94** | **−0.98** | **−0.89** | −0.38 | **+0.74** | +0.98 |
+
+The same in all 11 pairs. Up to L4 the answer is still read straight from the two word positions: swap them and the
+answer flips. By L14 the order sits somewhere else, and a swap barely matters. The crossing falls between L8 and L14,
+which for Qwen3-1.7B (28 layers) is where Gurnee et al. put the edge between the sensory band and the workspace.
+
+So both readings of Stage 13's falling oracle were partly right. At L14 a patch is too late: the order is already
+bound elsewhere, and that explains the oracle's 0.22. At L8 the positions still carry most of the identity (index
+−0.38), yet the oracle there read only 1.0 of the words' 3.9. That part is the context its activations carry from the
+calibration sentence.
+
+**B. The true embedding** (order reading, nats):
+
+| entering at | sound, all pairs | cross-kind | within-kind | pairs at the floor | oracle |
+|---|---|---|---|---|---|
+| **embedding** | **+0.442** | **+0.686** | +0.016 | 6 | **3.88 = the written words** |
+| L0 (after block 0) | +0.355 | +0.441 | +0.206 | 6 | 3.00 |
+
+Patching the embedding is exactly writing the word (the oracle equals the text reading, to the last digit), so a
+sound entering there is a pseudo-word. Across kinds it reads order at 18% of a real word. Within kinds it does nothing
+at the embedding, but +0.21 at L0: block 0 adds something that helps close pairs, and I do not know what.
+
+**C. Silence gets a name.** Nothing moved. Anchored silence −0.04 nats/slot (p 0.57), unanchored −0.10 (below every
+shuffle), empty +0.06 (p 0.81). The cause is upstream: with the words written in, *close or far?* moves +0.02 per slot
+and *did a long time pass?* −0.07, the wrong way. Qwen3-1.7B does not read the length of a gap from this prompt even in
+its own language. Whether a bridge carries time between events cannot be tested with this receiver and this question.
+
+**D. Does the sound reach the workspace?** *"Sound: X / What made this sound?"*, no names. The bridge is fitted without
+the clip's own class. Corrected median rank of the class's word among 24,148 words in the J-lens (absolute rank, and
+share of clips in the top 100, in brackets):
+
+| door | read at the slot | L8 | L14 | L18 |
+|---|---|---|---|---|
+| **embedding** | sound | 2,537 (349; 27%) | 1,834 (185; 41%) | **1,267 (134; 45%)** |
+| | shuffled (3 sets) | 9,100–10,300 (1,080; 4%) | 8,700–9,900 (599; 7%) | 8,700–9,600 (632; 15%) |
+| L0 | sound | 2,870 (767; 20%) | 2,748 (268; 34%) | 1,779 (233; 35%) |
+| | shuffled | 9,200–10,800 | 8,700–9,900 | 9,100–9,500 |
+| | the word written in | 0 | 0 | 0 |
+
+The class's word rises in the J-lens as the sound moves up through Qwen, from L8 to L18, from either door. At L18,
+with the sound entering at the embedding, the right word is among the top 100 of 24,148 for 45% of clips; shuffled
+bridges reach it for 15%. Nothing in the prompt names it. Read at the last position (the end of the question) the
+signal is weak (corrected 4,300–9,800), but there even the written word reaches only 537 at L18, so the question's end
+is not where Qwen holds the answer at this size.
+
+This is what Neon and Sol asked for: a sound that enters at the bottom shows up in the workspace as its concept, the
+way a word does, and more so with depth. It is detection, not mediation. Whether that J-space content is what Qwen
+uses to answer is the ablation test, still to run.
+
+How the predictions did:
+
+1. **Half holds.** The swap index is about −0.9 through L4 and +0.74 at L14, but it does not cross zero by L8
+   (−0.38): the binding happens between L8 and L14, later than I said.
+2. **Holds.** The embedding beats L0 for order, and its oracle is exactly the written word.
+3. **Fails.** Anchoring silence did not make a longer gap read as farther. Neither question is readable even from the
+   words.
+4. **Half holds.** The class word rises far above shuffled bridges, and far below the written word. But its median
+   corrected rank at L14 is 1,834 (embedding) and 2,748 (L0), not under 1,000; only by L18 does it approach that
+   (1,267).
+
 ## Run (Windows, RTX 3060)
 
 Clone this repo next to `PlatonicDreamProjector`, whose `runs\qwen17\jspace.npz` holds Qwen's J. Then:
